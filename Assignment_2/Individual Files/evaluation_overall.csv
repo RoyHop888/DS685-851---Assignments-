@@ -1,2 +1,0 @@
-matching_tolerance_m,ground_truth_instances,stored_semantic_objects,correct_matches,false_positive_or_duplicate_objects,missed_ground_truth_instances,precision,recall_detection_rate,duplicate_rate
-0.75,16,8,2,6,14,0.25,0.125,0.75
