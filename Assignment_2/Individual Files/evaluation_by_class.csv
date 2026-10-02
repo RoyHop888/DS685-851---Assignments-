@@ -1,0 +1,10 @@
+class,ground_truth_instances,stored_semantic_objects,correct_matches,false_positive_or_duplicate_objects,missed_ground_truth_instances,precision,recall_detection_rate,duplicate_rate
+airplane,0,1,0,1,0,0.0,0.0,1.0
+bed,1,0,0,0,1,0.0,0.0,0.0
+chair,8,3,2,1,6,0.6666666666666666,0.25,0.3333333333333333
+couch,1,0,0,0,1,0.0,0.0,0.0
+dining table,0,1,0,1,0,0.0,0.0,1.0
+person,0,1,0,1,0,0.0,0.0,1.0
+refrigerator,1,2,0,2,1,0.0,0.0,1.0
+sports ball,3,0,0,0,3,0.0,0.0,0.0
+tv,2,0,0,0,2,0.0,0.0,0.0
