@@ -1,0 +1,5 @@
+Matched poses: 4518
+Sim3 scale: 14.863231
+ATE RMSE: 5.1791 m
+Mean error: 4.4731 m
+Median error: 3.9431 m

@@ -1,0 +1,89 @@
+Starting run_slam: run_slam -v /slam/vocab/orb_vocab.fbow -c /slam/config/turtlebot_realsense.yaml --mode rgbd --map-db-out /tmp/slam_map.msg
+SLAM bridge running.
+  Mode:       rgbd
+  Image key:  camera/color/image_raw
+  Depth key:  camera/depth/image_rect_raw
+  Pose key:   tb/slam/pose
+  Status key: tb/slam/status
+  Config:     /slam/config/turtlebot_realsense.yaml
+[run_slam stdout] [2026-11-03 19:05:28.888] [debug] CONSTRUCT: config
+[run_slam stdout] [2026-11-03 19:05:28.889] [info] config file loaded: /slam/config/turtlebot_realsense.yaml
+[run_slam stdout] [2026-11-03 19:05:28.889] [debug] CONSTRUCT: system
+[run_slam stdout] [2026-11-03 19:05:28.889] [info]
+[run_slam stdout] original version of OpenVSLAM,
+[run_slam stdout] Copyright (C) 2019,
+[run_slam stdout] National Institute of Advanced Industrial Science and Technology (AIST)
+[run_slam stdout] All rights reserved.
+[run_slam stdout] stella_vslam (the changes after forking from OpenVSLAM),
+[run_slam stdout] Copyright (C) 2022, stella-cv, All rights reserved.
+[run_slam stdout] This is free software,
+[run_slam stdout] and you are welcome to redistribute it under certain conditions.
+[run_slam stdout] See the LICENSE file.
+[run_slam stdout] Camera:
+[run_slam stdout] name: TurtleBot3 Waffle simulated D435i (RGBD)
+[run_slam stdout] setup: RGBD
+[run_slam stdout] model: perspective
+[run_slam stdout] fx: 277.13
+[run_slam stdout] fy: 277.13
+[run_slam stdout] cx: 160.0
+[run_slam stdout] cy: 120.0
+[run_slam stdout] k1: 0.0
+[run_slam stdout] k2: 0.0
+[run_slam stdout] p1: 0.0
+[run_slam stdout] p2: 0.0
+[run_slam stdout] k3: 0.0
+[run_slam stdout] fps: 5.0
+[run_slam stdout] cols: 320
+[run_slam stdout] rows: 240
+[run_slam stdout] color_order: BGR
+[run_slam stdout] depth_threshold: 5.0
+[run_slam stdout] depthmap_factor: 1.0
+[run_slam stdout] Preprocessing:
+[run_slam stdout] min_size: 200
+[run_slam stdout] Feature:
+[run_slam stdout] name: ORB for low-res simulation camera
+[run_slam stdout] scale_factor: 1.2
+[run_slam stdout] num_levels: 6
+[run_slam stdout] ini_fast_threshold: 10
+[run_slam stdout] min_fast_threshold: 3
+[run_slam stdout] Mapping:
+[run_slam stdout] baseline_dist_thr: 0.1
+[run_slam stdout] redundant_obs_ratio_thr: 0.9
+[run_slam stdout] SocketViewer:
+[run_slam stdout] keyframe_size: 0.07
+[run_slam stdout] keyframe_line_width: 1
+[run_slam stdout] graph_line_width: 1
+[run_slam stdout] point_size: 2
+[run_slam stdout] camera_size: 0.08
+[run_slam stdout] camera_line_width: 3
+[run_slam stdout] viewpoint_x: 0
+[run_slam stdout] viewpoint_y: -0.65
+[run_slam stdout] viewpoint_z: -1.9
+[run_slam stdout] viewpoint_f: 400
+[run_slam stdout] [2026-11-03 19:05:28.890] [info] loading ORB vocabulary: /vocab/orb_vocab.fbow
+[run_slam stdout] [2026-11-03 19:05:35.410] [debug] CONSTRUCT: camera::base
+[run_slam stdout] [2026-11-03 19:05:35.410] [debug] CONSTRUCT: camera::perspective
+stella_vslam started. mode=rgbd. Reading frames from stdin.
+[run_slam stdout] [2026-11-03 19:05:35.410] [debug] compute image bounds
+[run_slam stdout] [2026-11-03 19:05:35.410] [info] load orb_params "ORB for low-res simulation camera"
+[run_slam stdout] [2026-11-03 19:05:35.410] [debug] CONSTRUCT: data::camera_database
+[run_slam stdout] [2026-11-03 19:05:35.410] [debug] CONSTRUCT: data::map_database
+[run_slam stdout] [2026-11-03 19:05:35.410] [debug] CONSTRUCT: data::bow_database
+[run_slam stdout] [2026-11-03 19:05:35.410] [debug] CONSTRUCT: data::orb_params_database
+[run_slam stdout] [2026-11-03 19:05:35.412] [debug] CONSTRUCT: publish::frame_publisher
+[run_slam stdout] [2026-11-03 19:05:35.412] [debug] CONSTRUCT: publish::map_publisher
+[run_slam stdout] [2026-11-03 19:05:35.413] [debug] CONSTRUCT: module::initializer
+[run_slam stdout] [2026-11-03 19:05:35.413] [debug] CONSTRUCT: module::relocalizer
+[run_slam stdout] [2026-11-03 19:05:35.413] [debug] CONSTRUCT: tracking_module
+[run_slam stdout] [2026-11-03 19:05:35.413] [debug] CONSTRUCT: mapping_module
+[run_slam stdout] [2026-11-03 19:05:35.413] [debug] load mapping parameters
+[run_slam stdout] [2026-11-03 19:05:35.413] [debug] load monocular mappping parameters
+[run_slam stdout] [2026-11-03 19:05:35.413] [debug] Use baseline_dist_thr: 0.1
+[run_slam stdout] [2026-11-03 19:05:35.413] [debug] CONSTRUCT: loop_detector
+[run_slam stdout] [2026-11-03 19:05:35.413] [debug] CONSTRUCT: global_optimization_module
+[run_slam stdout] [2026-11-03 19:05:35.413] [info] startup SLAM system
+[run_slam stdout] [2026-11-03 19:05:35.413] [info] start mapping module
+[run_slam stdout] [2026-11-03 19:05:35.414] [info] start global optimization module
+Shutting down SLAM bridge...
+stella_vslam stopped. Processed 0 frames.
+SLAM bridge stopped.

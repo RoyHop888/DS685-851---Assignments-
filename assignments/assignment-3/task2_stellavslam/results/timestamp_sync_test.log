@@ -1,0 +1,211 @@
+Starting run_slam: run_slam -v /slam/vocab/orb_vocab.fbow -c /slam/config/turtlebot_realsense.yaml --mode rgbd --map-db-out /tmp/slam_map.msg
+SLAM bridge running.
+  Mode:       rgbd
+  Image key:  camera/color/image_raw
+  Depth key:  camera/depth/image_rect_raw
+  Pose key:   tb/slam/pose
+  Status key: tb/slam/status
+  Config:     /slam/config/turtlebot_realsense.yaml
+MATCHED RGBD FRAME #1
+[run_slam stdout] [2026-11-03 20:19:00.805] [debug] CONSTRUCT: config
+[run_slam stdout] [2026-11-03 20:19:00.805] [info] config file loaded: /slam/config/turtlebot_realsense.yaml
+[run_slam stdout] [2026-11-03 20:19:00.806] [debug] CONSTRUCT: system
+[run_slam stdout] [2026-11-03 20:19:00.806] [info]
+[run_slam stdout] original version of OpenVSLAM,
+[run_slam stdout] Copyright (C) 2019,
+[run_slam stdout] National Institute of Advanced Industrial Science and Technology (AIST)
+[run_slam stdout] All rights reserved.
+[run_slam stdout] stella_vslam (the changes after forking from OpenVSLAM),
+[run_slam stdout] Copyright (C) 2022, stella-cv, All rights reserved.
+[run_slam stdout] This is free software,
+[run_slam stdout] and you are welcome to redistribute it under certain conditions.
+[run_slam stdout] See the LICENSE file.
+[run_slam stdout] Camera:
+[run_slam stdout] name: TurtleBot3 Waffle simulated D435i (RGBD)
+[run_slam stdout] setup: RGBD
+[run_slam stdout] model: perspective
+[run_slam stdout] fx: 277.13
+[run_slam stdout] fy: 277.13
+[run_slam stdout] cx: 160.0
+[run_slam stdout] cy: 120.0
+[run_slam stdout] k1: 0.0
+[run_slam stdout] k2: 0.0
+[run_slam stdout] p1: 0.0
+[run_slam stdout] p2: 0.0
+[run_slam stdout] k3: 0.0
+[run_slam stdout] fps: 5.0
+[run_slam stdout] cols: 320
+[run_slam stdout] rows: 240
+[run_slam stdout] color_order: BGR
+[run_slam stdout] depth_threshold: 5.0
+[run_slam stdout] depthmap_factor: 1.0
+[run_slam stdout] Preprocessing:
+[run_slam stdout] min_size: 200
+[run_slam stdout] Feature:
+[run_slam stdout] name: ORB for low-res simulation camera
+[run_slam stdout] scale_factor: 1.2
+[run_slam stdout] num_levels: 6
+[run_slam stdout] ini_fast_threshold: 10
+[run_slam stdout] min_fast_threshold: 3
+[run_slam stdout] Mapping:
+[run_slam stdout] baseline_dist_thr: 0.1
+[run_slam stdout] redundant_obs_ratio_thr: 0.9
+[run_slam stdout] SocketViewer:
+[run_slam stdout] keyframe_size: 0.07
+[run_slam stdout] keyframe_line_width: 1
+[run_slam stdout] graph_line_width: 1
+[run_slam stdout] point_size: 2
+[run_slam stdout] camera_size: 0.08
+[run_slam stdout] camera_line_width: 3
+[run_slam stdout] viewpoint_x: 0
+[run_slam stdout] viewpoint_y: -0.65
+[run_slam stdout] viewpoint_z: -1.9
+[run_slam stdout] viewpoint_f: 400
+[run_slam stdout] [2026-11-03 20:19:00.806] [info] loading ORB vocabulary: /vocab/orb_vocab.fbow
+[run_slam stdout] [2026-11-03 20:19:06.016] [debug] CONSTRUCT: camera::base
+[run_slam stdout] [2026-11-03 20:19:06.016] [debug] CONSTRUCT: camera::perspective
+[run_slam stdout] [2026-11-03 20:19:06.016] [debug] compute image bounds
+[run_slam stdout] [2026-11-03 20:19:06.016] [info] load orb_params "ORB for low-res simulation camera"
+[run_slam stdout] [2026-11-03 20:19:06.016] [debug] CONSTRUCT: data::camera_database
+[run_slam stdout] [2026-11-03 20:19:06.016] [debug] CONSTRUCT: data::map_database
+[run_slam stdout] [2026-11-03 20:19:06.016] [debug] CONSTRUCT: data::bow_database
+[run_slam stdout] [2026-11-03 20:19:06.016] [debug] CONSTRUCT: data::orb_params_database
+[run_slam stdout] [2026-11-03 20:19:06.019] [debug] CONSTRUCT: publish::frame_publisher
+[run_slam stdout] [2026-11-03 20:19:06.019] [debug] CONSTRUCT: publish::map_publisher
+[run_slam stdout] [2026-11-03 20:19:06.020] [debug] CONSTRUCT: module::initializer
+[run_slam stdout] [2026-11-03 20:19:06.020] [debug] CONSTRUCT: module::relocalizer
+[run_slam stdout] [2026-11-03 20:19:06.020] [debug] CONSTRUCT: tracking_module
+[run_slam stdout] [2026-11-03 20:19:06.020] [debug] CONSTRUCT: mapping_module
+[run_slam stdout] [2026-11-03 20:19:06.020] [debug] load mapping parameters
+stella_vslam started. mode=rgbd. Reading frames from stdin.
+[run_slam stdout] [2026-11-03 20:19:06.020] [debug] load monocular mappping parameters
+MATCHED RGBD FRAME #2
+[run_slam stdout] [2026-11-03 20:19:06.021] [debug] Use baseline_dist_thr: 0.1
+[run_slam stdout] [2026-11-03 20:19:06.021] [debug] CONSTRUCT: loop_detector
+[run_slam stdout] [2026-11-03 20:19:06.021] [debug] CONSTRUCT: global_optimization_module
+[run_slam stdout] [2026-11-03 20:19:06.021] [info] startup SLAM system
+[run_slam stdout] [2026-11-03 20:19:06.021] [info] start mapping module
+[run_slam stdout] [2026-11-03 20:19:06.022] [info] start global optimization module
+[run_slam stdout] [2026-11-03 20:19:06.151] [info] new map created with 629 points: frame 0
+[run_slam stdout] [2026-11-03 20:19:06.205] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 20:19:06.206] [info] local map tracking failed (curr_frm_=1)
+[run_slam stdout] [2026-11-03 20:19:06.206] [info] tracking lost: frame 1
+[run_slam stdout] [2026-11-03 20:19:06.206] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 20:19:06.206] [info] resetting system
+[run_slam stdout] [2026-11-03 20:19:06.207] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 20:19:06.209] [info] reset mapping module
+[run_slam stdout] [2026-11-03 20:19:06.209] [info] clear BoW database
+[run_slam stdout] [2026-11-03 20:19:06.209] [info] clear map database
+MATCHED RGBD FRAME #3
+[run_slam stdout] [2026-11-03 20:19:06.907] [info] new map created with 629 points: frame 2
+MATCHED RGBD FRAME #4
+[run_slam stdout] [2026-11-03 20:19:07.728] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 20:19:07.728] [info] local map tracking failed (curr_frm_=3)
+[run_slam stdout] [2026-11-03 20:19:07.728] [info] tracking lost: frame 3
+[run_slam stdout] [2026-11-03 20:19:07.728] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 20:19:07.728] [info] resetting system
+[run_slam stdout] [2026-11-03 20:19:07.729] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 20:19:07.734] [info] reset mapping module
+[run_slam stdout] [2026-11-03 20:19:07.736] [info] clear BoW database
+[run_slam stdout] [2026-11-03 20:19:07.737] [info] clear map database
+MATCHED RGBD FRAME #5
+[run_slam stdout] [2026-11-03 20:19:08.425] [info] new map created with 629 points: frame 4
+MATCHED RGBD FRAME #6
+[run_slam stdout] [2026-11-03 20:19:08.997] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 20:19:08.997] [info] local map tracking failed (curr_frm_=5)
+[run_slam stdout] [2026-11-03 20:19:08.997] [info] tracking lost: frame 5
+[run_slam stdout] [2026-11-03 20:19:08.998] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 20:19:08.998] [info] resetting system
+[run_slam stdout] [2026-11-03 20:19:08.999] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 20:19:08.999] [info] reset mapping module
+[run_slam stdout] [2026-11-03 20:19:09.000] [info] clear BoW database
+[run_slam stdout] [2026-11-03 20:19:09.000] [info] clear map database
+MATCHED RGBD FRAME #7
+[run_slam stdout] [2026-11-03 20:19:09.400] [info] new map created with 629 points: frame 6
+MATCHED RGBD FRAME #8
+[run_slam stdout] [2026-11-03 20:19:10.617] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 20:19:10.617] [info] local map tracking failed (curr_frm_=7)
+[run_slam stdout] [2026-11-03 20:19:10.617] [info] tracking lost: frame 7
+[run_slam stdout] [2026-11-03 20:19:10.617] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 20:19:10.617] [info] resetting system
+[run_slam stdout] [2026-11-03 20:19:10.620] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 20:19:10.623] [info] reset mapping module
+[run_slam stdout] [2026-11-03 20:19:10.624] [info] clear BoW database
+[run_slam stdout] [2026-11-03 20:19:10.624] [info] clear map database
+MATCHED RGBD FRAME #9
+[run_slam stdout] [2026-11-03 20:19:12.722] [info] new map created with 629 points: frame 8
+MATCHED RGBD FRAME #10
+[run_slam stdout] [2026-11-03 20:19:14.492] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 20:19:14.492] [info] local map tracking failed (curr_frm_=9)
+[run_slam stdout] [2026-11-03 20:19:14.492] [info] tracking lost: frame 9
+[run_slam stdout] [2026-11-03 20:19:14.492] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 20:19:14.492] [info] resetting system
+[run_slam stdout] [2026-11-03 20:19:14.495] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 20:19:14.497] [info] reset mapping module
+[run_slam stdout] [2026-11-03 20:19:14.497] [info] clear BoW database
+[run_slam stdout] [2026-11-03 20:19:14.497] [info] clear map database
+MATCHED RGBD FRAME #11
+[run_slam stdout] [2026-11-03 20:19:16.361] [info] new map created with 629 points: frame 10
+MATCHED RGBD FRAME #12
+[run_slam stdout] [2026-11-03 20:19:18.088] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 20:19:18.088] [info] local map tracking failed (curr_frm_=11)
+[run_slam stdout] [2026-11-03 20:19:18.088] [info] tracking lost: frame 11
+[run_slam stdout] [2026-11-03 20:19:18.088] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 20:19:18.088] [info] resetting system
+[run_slam stdout] [2026-11-03 20:19:18.090] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 20:19:18.093] [info] reset mapping module
+[run_slam stdout] [2026-11-03 20:19:18.093] [info] clear BoW database
+[run_slam stdout] [2026-11-03 20:19:18.093] [info] clear map database
+MATCHED RGBD FRAME #13
+[run_slam stdout] [2026-11-03 20:19:19.976] [info] new map created with 629 points: frame 12
+MATCHED RGBD FRAME #14
+[run_slam stdout] [2026-11-03 20:19:21.752] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 20:19:21.752] [info] local map tracking failed (curr_frm_=13)
+[run_slam stdout] [2026-11-03 20:19:21.752] [info] tracking lost: frame 13
+[run_slam stdout] [2026-11-03 20:19:21.752] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 20:19:21.752] [info] resetting system
+[run_slam stdout] [2026-11-03 20:19:21.753] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 20:19:21.754] [info] reset mapping module
+[run_slam stdout] [2026-11-03 20:19:21.755] [info] clear BoW database
+[run_slam stdout] [2026-11-03 20:19:21.756] [info] clear map database
+MATCHED RGBD FRAME #15
+[run_slam stdout] [2026-11-03 20:19:23.559] [info] new map created with 629 points: frame 14
+MATCHED RGBD FRAME #16
+[run_slam stdout] [2026-11-03 20:19:25.291] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 20:19:25.291] [info] local map tracking failed (curr_frm_=15)
+[run_slam stdout] [2026-11-03 20:19:25.291] [info] tracking lost: frame 15
+[run_slam stdout] [2026-11-03 20:19:25.291] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 20:19:25.291] [info] resetting system
+[run_slam stdout] [2026-11-03 20:19:25.294] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 20:19:25.294] [info] reset mapping module
+[run_slam stdout] [2026-11-03 20:19:25.295] [info] clear BoW database
+[run_slam stdout] [2026-11-03 20:19:25.295] [info] clear map database
+MATCHED RGBD FRAME #17
+[run_slam stdout] [2026-11-03 20:19:27.521] [info] new map created with 629 points: frame 16
+MATCHED RGBD FRAME #18
+[run_slam stdout] [2026-11-03 20:19:29.224] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 20:19:29.224] [info] local map tracking failed (curr_frm_=17)
+[run_slam stdout] [2026-11-03 20:19:29.224] [info] tracking lost: frame 17
+[run_slam stdout] [2026-11-03 20:19:29.224] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 20:19:29.224] [info] resetting system
+[run_slam stdout] [2026-11-03 20:19:29.225] [info] reset mapping module
+[run_slam stdout] [2026-11-03 20:19:29.228] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 20:19:29.229] [info] clear BoW database
+[run_slam stdout] [2026-11-03 20:19:29.229] [info] clear map database
+MATCHED RGBD FRAME #19
+[run_slam stdout] [2026-11-03 20:19:30.977] [info] new map created with 629 points: frame 18
+MATCHED RGBD FRAME #20
+[run_slam stdout] [2026-11-03 20:19:32.828] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 20:19:32.829] [info] local map tracking failed (curr_frm_=19)
+[run_slam stdout] [2026-11-03 20:19:32.829] [info] tracking lost: frame 19
+[run_slam stdout] [2026-11-03 20:19:32.829] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 20:19:32.829] [info] resetting system
+[run_slam stdout] [2026-11-03 20:19:32.832] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 20:19:32.833] [info] reset mapping module
+[run_slam stdout] [2026-11-03 20:19:32.833] [info] clear BoW database
+[run_slam stdout] [2026-11-03 20:19:32.833] [info] clear map database
+MATCHED RGBD FRAME #21
+[run_slam stdout] [2026-11-03 20:19:34.692] [info] new map created with 629 points: frame 20
+Shutting down SLAM bridge...
+stella_vslam stopped. Processed 21 frames.
+SLAM bridge stopped.

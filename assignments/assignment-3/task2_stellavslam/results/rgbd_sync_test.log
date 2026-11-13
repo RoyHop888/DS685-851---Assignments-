@@ -1,0 +1,245 @@
+Starting run_slam: run_slam -v /slam/vocab/orb_vocab.fbow -c /slam/config/turtlebot_realsense.yaml --mode rgbd --map-db-out /tmp/slam_map.msg
+SLAM bridge running.
+  Mode:       rgbd
+  Image key:  camera/color/image_raw
+  Depth key:  camera/depth/image_rect_raw
+  Pose key:   tb/slam/pose
+  Status key: tb/slam/status
+  Config:     /slam/config/turtlebot_realsense.yaml
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735632.628
+DEBUG: depth conversion took 0.002s
+DEBUG: depth cached at 1793735633.449
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735634.623
+DEBUG: depth conversion took 0.002s
+DEBUG: depth cached at 1793735635.385
+FORWARDED RGBD FRAME #1
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735636.546
+[run_slam stdout] [2026-11-03 19:53:56.689] [debug] CONSTRUCT: config
+[run_slam stdout] [2026-11-03 19:53:56.689] [info] config file loaded: /slam/config/turtlebot_realsense.yaml
+[run_slam stdout] [2026-11-03 19:53:56.689] [debug] CONSTRUCT: system
+[run_slam stdout] [2026-11-03 19:53:56.693] [info]
+[run_slam stdout] original version of OpenVSLAM,
+[run_slam stdout] Copyright (C) 2019,
+[run_slam stdout] National Institute of Advanced Industrial Science and Technology (AIST)
+[run_slam stdout] All rights reserved.
+[run_slam stdout] stella_vslam (the changes after forking from OpenVSLAM),
+[run_slam stdout] Copyright (C) 2022, stella-cv, All rights reserved.
+[run_slam stdout] This is free software,
+[run_slam stdout] and you are welcome to redistribute it under certain conditions.
+[run_slam stdout] See the LICENSE file.
+[run_slam stdout] Camera:
+[run_slam stdout] name: TurtleBot3 Waffle simulated D435i (RGBD)
+[run_slam stdout] setup: RGBD
+[run_slam stdout] model: perspective
+[run_slam stdout] fx: 277.13
+[run_slam stdout] fy: 277.13
+[run_slam stdout] cx: 160.0
+[run_slam stdout] cy: 120.0
+[run_slam stdout] k1: 0.0
+[run_slam stdout] k2: 0.0
+[run_slam stdout] p1: 0.0
+[run_slam stdout] p2: 0.0
+[run_slam stdout] k3: 0.0
+[run_slam stdout] fps: 5.0
+[run_slam stdout] cols: 320
+[run_slam stdout] rows: 240
+[run_slam stdout] color_order: BGR
+[run_slam stdout] depth_threshold: 5.0
+[run_slam stdout] depthmap_factor: 1.0
+[run_slam stdout] Preprocessing:
+[run_slam stdout] min_size: 200
+[run_slam stdout] Feature:
+[run_slam stdout] name: ORB for low-res simulation camera
+[run_slam stdout] scale_factor: 1.2
+[run_slam stdout] num_levels: 6
+[run_slam stdout] ini_fast_threshold: 10
+[run_slam stdout] min_fast_threshold: 3
+[run_slam stdout] Mapping:
+[run_slam stdout] baseline_dist_thr: 0.1
+[run_slam stdout] redundant_obs_ratio_thr: 0.9
+[run_slam stdout] SocketViewer:
+[run_slam stdout] keyframe_size: 0.07
+[run_slam stdout] keyframe_line_width: 1
+[run_slam stdout] graph_line_width: 1
+[run_slam stdout] point_size: 2
+[run_slam stdout] camera_size: 0.08
+[run_slam stdout] camera_line_width: 3
+[run_slam stdout] viewpoint_x: 0
+[run_slam stdout] viewpoint_y: -0.65
+[run_slam stdout] viewpoint_z: -1.9
+[run_slam stdout] viewpoint_f: 400
+[run_slam stdout] [2026-11-03 19:53:56.693] [info] loading ORB vocabulary: /vocab/orb_vocab.fbow
+DEBUG: depth conversion took 0.002s
+DEBUG: depth cached at 1793735637.237
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735638.346
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735640.227
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735642.057
+[run_slam stdout] [2026-11-03 19:54:02.334] [debug] CONSTRUCT: camera::base
+FORWARDED RGBD FRAME #2stella_vslam started. mode=rgbd. Reading frames from stdin.
+[run_slam stdout] [2026-11-03 19:54:02.334] [debug] CONSTRUCT: camera::perspective
+
+[run_slam stdout] [2026-11-03 19:54:02.334] [debug] compute image bounds
+DEBUG: DEPTH callback invoked[run_slam stdout] [2026-11-03 19:54:02.335] [info] load orb_params "ORB for low-res simulation camera"
+[run_slam stdout] [2026-11-03 19:54:02.335] [debug] CONSTRUCT: data::camera_database
+
+[run_slam stdout] [2026-11-03 19:54:02.335] [debug] CONSTRUCT: data::map_database
+[run_slam stdout] [2026-11-03 19:54:02.335] [debug] CONSTRUCT: data::bow_database
+[run_slam stdout] [2026-11-03 19:54:02.335] [debug] CONSTRUCT: data::orb_params_database
+[run_slam stdout] [2026-11-03 19:54:02.339] [debug] CONSTRUCT: publish::frame_publisher
+[run_slam stdout] [2026-11-03 19:54:02.339] [debug] CONSTRUCT: publish::map_publisher
+[run_slam stdout] [2026-11-03 19:54:02.339] [debug] CONSTRUCT: module::initializer
+[run_slam stdout] [2026-11-03 19:54:02.339] [debug] CONSTRUCT: module::relocalizer
+[run_slam stdout] [2026-11-03 19:54:02.339] [debug] CONSTRUCT: tracking_module
+[run_slam stdout] [2026-11-03 19:54:02.339] [debug] CONSTRUCT: mapping_module
+[run_slam stdout] [2026-11-03 19:54:02.339] [debug] load mapping parameters
+[run_slam stdout] [2026-11-03 19:54:02.339] [debug] load monocular mappping parameters
+[run_slam stdout] [2026-11-03 19:54:02.339] [debug] Use baseline_dist_thr: 0.1
+[run_slam stdout] [2026-11-03 19:54:02.339] [debug] CONSTRUCT: loop_detector
+[run_slam stdout] [2026-11-03 19:54:02.339] [debug] CONSTRUCT: global_optimization_module
+[run_slam stdout] [2026-11-03 19:54:02.340] [info] startup SLAM system
+[run_slam stdout] [2026-11-03 19:54:02.340] [info] start mapping module
+[run_slam stdout] [2026-11-03 19:54:02.340] [info] start global optimization module
+DEBUG: depth conversion took 0.001s
+DEBUG: depth cached at 1793735642.913
+DEBUG: DEPTH callback invoked
+DEBUG: depth conversion took 0.001s
+DEBUG: depth cached at 1793735643.322
+DEBUG: DEPTH callback invoked
+[run_slam stdout] [2026-11-03 19:54:03.611] [info] new map created with 629 points: frame 0
+DEBUG: depth conversion took 0.001s
+DEBUG: depth cached at 1793735643.744
+[run_slam stdout] [2026-11-03 19:54:03.875] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 19:54:03.875] [info] local map tracking failed (curr_frm_=1)
+[run_slam stdout] [2026-11-03 19:54:03.875] [info] tracking lost: frame 1
+[run_slam stdout] [2026-11-03 19:54:03.875] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 19:54:03.875] [info] resetting system
+[run_slam stdout] [2026-11-03 19:54:03.878] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 19:54:03.880] [info] reset mapping module
+[run_slam stdout] [2026-11-03 19:54:03.880] [info] clear BoW database
+[run_slam stdout] [2026-11-03 19:54:03.880] [info] clear map database
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735644.162
+FORWARDED RGBD FRAME #3
+[run_slam stdout] [2026-11-03 19:54:04.856] [info] new map created with 629 points: frame 2
+DEBUG: depth conversion took 0.001s
+DEBUG: depth cached at 1793735644.921
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735646.008
+DEBUG: depth conversion took 0.002s
+DEBUG: depth cached at 1793735646.696
+FORWARDED RGBD FRAME #4
+[run_slam stdout] [2026-11-03 19:54:06.715] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 19:54:06.715] [info] local map tracking failed (curr_frm_=3)
+[run_slam stdout] [2026-11-03 19:54:06.715] [info] tracking lost: frame 3
+[run_slam stdout] [2026-11-03 19:54:06.715] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 19:54:06.715] [info] resetting system
+[run_slam stdout] [2026-11-03 19:54:06.716] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 19:54:06.717] [info] reset mapping module
+[run_slam stdout] [2026-11-03 19:54:06.717] [info] clear BoW database
+[run_slam stdout] [2026-11-03 19:54:06.717] [info] clear map database
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735647.948
+DEBUG: depth conversion took 0.002s
+DEBUG: depth cached at 1793735648.664
+FORWARDED RGBD FRAME #5
+[run_slam stdout] [2026-11-03 19:54:08.682] [info] new map created with 629 points: frame 4
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735649.819
+DEBUG: depth conversion took 0.003s
+DEBUG: depth cached at 1793735650.479
+FORWARDED RGBD FRAME #6
+[run_slam stdout] [2026-11-03 19:54:10.497] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 19:54:10.498] [info] local map tracking failed (curr_frm_=5)
+[run_slam stdout] [2026-11-03 19:54:10.498] [info] tracking lost: frame 5
+[run_slam stdout] [2026-11-03 19:54:10.498] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 19:54:10.498] [info] resetting system
+[run_slam stdout] [2026-11-03 19:54:10.499] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 19:54:10.502] [info] reset mapping module
+[run_slam stdout] [2026-11-03 19:54:10.502] [info] clear BoW database
+[run_slam stdout] [2026-11-03 19:54:10.503] [info] clear map database
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735651.626
+DEBUG: depth conversion took 0.002s
+DEBUG: depth cached at 1793735652.206
+FORWARDED RGBD FRAME #7
+[run_slam stdout] [2026-11-03 19:54:12.228] [info] new map created with 629 points: frame 6
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735653.389
+DEBUG: depth conversion took 0.009s
+DEBUG: depth cached at 1793735654.084
+FORWARDED RGBD FRAME #8
+[run_slam stdout] [2026-11-03 19:54:14.103] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 19:54:14.103] [info] local map tracking failed (curr_frm_=7)
+[run_slam stdout] [2026-11-03 19:54:14.103] [info] tracking lost: frame 7
+[run_slam stdout] [2026-11-03 19:54:14.103] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 19:54:14.103] [info] resetting system
+[run_slam stdout] [2026-11-03 19:54:14.103] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 19:54:14.105] [info] reset mapping module
+[run_slam stdout] [2026-11-03 19:54:14.105] [info] clear BoW database
+[run_slam stdout] [2026-11-03 19:54:14.106] [info] clear map database
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735655.257
+DEBUG: depth conversion took 0.001s
+DEBUG: depth cached at 1793735656.027
+FORWARDED RGBD FRAME #9
+[run_slam stdout] [2026-11-03 19:54:16.043] [info] new map created with 629 points: frame 8
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735657.204
+DEBUG: depth conversion took 0.002s
+DEBUG: depth cached at 1793735657.859
+FORWARDED RGBD FRAME #10
+[run_slam stdout] [2026-11-03 19:54:17.885] [warning] projection candidate not found
+[run_slam stdout] [2026-11-03 19:54:17.886] [info] local map tracking failed (curr_frm_=9)
+[run_slam stdout] [2026-11-03 19:54:17.886] [info] tracking lost: frame 9
+[run_slam stdout] [2026-11-03 19:54:17.888] [info] tracking lost within 5 sec after initialization
+[run_slam stdout] [2026-11-03 19:54:17.888] [info] resetting system
+[run_slam stdout] [2026-11-03 19:54:17.891] [info] reset global optimization module
+[run_slam stdout] [2026-11-03 19:54:17.891] [info] reset mapping module
+[run_slam stdout] [2026-11-03 19:54:17.892] [info] clear BoW database
+[run_slam stdout] [2026-11-03 19:54:17.892] [info] clear map database
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735658.992
+DEBUG: depth conversion took 0.004s
+DEBUG: depth cached at 1793735659.687
+FORWARDED RGBD FRAME #11
+[run_slam stdout] [2026-11-03 19:54:19.704] [info] new map created with 629 points: frame 10
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: RGB arrived at 1793735660.813
+Shutting down SLAM bridge...
+stella_vslam stopped. Processed 11 frames.
+DEBUG: depth conversion took 0.001s
+DEBUG: depth cached at 1793735661.536
+callback error
+Traceback (most recent call last):
+  File "/home/roy/turtlebot-maze/slam/slam_bridge.py", line 227, in _depth_callback
+    self.slam_proc.stdin.write(colour_bytes + depth_bytes)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: write to closed file
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+DEBUG: depth conversion took 0.002s
+DEBUG: depth cached at 1793735663.082
+DEBUG: DEPTH callback invoked
+DEBUG: RGB callback invoked
+SLAM bridge stopped.
+DEBUG: depth conversion took 0.003s
+DEBUG: depth cached at 1793735664.796

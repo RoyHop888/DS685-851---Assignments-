@@ -1,0 +1,52 @@
+{
+  "camera": "Samsung Galaxy S24 rear 1x video mode",
+  "resolution": [
+    848,
+    478
+  ],
+  "valid_frames": 10,
+  "accepted_files": [
+    "frame_0000.png",
+    "frame_0040.png",
+    "frame_0060.png",
+    "frame_0080.png",
+    "frame_0945.png",
+    "frame_0970.png",
+    "frame_1005.png",
+    "frame_1020.png",
+    "frame_1070.png",
+    "frame_1100.png"
+  ],
+  "camera_matrix": [
+    [
+      1125.5590174309896,
+      0.0,
+      410.6237583759444
+    ],
+    [
+      0.0,
+      1128.2696526057953,
+      220.3789731419206
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficients": [
+    -0.05970048396267949,
+    0.0,
+    -0.0014247344630267088,
+    0.004886571442919364,
+    0.0
+  ],
+  "rms_reprojection_error_px": 0.2021676472145746,
+  "stability_test_focal_difference_percent": 1.492,
+  "status": "Promising provisional video calibration",
+  "limitations": [
+    "No independent validation recording",
+    "Camera stabilization and crop consistency not independently verified",
+    "Does not satisfy the assignment's UVC camera requirement"
+  ]
+}

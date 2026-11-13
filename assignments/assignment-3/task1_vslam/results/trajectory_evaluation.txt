@@ -1,0 +1,12 @@
+Task 1: Custom Visual Odometry
+Dataset: KITTI Sequence 00
+Evaluated poses: 100
+Alignment method: Sim(3)
+Sim3 scale: 1.049256
+ATE RMSE: 2.0658 m
+Mean error: 1.6930 m
+Median error: 1.3651 m
+
+Note: Results cover only the first 100 poses.
+The implementation uses visual odometry with ORB features.
+This is not a complete loop-closing visual SLAM system.
