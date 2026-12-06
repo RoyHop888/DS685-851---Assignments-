@@ -1,0 +1,23 @@
+	Command being timed: "timeout --signal=TERM --kill-after=30s 600s /home/roy/.venvs/physical-ai-kdb/bin/python /home/roy/physical-ai-final-review/reports/KDB-FINAL-39.3-R12.4-20261206-025659/replay.py"
+	User time (seconds): 49.82
+	System time (seconds): 1.99
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:52.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 396612
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 21
+	Minor (reclaiming a frame) page faults: 175363
+	Voluntary context switches: 10914
+	Involuntary context switches: 2529
+	Swaps: 0
+	File system inputs: 72736
+	File system outputs: 32920
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

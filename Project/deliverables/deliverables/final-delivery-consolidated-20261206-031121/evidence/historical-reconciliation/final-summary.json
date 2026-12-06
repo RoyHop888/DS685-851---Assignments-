@@ -1,0 +1,26 @@
+{
+  "batch": "KDB-FINAL-33-R2",
+  "team": "team-roy",
+  "submission_1": "team-roy-17",
+  "submission_2": "team-roy-167",
+  "both_restorations": "PASS",
+  "tables_compared": 10,
+  "added_row_versions": 230,
+  "removed_row_versions": 2,
+  "submission_1_final_paper_literal_matches": 3,
+  "submission_2_final_paper_literal_matches": 159,
+  "git_repositories_inspected": 3,
+  "action_history_tables": {
+    "team-roy-17": [
+      "kdb.action_log"
+    ],
+    "team-roy-167": [
+      "kdb.action_log"
+    ]
+  },
+  "exactly_one_ingest_verified": false,
+  "matching_commits_verified": false,
+  "original_exports_modified": false,
+  "model_inference_executed": false,
+  "overall_status": "RECONCILIATION_COLLECTED"
+}

@@ -1,0 +1,20 @@
+{
+  "batch": "KDB-FINAL-34.2",
+  "team": "team-roy",
+  "row_versions_reconciled": 232,
+  "historical_administrative_matches": 3,
+  "historical_direct_scientific_matches": 0,
+  "additional_matching_action_versions": 4,
+  "removed_matching_action_versions": 0,
+  "model_versions_added": 9,
+  "model_versions_removed": 2,
+  "candidate_commits_inspected": 3,
+  "candidate_page_comparisons": 2,
+  "findings_draft_created": true,
+  "citation_exclusion_verified": false,
+  "exactly_one_ingest_verified": false,
+  "matching_commits_verified": false,
+  "original_exports_modified": false,
+  "model_inference_executed": false,
+  "overall_status": "DRAFT_AND_REVIEW_EVIDENCE_READY"
+}

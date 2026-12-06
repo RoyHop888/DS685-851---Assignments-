@@ -1,0 +1,16 @@
+{
+  "validation": {
+    "historical_findings": 41,
+    "persisted_findings": 41,
+    "matching_findings": 41,
+    "new_or_changed_findings": 0,
+    "removed_or_changed_findings": 0
+  },
+  "grounding": {
+    "historical_findings": 46,
+    "persisted_findings": 46,
+    "matching_findings": 37,
+    "new_or_changed_findings": 9,
+    "removed_or_changed_findings": 9
+  }
+}

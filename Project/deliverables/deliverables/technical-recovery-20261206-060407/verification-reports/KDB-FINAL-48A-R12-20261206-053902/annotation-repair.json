@@ -1,0 +1,122 @@
+{
+  "historical": {
+    "repaired": [
+      {
+        "name": "2502.19645.pdf",
+        "marks": 4,
+        "source_ids": [
+          "seed-fine-tuning-1",
+          "seed-pretraining-1",
+          "seed-aloha-1",
+          "seed-lora-fine-tuning-1"
+        ],
+        "original_sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596",
+        "annotated_sha256": "2dbd49fb4d9299578de3b8ed95c29f76e666a608d0bb989b6fe60f32ef8c405f",
+        "newly_generated": true,
+        "registered_in_lake": false
+      },
+      {
+        "name": "2405.05941.pdf",
+        "marks": 2,
+        "source_ids": [
+          "seed-simpler-1",
+          "seed-google-robot-1"
+        ],
+        "original_sha256": "6a9481f3c0fc43fa6736e5f5fc8ddb72ebf05aad7dbd0ff31721e4d6bffec9e5",
+        "annotated_sha256": "0560a5b8681f6ba764a9971f926625d45579ff85c3cbdd0d9e48fc18545f819d",
+        "newly_generated": true,
+        "registered_in_lake": false
+      }
+    ],
+    "blocked": [
+      {
+        "source_id": "seed-libero-plus-1",
+        "reason": "Historical exclusion review required"
+      },
+      {
+        "source_id": "seed-background-texture-1",
+        "reason": "Historical exclusion review required"
+      },
+      {
+        "source_id": "seed-camera-viewpoint-1",
+        "reason": "Historical exclusion review required"
+      },
+      {
+        "source_id": "seed-language-instruction-1",
+        "reason": "Historical exclusion review required"
+      },
+      {
+        "source_id": "seed-light-conditions-1",
+        "reason": "Historical exclusion review required"
+      },
+      {
+        "source_id": "seed-object-layout-1",
+        "reason": "Historical exclusion review required"
+      },
+      {
+        "source_id": "seed-perturbation-1",
+        "reason": "Historical exclusion review required"
+      },
+      {
+        "source_id": "seed-robot-initial-state-1",
+        "reason": "Historical exclusion review required"
+      },
+      {
+        "source_id": "seed-sensor-noise-1",
+        "reason": "Historical exclusion review required"
+      }
+    ],
+    "highlights_added": 6
+  },
+  "persisted": {
+    "repaired": [
+      {
+        "name": "2502.19645.pdf",
+        "marks": 4,
+        "source_ids": [
+          "seed-fine-tuning-1",
+          "seed-pretraining-1",
+          "seed-aloha-1",
+          "seed-lora-fine-tuning-1"
+        ],
+        "original_sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596",
+        "annotated_sha256": "2dbd49fb4d9299578de3b8ed95c29f76e666a608d0bb989b6fe60f32ef8c405f",
+        "newly_generated": true,
+        "registered_in_lake": false
+      },
+      {
+        "name": "2510.13626.pdf",
+        "marks": 9,
+        "source_ids": [
+          "seed-libero-plus-1",
+          "seed-background-texture-1",
+          "seed-camera-viewpoint-1",
+          "seed-language-instruction-1",
+          "seed-light-conditions-1",
+          "seed-object-layout-1",
+          "seed-perturbation-1",
+          "seed-robot-initial-state-1",
+          "seed-sensor-noise-1"
+        ],
+        "original_sha256": "661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7",
+        "annotated_sha256": "07263b8b31a2c6e3b8d827f870817ff6a09205e3ef686ce61be189cff80ed7d6",
+        "newly_generated": true,
+        "registered_in_lake": false
+      },
+      {
+        "name": "2405.05941.pdf",
+        "marks": 2,
+        "source_ids": [
+          "seed-simpler-1",
+          "seed-google-robot-1"
+        ],
+        "original_sha256": "6a9481f3c0fc43fa6736e5f5fc8ddb72ebf05aad7dbd0ff31721e4d6bffec9e5",
+        "annotated_sha256": "0560a5b8681f6ba764a9971f926625d45579ff85c3cbdd0d9e48fc18545f819d",
+        "newly_generated": true,
+        "registered_in_lake": false
+      }
+    ],
+    "blocked": [],
+    "highlights_added": 15
+  }
+}

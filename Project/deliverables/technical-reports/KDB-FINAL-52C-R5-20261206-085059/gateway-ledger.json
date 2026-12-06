@@ -1,0 +1,16 @@
+{
+  "budget": 4096,
+  "observed_tokens": 29,
+  "remaining_tokens": 4067,
+  "accounting_complete": true,
+  "events": [
+    {
+      "status": "success",
+      "prompt_tokens": 27,
+      "completion_tokens": 2,
+      "total_tokens": 29,
+      "elapsed_seconds": 91.98938948399154,
+      "cumulative_tokens": 29
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "kdb.action_log": {
+    "before_count": 137,
+    "after_count": 163,
+    "net_change": 26,
+    "added_versions": 26,
+    "removed_versions": 0
+  },
+  "kdb.media": {
+    "before_count": 63,
+    "after_count": 75,
+    "net_change": 12,
+    "added_versions": 12,
+    "removed_versions": 0
+  },
+  "main.analyses": {
+    "before_count": 0,
+    "after_count": 1,
+    "net_change": 1,
+    "added_versions": 1,
+    "removed_versions": 0
+  },
+  "main.computations": {
+    "before_count": 0,
+    "after_count": 0,
+    "net_change": 0,
+    "added_versions": 0,
+    "removed_versions": 0
+  },
+  "main.contested": {
+    "before_count": 0,
+    "after_count": 0,
+    "net_change": 0,
+    "added_versions": 0,
+    "removed_versions": 0
+  },
+  "main.datasets": {
+    "before_count": 3,
+    "after_count": 3,
+    "net_change": 0,
+    "added_versions": 0,
+    "removed_versions": 0
+  },
+  "main.models": {
+    "before_count": 20,
+    "after_count": 27,
+    "net_change": 7,
+    "added_versions": 9,
+    "removed_versions": 2
+  },
+  "main.papers": {
+    "before_count": 30,
+    "after_count": 31,
+    "net_change": 1,
+    "added_versions": 1,
+    "removed_versions": 0
+  },
+  "main.results": {
+    "before_count": 0,
+    "after_count": 180,
+    "net_change": 180,
+    "added_versions": 180,
+    "removed_versions": 0
+  },
+  "main.trained_on": {
+    "before_count": 4,
+    "after_count": 5,
+    "net_change": 1,
+    "added_versions": 1,
+    "removed_versions": 0
+  }
+}

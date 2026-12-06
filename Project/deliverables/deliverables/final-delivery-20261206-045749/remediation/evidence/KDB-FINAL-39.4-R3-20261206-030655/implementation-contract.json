@@ -1,0 +1,16 @@
+{
+  "ingest": {
+    "check": "(ctx: 'Context', rows: 'list[str]') -> 'Checked'",
+    "extract": "(agent: 'Agent[Chunk, ChunkFacts]', pdf: 'Path', pages: 'list[int]', prompt: 'str') -> 'ChunkFacts'",
+    "ingest": "(ctx: 'Context', pdf: 'Path', agent: 'Agent[Chunk, ChunkFacts]', context: 'int', pages_per_chunk: 'int' = 1, origin: 'str | None' = None) -> 'Ingested'",
+    "make_agent": "(model, root: 'Path | None' = None, settings: 'dict | None' = None) -> 'Agent[Chunk, ChunkFacts]'",
+    "register": "(ctx: 'Context', pdf: 'Path', origin: 'str | None' = None) -> 'Paper'",
+    "write_rows": "(ctx: 'Context', paper: 'Paper', facts: 'list[Fact]') -> 'list[str]'"
+  },
+  "scientific_ingestion_gate": {
+    "slug": "(value)",
+    "trusted_context": "(ctx)",
+    "trusted_references": "(ctx)",
+    "validate_before_registration": "(ctx, pdf, facts)"
+  }
+}

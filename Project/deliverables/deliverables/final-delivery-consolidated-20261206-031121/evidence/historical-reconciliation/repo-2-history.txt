@@ -1,0 +1,33 @@
+3e22a3f63aa0f02e74304f305199c87d51e03562 | 2026-11-14T05:57:06Z | Bump opentelemetry-api from 1.45.1 to 1.45.2 in /starter
+5f357437d1fa5e1c845822c0a2e7e8d3803c193a | 2026-11-04T23:55:37Z | Bump pypdf from 6.21.2 to 6.21.4 in /starter
+e28da00f888522e7f6cf2267d9761bcc66603b03 | 2026-11-04T23:50:13Z | Bump pypdf from 6.21.2 to 6.21.4
+8c9a7da38fe0980035c436243c9a3c0606acbe01 | 2026-10-26T17:08:40-04:00 | Merge pull request #3 from pantelis/starter-pin-0.3.1
+7a6a12fb138a415f5ffb28903cbea0ec0a93b1b3 | 2026-10-26T17:08:34-04:00 | Starter: pin physical-ai-kdb v0.3.1 and kdb-tools v0.5.1
+097ff98891fa049542e9efd0d6d7ce80d56504e3 | 2026-10-26T17:07:39-04:00 | Merge pull request #2 from pantelis/release-0.3.1
+4df07c62fc438207263ef2b4a0df712f3cbfb6b9 | 2026-10-26T17:07:13-04:00 | physical-ai-kdb 0.3.1: pin kdb-tools v0.5.1
+3580ae6d3ad4b351979e0f49591f258dea73133c | 2026-10-26T08:57:49-04:00 | Merge pull request #1 from pantelis/ontology
+f185854fa2a6c97e350865decbe39f5b88d7fe71 | 2026-10-26T07:47:22-04:00 | Starter: rerunning lake init keeps a binding a person extended
+11c0cc57c282a243bd117df673aa56c572184299 | 2026-10-25T23:16:39-04:00 | Starter: pin kdb-tools v0.5.0 and physical-ai-kdb v0.3.0
+58da033fbf47ca6d11e597cf84a21c041b9e611c | 2026-10-25T23:15:07-04:00 | physical-ai-kdb 0.3.0: the VLA profile on the kdb-tools 0.5.0 model
+793ad8560011b830dfd6ad78dabf122a0ac2154c | 2026-10-24T08:53:39-04:00 | Build the starter on the common agent in kdb-tools 0.4.0
+507e92e12d050b6260b79af151c270faa0ab0c6d | 2026-10-24T08:53:29-04:00 | Move the VLA profile to kdb-tools v0.4.0
+e6cfb87dee5704935cb6682d8876fb5a3e5fe0fa | 2026-10-24T06:55:19-04:00 | starter: reasoning_effort in kdb.toml
+4bcc2d341a8780df16548df29db5ac1e15d28be1 | 2026-10-24T06:31:52-04:00 | Models and agents: Pydantic AI only, local or OpenRouter models
+6018b1b737125fa65a80e271a7931096b9a469f2 | 2026-10-24T06:26:09-04:00 | Add a starter for the student's Pydantic AI agent
+dc898621bfc970feb9c37e28cffd26f46bb849fe | 2026-10-24T06:25:40-04:00 | Pin kdb-tools v0.3.0
+2edbe245981c39154c67571df7a536b9cbb2b501 | 2026-10-24T06:14:00-04:00 | README: remove the remaining AI-writing patterns
+7db431efecf55dba05f79a22f702bbb9033b73aa | 2026-10-24T06:02:17-04:00 | README: plainer prose
+ecb3dd33e1d11621dc7ead4dfb45286c4fe1f503 | 2026-10-24T05:42:39-04:00 | README: list the student's tasks in order
+6327570008768b529250804cd27187a92d99a005 | 2026-10-24T05:40:48-04:00 | Remove the leftover Pi package and skill
+8a045a75e9f2b0bed9b8e64e411040fd0273f7e8 | 2026-10-24T05:39:03-04:00 | README: why a kDB matters, and the design choices behind the tools
+a45a419a9c68b4768c46006ce042f91d0efdea64 | 2026-10-24T05:24:27-04:00 | Become the VLA profile for kdb-tools 0.2.0
+317ca6875f4d6349edea380f8ccd934b3fa1e243 | 2026-10-24T04:49:12-04:00 | okf-diff: a frontmatter change needs a new generated stamp
+aa107c838dc716417a7d80f5a87906a64d9c0fa2 | 2026-10-24T04:49:12-04:00 | README: show where the tools fit in the project
+8fa8918f766c0d65780895bfc69dafa9d04f1ce4 | 2026-10-23T10:26:47-04:00 | Require Python 3.11 so the lock no longer holds a vulnerable Pillow
+2776842c63e0f9752cfddf86c07e8f4a2adb1b3e | 2026-10-23T10:19:25-04:00 | Add the datasets ontologies and reject quotes spliced across columns
+4242106e196aed801275c300d27b5273c2a49e5d | 2026-10-23T09:28:40-04:00 | Rename the project to Physical AI kDB
+79ed3fa450759fbe435f3a608ad1c0d144124e2a | 2026-10-23T08:24:56-04:00 | Add the seed ontology, okf-seed, and term rules for Results
+377d55231be82fd85739a0059a05bea63b09fd9f | 2026-10-23T05:55:24-04:00 | Highlight one box per line, and add a helper that writes the highlights
+e6791ef9a0203d9506ee6def4b8e202c705d3b6f | 2026-10-23T05:28:30-04:00 | Match quotes on the page's characters, and explain what went wrong
+dbde5184e45b8a7276b0834a723fcb08d410287e | 2026-10-22T20:06:54-04:00 | Add okf-validate, okf-ground and okf-diff, and the okf-checks Pi skill
+2aeebdafa4f8cf772019f4f0adc4e144af9e0ae9 | 2026-10-22T19:00:10-04:00 | Start the Physical AI Wiki student project repository

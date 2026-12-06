@@ -1,0 +1,1 @@
+{"model":"qwen2.5:3b-kdb-8192","created_at":"2026-12-06T11:01:01.949956224Z","message":{"role":"assistant","content":"{\n  \"answerable\": true,\n  \"answer\": 4\n}"},"done":true,"done_reason":"stop","total_duration":3252243135,"load_duration":10422899,"prompt_eval_count":38,"prompt_eval_cached_count":25,"prompt_eval_duration":769750000,"eval_count":17,"eval_duration":2465272000}

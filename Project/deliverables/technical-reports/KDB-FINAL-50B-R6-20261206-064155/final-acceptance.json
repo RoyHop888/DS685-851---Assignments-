@@ -1,0 +1,24 @@
+{
+  "okf-validate": {
+    "exit_code": 0,
+    "errors": 0,
+    "warnings": 0,
+    "checked": null,
+    "ok": true
+  },
+  "okf-ground": {
+    "exit_code": 0,
+    "errors": 0,
+    "warnings": 0,
+    "checked": 714,
+    "ok": true
+  },
+  "team": "team-roy",
+  "saved_answer_bundle_acceptance": "PASS",
+  "annotations_restored": 3,
+  "scientific_tables_unchanged": true,
+  "previous_analysis_preserved": true,
+  "autonomous_save_demonstrated": false,
+  "model_inference": false,
+  "official_submissions_modified": false
+}

@@ -1,0 +1,12 @@
+{
+  "validation": {
+    "status": "FINDINGS_PRESENT",
+    "finding_count": 41,
+    "result_type": "Report"
+  },
+  "grounding": {
+    "status": "FINDINGS_PRESENT",
+    "finding_count": 46,
+    "result_type": "Report"
+  }
+}

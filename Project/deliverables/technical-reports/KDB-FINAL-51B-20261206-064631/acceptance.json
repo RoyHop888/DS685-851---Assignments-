@@ -1,0 +1,18 @@
+{
+  "team": "team-roy",
+  "implementation_isolated": true,
+  "numerical_citation_guard": "IMPLEMENTED",
+  "constrained_qa_integration": "PASS",
+  "cli_pre_save_integration": "PASS",
+  "targeted_tests": "PASS",
+  "import_verification": "PASS",
+  "percentage_value_enforcement": true,
+  "same_page_citation_completion": true,
+  "ambiguous_evidence_rejection": true,
+  "full_semantic_entailment": false,
+  "full_unit_validation": false,
+  "autonomous_save_demonstrated": false,
+  "model_inference": false,
+  "database_modified": false,
+  "official_submissions_modified": false
+}

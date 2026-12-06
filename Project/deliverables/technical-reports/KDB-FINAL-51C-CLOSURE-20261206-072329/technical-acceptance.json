@@ -1,0 +1,47 @@
+{
+  "team": "team-roy",
+  "qa_exit_code": 0,
+  "runner_reload_events": 0,
+  "scientific_tables_unchanged": true,
+  "old_analyses_preserved": true,
+  "new_analysis_count": 1,
+  "new_action_count": 1,
+  "new_analysis_iris": [
+    "https://data.aegean.ai/vla/team-roy/analyses/47f6943e9d7d4fae9775902f5f79d91e"
+  ],
+  "new_action_ids": [
+    "20261206T121441.874320Z-b91f768f"
+  ],
+  "answerable": true,
+  "claims": 2,
+  "percentage_claims_checked": 2,
+  "source_documents": [
+    "2406.09246.pdf",
+    "2510.13626.pdf"
+  ],
+  "citation_guard_verification": "PASS",
+  "saved_answer_matches": true,
+  "show_output_present": true,
+  "semantic_correctness": "LOCAL REVIEW REQUIRED",
+  "autonomous_save_demonstrated": true,
+  "history_exit_code": 0,
+  "history_saved_analysis_found": true,
+  "okf-validate": {
+    "exit_code": 0,
+    "errors": 0,
+    "warnings": 0,
+    "checked": null,
+    "status": "PASS"
+  },
+  "okf-ground": {
+    "exit_code": 0,
+    "errors": 0,
+    "warnings": 0,
+    "checked": 714,
+    "status": "PASS"
+  },
+  "technical_demo_acceptance": "PASS",
+  "official_submissions_modified": false,
+  "grounding_preserved_database": true,
+  "repeated_model_inference": false
+}

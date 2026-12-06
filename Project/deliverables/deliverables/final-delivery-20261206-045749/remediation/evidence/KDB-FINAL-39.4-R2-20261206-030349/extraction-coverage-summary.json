@@ -1,0 +1,285 @@
+{
+  "pages_processed": 32,
+  "empty_checkpoint_pages": [
+    10,
+    25,
+    32
+  ],
+  "documentary_candidates": 87,
+  "candidate_categories": {
+    "model": 67,
+    "benchmark": 11,
+    "result": 3,
+    "dataset": 6
+  },
+  "numeric_candidates_by_category": {},
+  "result_candidates_missing_fields": {
+    "model_name": 3,
+    "benchmark_name": 3,
+    "task_name": 3,
+    "suite_name": 3,
+    "embodiment_name": 3,
+    "metric": 3,
+    "value": 3
+  },
+  "page_summary": [
+    {
+      "pages": [
+        1
+      ],
+      "candidate_counts": {
+        "model": 1
+      }
+    },
+    {
+      "pages": [
+        2
+      ],
+      "candidate_counts": {
+        "model": 1
+      }
+    },
+    {
+      "pages": [
+        3
+      ],
+      "candidate_counts": {
+        "benchmark": 4
+      }
+    },
+    {
+      "pages": [
+        4
+      ],
+      "candidate_counts": {
+        "model": 3
+      }
+    },
+    {
+      "pages": [
+        5
+      ],
+      "candidate_counts": {
+        "model": 3
+      }
+    },
+    {
+      "pages": [
+        6
+      ],
+      "candidate_counts": {
+        "result": 2
+      }
+    },
+    {
+      "pages": [
+        7
+      ],
+      "candidate_counts": {
+        "model": 3
+      }
+    },
+    {
+      "pages": [
+        8
+      ],
+      "candidate_counts": {
+        "benchmark": 1,
+        "dataset": 2,
+        "result": 1
+      }
+    },
+    {
+      "pages": [
+        9
+      ],
+      "candidate_counts": {
+        "model": 1,
+        "benchmark": 1
+      }
+    },
+    {
+      "pages": [
+        10
+      ],
+      "candidate_counts": {}
+    },
+    {
+      "pages": [
+        11
+      ],
+      "candidate_counts": {
+        "model": 5
+      }
+    },
+    {
+      "pages": [
+        12
+      ],
+      "candidate_counts": {
+        "model": 2,
+        "dataset": 1
+      }
+    },
+    {
+      "pages": [
+        13
+      ],
+      "candidate_counts": {
+        "model": 3
+      }
+    },
+    {
+      "pages": [
+        14
+      ],
+      "candidate_counts": {
+        "model": 4
+      }
+    },
+    {
+      "pages": [
+        15
+      ],
+      "candidate_counts": {
+        "model": 4
+      }
+    },
+    {
+      "pages": [
+        16
+      ],
+      "candidate_counts": {
+        "dataset": 1,
+        "model": 3
+      }
+    },
+    {
+      "pages": [
+        17
+      ],
+      "candidate_counts": {
+        "model": 3
+      }
+    },
+    {
+      "pages": [
+        18
+      ],
+      "candidate_counts": {
+        "model": 2,
+        "benchmark": 2
+      }
+    },
+    {
+      "pages": [
+        19
+      ],
+      "candidate_counts": {
+        "dataset": 2
+      }
+    },
+    {
+      "pages": [
+        20
+      ],
+      "candidate_counts": {
+        "model": 7
+      }
+    },
+    {
+      "pages": [
+        21
+      ],
+      "candidate_counts": {
+        "model": 1
+      }
+    },
+    {
+      "pages": [
+        22
+      ],
+      "candidate_counts": {
+        "model": 2
+      }
+    },
+    {
+      "pages": [
+        23
+      ],
+      "candidate_counts": {
+        "model": 3
+      }
+    },
+    {
+      "pages": [
+        24
+      ],
+      "candidate_counts": {
+        "model": 1
+      }
+    },
+    {
+      "pages": [
+        25
+      ],
+      "candidate_counts": {}
+    },
+    {
+      "pages": [
+        26
+      ],
+      "candidate_counts": {
+        "model": 1,
+        "benchmark": 1
+      }
+    },
+    {
+      "pages": [
+        27
+      ],
+      "candidate_counts": {
+        "model": 2
+      }
+    },
+    {
+      "pages": [
+        28
+      ],
+      "candidate_counts": {
+        "model": 4
+      }
+    },
+    {
+      "pages": [
+        29
+      ],
+      "candidate_counts": {
+        "model": 4
+      }
+    },
+    {
+      "pages": [
+        30
+      ],
+      "candidate_counts": {
+        "model": 4
+      }
+    },
+    {
+      "pages": [
+        31
+      ],
+      "candidate_counts": {
+        "benchmark": 2
+      }
+    },
+    {
+      "pages": [
+        32
+      ],
+      "candidate_counts": {}
+    }
+  ],
+  "scientific_completeness_certified": false
+}

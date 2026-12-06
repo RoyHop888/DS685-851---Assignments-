@@ -1,0 +1,30 @@
+{
+  "historical-validation": [
+    "level",
+    "message",
+    "path",
+    "rule",
+    "source_id"
+  ],
+  "historical-grounding": [
+    "level",
+    "message",
+    "path",
+    "rule",
+    "source_id"
+  ],
+  "persisted-validation": [
+    "level",
+    "message",
+    "path",
+    "rule",
+    "source_id"
+  ],
+  "persisted-grounding": [
+    "level",
+    "message",
+    "path",
+    "rule",
+    "source_id"
+  ]
+}

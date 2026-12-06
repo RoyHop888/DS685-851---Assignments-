@@ -1,0 +1,19 @@
+{
+  "team": "team-roy",
+  "changes": [
+    "Add runtime configuration and timing",
+    "Use configured local model",
+    "Bound model request duration",
+    "Expand retrieval candidate pool",
+    "Diversify retrieved evidence rows",
+    "Bound evidence without truncating quotations",
+    "Refuse when no usable evidence remains",
+    "Disable repeated generation attempts",
+    "Add bounded generation and progress logging",
+    "Reuse retrieved evidence object"
+  ],
+  "before_sha256": "3116f6a4ec5bffb8a0d34ab02226494e40c545307727857e9634f6d277b966ed",
+  "after_sha256": "2acc4b0b526ef280b7ca79c80fe0ed9174bc8e18c6df063f69b102c5267d7dfc",
+  "syntax_verified": true,
+  "runtime_verified": false
+}

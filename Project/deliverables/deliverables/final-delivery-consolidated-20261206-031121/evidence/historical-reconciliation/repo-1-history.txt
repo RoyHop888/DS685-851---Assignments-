@@ -1,0 +1,4 @@
+9909a418fceb5b14efcd06190034ef6f977b6aec | 2026-11-30T10:49:05-05:00 | Finalize team-roy validated snapshot 167 and evaluation documentation
+bb3da97023884fc09a54c2bc7154f6f1940e715b | 2026-11-24T15:58:11-05:00 | Add RAG baseline evaluation and findings report
+8a9d37d9ecba6cf74c4140353f803a00abd52de3 | 2026-11-24T08:19:08-05:00 | Implement and test answer history, saving, and evidence display
+459f74672e307d37aa8f56cb99e48bdb411ff893 | 2026-11-23T23:11:32-05:00 | Implement Physical AI knowledge database and ingestion pipeline

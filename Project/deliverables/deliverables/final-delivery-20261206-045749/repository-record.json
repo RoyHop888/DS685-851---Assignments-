@@ -1,0 +1,10 @@
+{
+  "repository": "/home/roy/physical-ai-kdb-git/repository",
+  "head": "9909a418fceb5b14efcd06190034ef6f977b6aec",
+  "bare_repository": false,
+  "inside_work_tree": false,
+  "branch": "main",
+  "working_tree_status": "NOT_APPLICABLE",
+  "remote_origin": "https://github.com/RoyHop888/physical-ai-kdb.git",
+  "latest_commit": "9909a418fceb5b14efcd06190034ef6f977b6aec\nMon Nov 30 10:49:05 2026 -0500\nFinalize team-roy validated snapshot 167 and evaluation documentation"
+}

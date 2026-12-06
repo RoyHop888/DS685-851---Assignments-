@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-327",
+  "object": "chat.completion",
+  "created": 1796565164,
+  "model": "qwen2.5:3b-kdb-8192",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "4"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 27,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 2,
+    "total_tokens": 29
+  }
+}

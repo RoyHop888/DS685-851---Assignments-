@@ -1,0 +1,58 @@
+{
+  "team": "team-roy",
+  "questions": 2,
+  "planned_runs": 4,
+  "execution_passes": 0,
+  "strict_budget_certified": false,
+  "scientific_superiority_certified": false,
+  "runs": [
+    {
+      "question": "Q03",
+      "system": "kdb",
+      "client_exit": 0,
+      "answer_present": true,
+      "generation_tokens": 0,
+      "server_generation_calls": 1,
+      "ledger_successful_calls": 0,
+      "observed_accounting_pass": false,
+      "scientific_accuracy": "LOCAL_REVIEW_REQUIRED",
+      "execution_pass": false
+    },
+    {
+      "question": "Q03",
+      "system": "paperqa2",
+      "client_exit": 1,
+      "answer_present": false,
+      "generation_tokens": 0,
+      "server_generation_calls": 0,
+      "ledger_successful_calls": 0,
+      "observed_accounting_pass": true,
+      "scientific_accuracy": "LOCAL_REVIEW_REQUIRED",
+      "execution_pass": false
+    },
+    {
+      "question": "Q05",
+      "system": "kdb",
+      "client_exit": 1,
+      "answer_present": false,
+      "generation_tokens": 0,
+      "server_generation_calls": 0,
+      "ledger_successful_calls": 0,
+      "observed_accounting_pass": true,
+      "scientific_accuracy": "LOCAL_REVIEW_REQUIRED",
+      "execution_pass": false
+    },
+    {
+      "question": "Q05",
+      "system": "paperqa2",
+      "client_exit": 1,
+      "answer_present": false,
+      "generation_tokens": 0,
+      "server_generation_calls": 0,
+      "ledger_successful_calls": 0,
+      "observed_accounting_pass": true,
+      "scientific_accuracy": "LOCAL_REVIEW_REQUIRED",
+      "execution_pass": false
+    }
+  ]
+}

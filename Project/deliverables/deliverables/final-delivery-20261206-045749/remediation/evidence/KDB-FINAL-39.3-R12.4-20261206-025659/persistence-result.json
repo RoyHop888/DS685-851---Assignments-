@@ -1,0 +1,10 @@
+{
+  "result_type": "Ingested",
+  "available_attributes": [
+    "checked",
+    "facts",
+    "paper",
+    "rows"
+  ],
+  "ingestion_returned_successfully": true
+}

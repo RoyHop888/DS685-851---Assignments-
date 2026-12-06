@@ -1,0 +1,15 @@
+{
+  "team": "team-roy",
+  "execution_exit": 0,
+  "unanswerable_refusal": "PASS",
+  "answer": {
+    "answerable": false,
+    "claims": [],
+    "note": ""
+  },
+  "multipaper_execution": "PASS",
+  "multipaper_answer_quality": "FAIL",
+  "saved_answer_verified": false,
+  "paperqa2_comparison_verified": false,
+  "qa_work_status": "PARTIAL"
+}

@@ -1,0 +1,9 @@
+{
+  "orphan_training_models": 0,
+  "orphan_training_datasets": 0,
+  "orphan_result_models": 0,
+  "null_result_values": 0,
+  "numerical_result_count": 0,
+  "relationship_status": "PASS",
+  "numerical_coverage": "NOT_DEMONSTRATED"
+}

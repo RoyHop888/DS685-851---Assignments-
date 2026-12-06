@@ -1,0 +1,16 @@
+{
+  "historical": {
+    "exit_code": 1,
+    "errors": 9,
+    "warnings": 0,
+    "checked": 73,
+    "ok": false
+  },
+  "persisted": {
+    "exit_code": 0,
+    "errors": 0,
+    "warnings": 0,
+    "checked": 82,
+    "ok": true
+  }
+}

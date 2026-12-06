@@ -1,0 +1,62 @@
+{
+  "main.papers": {
+    "before": 30,
+    "after": 31,
+    "added_versions": 1,
+    "removed_versions": 0
+  },
+  "main.models": {
+    "before": 20,
+    "after": 21,
+    "added_versions": 2,
+    "removed_versions": 1
+  },
+  "main.datasets": {
+    "before": 3,
+    "after": 3,
+    "added_versions": 0,
+    "removed_versions": 0
+  },
+  "main.trained_on": {
+    "before": 4,
+    "after": 4,
+    "added_versions": 0,
+    "removed_versions": 0
+  },
+  "main.results": {
+    "before": 0,
+    "after": 0,
+    "added_versions": 0,
+    "removed_versions": 0
+  },
+  "main.analyses": {
+    "before": 0,
+    "after": 0,
+    "added_versions": 0,
+    "removed_versions": 0
+  },
+  "main.computations": {
+    "before": 0,
+    "after": 0,
+    "added_versions": 0,
+    "removed_versions": 0
+  },
+  "main.contested": {
+    "before": 0,
+    "after": 0,
+    "added_versions": 0,
+    "removed_versions": 0
+  },
+  "kdb.media": {
+    "before": 63,
+    "after": 64,
+    "added_versions": 1,
+    "removed_versions": 0
+  },
+  "kdb.action_log": {
+    "before": 137,
+    "after": 140,
+    "added_versions": 3,
+    "removed_versions": 0
+  }
+}

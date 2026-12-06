@@ -1,0 +1,84 @@
+{
+  "team": "team-roy",
+  "generation_model": "qwen2.5:3b-kdb-8192",
+  "embedding_model": "nomic-embed-text",
+  "generation_endpoint": "http://127.0.0.1:11434/v1",
+  "python_loopback_guard": true,
+  "os_level_network_isolation": false,
+  "import": "PASS",
+  "configuration": "PASS",
+  "generation": "PASS",
+  "embedding": "PASS",
+  "document_indexing": "PASS",
+  "answer_generation": "PENDING",
+  "citation_smoke_test": "PENDING",
+  "token_accounting": "PENDING",
+  "scientific_documents_processed": false,
+  "database_modified": false,
+  "official_submissions_modified": false,
+  "blocked_connections": [],
+  "model_requests": [
+    {
+      "type": "embedding",
+      "model": "openai/nomic-embed-text",
+      "status": "PASS",
+      "prompt_tokens": 12,
+      "total_tokens": 12,
+      "elapsed_seconds": 3.04
+    },
+    {
+      "type": "embedding",
+      "model": "openai/nomic-embed-text",
+      "status": "PASS",
+      "prompt_tokens": 43,
+      "total_tokens": 43,
+      "elapsed_seconds": 0.09
+    },
+    {
+      "type": "embedding",
+      "model": "openai/nomic-embed-text",
+      "status": "PASS",
+      "prompt_tokens": 43,
+      "total_tokens": 43,
+      "elapsed_seconds": 0.59
+    },
+    {
+      "type": "embedding",
+      "model": "openai/nomic-embed-text",
+      "status": "PASS",
+      "prompt_tokens": 20,
+      "total_tokens": 20,
+      "elapsed_seconds": 0.06
+    },
+    {
+      "type": "generation",
+      "model": "openai/qwen2.5:3b-kdb-8192",
+      "status": "FAIL",
+      "error": "Timeout",
+      "elapsed_seconds": 750.75
+    },
+    {
+      "type": "generation",
+      "model": "openai/qwen2.5:3b-kdb-8192",
+      "status": "STARTED"
+    }
+  ],
+  "metadata_enrichment_disabled": true,
+  "evidence_skip_summary": true,
+  "native_evidence_retrieval": true,
+  "baseline_configuration": "offline-native-retrieval-no-summary",
+  "synthetic_generation_answer": "4",
+  "generation_reused": true,
+  "generation_evidence": "/home/roy/physical-ai-final-review/reports/KDB-FINAL-52B-R2-20261206-074910/final-acceptance.json",
+  "indexed_documents": 2,
+  "indexed_text_chunks": 2,
+  "integration_exit_code": 124,
+  "blocked_connection_count": 0,
+  "offline_connection_smoke_test": "PASS",
+  "evidence_context_test": "FAIL_OR_UNVERIFIED",
+  "default_baseline_preserved": true,
+  "installed_package_modified": false,
+  "repeated_arithmetic_inference": false,
+  "benchmark_executed": false,
+  "strict_synthetic_acceptance": "PARTIAL"
+}

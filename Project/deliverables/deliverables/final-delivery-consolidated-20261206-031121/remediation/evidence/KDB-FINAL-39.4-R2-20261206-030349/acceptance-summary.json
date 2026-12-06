@@ -1,0 +1,26 @@
+{
+  "database_validation": {
+    "status": "FINDINGS_PRESENT",
+    "finding_count": 41,
+    "result_type": "Report"
+  },
+  "evidence_grounding": {
+    "status": "FINDINGS_PRESENT",
+    "finding_count": 46,
+    "result_type": "Report"
+  },
+  "relationship_integrity": "PASS",
+  "numerical_result_count": 0,
+  "documentary_candidates": 87,
+  "candidate_categories": {
+    "model": 67,
+    "benchmark": 11,
+    "result": 3,
+    "dataset": 6
+  },
+  "scientific_reason_review": "PENDING",
+  "transactional_atomicity": "UNVERIFIED",
+  "downstream_query_compatibility": "PENDING",
+  "scientific_completeness_certified": false,
+  "permanent_promotion": false
+}

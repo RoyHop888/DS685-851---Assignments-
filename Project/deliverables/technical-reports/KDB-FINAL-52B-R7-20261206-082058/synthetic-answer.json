@@ -1,0 +1,87 @@
+{
+  "id": "06bb5bac-95ee-41d3-9397-bb7a78706620",
+  "question": "What success rates were reported for the fictional Orion and Vega sorting systems? Cite both documents.",
+  "answer": "The success rates for the fictional sorting systems Orion and Vega were reported in two separate studies, as documented in Fictional Study A and Fictional Study B.\n\nFor the fictional Orion sorting system, evaluated in Fictional Study A, the success rate was 82 percent. This information is directly supported by (StudyA chunk 1).\n\nIn contrast, the fictional Vega sorting system, as evaluated in Fictional Study B, achieved a success rate of 64 percent. This finding is corroborated by (StudyB chunk 1).\n\nThese studies provide clear evidence of the performance differences between the Orion and Vega sorting systems, with Orion demonstrating a higher success rate.",
+  "raw_answer": "The success rates for the fictional sorting systems Orion and Vega were reported in two separate studies, as documented in Fictional Study A and Fictional Study B.\n\nFor the fictional Orion sorting system, evaluated in Fictional Study A, the success rate was 82 percent. This information is directly supported by (pqac-7ef3111a).\n\nIn contrast, the fictional Vega sorting system, as evaluated in Fictional Study B, achieved a success rate of 64 percent. This finding is corroborated by (pqac-189fb5bc).\n\nThese studies provide clear evidence of the performance differences between the Orion and Vega sorting systems, with Orion demonstrating a higher success rate.",
+  "answer_reasoning": null,
+  "has_successful_answer": null,
+  "context": "pqac-7ef3111a: Fictional Study A\n\nThis document contains invented data solely for\nsoftware integration testing.\n\nThe fictional Orion sorting system was evaluated\non 100 simulated sorting trials. It completed\n82 trials successfully, corresponding to an\n82 percent success rate.\nFrom Fictional Study A (2026)\n\npqac-189fb5bc: Fictional Study B\n\nThis document contains invented data solely for\nsoftware integration testing.\n\nThe fictional Vega sorting system was evaluated\non 100 simulated sorting trials. It completed\n64 trials successfully, corresponding to a\n64 percent success rate.\nFrom Fictional Study B (2026)\n\nValid Keys: pqac-7ef3111a, pqac-189fb5bc",
+  "contexts": [
+    {
+      "id": "pqac-189fb5bc",
+      "context": "Fictional Study B\n\nThis document contains invented data solely for\nsoftware integration testing.\n\nThe fictional Vega sorting system was evaluated\non 100 simulated sorting trials. It completed\n64 trials successfully, corresponding to a\n64 percent success rate.",
+      "question": "What success rates were reported for the fictional Orion and Vega sorting systems? Cite both documents.",
+      "text": {
+        "embedding": null,
+        "text": "Fictional Study B\n\nThis document contains invented data solely for\nsoftware integration testing.\n\nThe fictional Vega sorting system was evaluated\non 100 simulated sorting trials. It completed\n64 trials successfully, corresponding to a\n64 percent success rate.\n",
+        "name": "StudyB chunk 1",
+        "media": [],
+        "doc": {
+          "embedding": null,
+          "docname": "StudyB",
+          "dockey": "e11c75812cd29d3e913892564d105648",
+          "citation": "Fictional Study B (2026)",
+          "content_hash": "e11c75812cd29d3e913892564d105648",
+          "fields_to_overwrite_from_metadata": [
+            "citation",
+            "content_hash",
+            "doc_id",
+            "dockey",
+            "docname",
+            "key"
+          ],
+          "formatted_citation": "Fictional Study B (2026)"
+        }
+      },
+      "score": 5
+    },
+    {
+      "id": "pqac-7ef3111a",
+      "context": "Fictional Study A\n\nThis document contains invented data solely for\nsoftware integration testing.\n\nThe fictional Orion sorting system was evaluated\non 100 simulated sorting trials. It completed\n82 trials successfully, corresponding to an\n82 percent success rate.",
+      "question": "What success rates were reported for the fictional Orion and Vega sorting systems? Cite both documents.",
+      "text": {
+        "embedding": null,
+        "text": "Fictional Study A\n\nThis document contains invented data solely for\nsoftware integration testing.\n\nThe fictional Orion sorting system was evaluated\non 100 simulated sorting trials. It completed\n82 trials successfully, corresponding to an\n82 percent success rate.\n",
+        "name": "StudyA chunk 1",
+        "media": [],
+        "doc": {
+          "embedding": null,
+          "docname": "StudyA",
+          "dockey": "8e50c869dbb42778fdf36292d8f23ed5",
+          "citation": "Fictional Study A (2026)",
+          "content_hash": "8e50c869dbb42778fdf36292d8f23ed5",
+          "fields_to_overwrite_from_metadata": [
+            "citation",
+            "content_hash",
+            "doc_id",
+            "dockey",
+            "docname",
+            "key"
+          ],
+          "formatted_citation": "Fictional Study A (2026)"
+        }
+      },
+      "score": 5
+    }
+  ],
+  "references": "1. (StudyA chunk 1): Fictional Study A (2026)\n\n2. (StudyB chunk 1): Fictional Study B (2026)",
+  "formatted_answer": "Question: What success rates were reported for the fictional Orion and Vega sorting systems? Cite both documents.\n\nThe success rates for the fictional sorting systems Orion and Vega were reported in two separate studies, as documented in Fictional Study A and Fictional Study B.\n\nFor the fictional Orion sorting system, evaluated in Fictional Study A, the success rate was 82 percent. This information is directly supported by (StudyA chunk 1).\n\nIn contrast, the fictional Vega sorting system, as evaluated in Fictional Study B, achieved a success rate of 64 percent. This finding is corroborated by (StudyB chunk 1).\n\nThese studies provide clear evidence of the performance differences between the Orion and Vega sorting systems, with Orion demonstrating a higher success rate.\n\nReferences\n\n1. (StudyA chunk 1): Fictional Study A (2026)\n\n2. (StudyB chunk 1): Fictional Study B (2026)",
+  "graded_answer": null,
+  "cost": 0.0,
+  "token_counts": {
+    "": [
+      0,
+      0
+    ],
+    "qwen2.5:3b-kdb-8192": [
+      562,
+      142
+    ]
+  },
+  "config_md5": "f73af9f7cc5a2fbe0f5380bc6ebfcd52",
+  "tool_history": [],
+  "used_contexts": [
+    "pqac-189fb5bc",
+    "pqac-7ef3111a"
+  ]
+}

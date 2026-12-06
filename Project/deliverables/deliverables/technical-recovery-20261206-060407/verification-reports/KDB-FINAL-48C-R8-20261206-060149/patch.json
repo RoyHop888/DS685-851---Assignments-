@@ -1,0 +1,8 @@
+{
+  "team": "team-roy",
+  "before_sha256": "2acc4b0b526ef280b7ca79c80fe0ed9174bc8e18c6df063f69b102c5267d7dfc",
+  "after_sha256": "7911165ed057dc1e2f66e961363194b5a9da1ae9e1345f66ff1cc272e8cd59fb",
+  "output_token_limit": 160,
+  "citation_membership_validation": true,
+  "runtime_verified": false
+}

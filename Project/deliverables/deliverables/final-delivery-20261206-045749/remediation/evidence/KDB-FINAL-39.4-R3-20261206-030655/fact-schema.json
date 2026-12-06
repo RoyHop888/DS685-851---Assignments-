@@ -1,0 +1,187 @@
+{
+  "properties": {
+    "quote": {
+      "description": "one sentence copied word for word from the page",
+      "title": "Quote",
+      "type": "string"
+    },
+    "page": {
+      "description": "the page the quote is on, counted from 1",
+      "title": "Page",
+      "type": "integer"
+    },
+    "entity": {
+      "description": "The entity named in the paper",
+      "title": "Entity",
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "model",
+        "dataset",
+        "benchmark",
+        "trained_on",
+        "result"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "sentence": {
+      "description": "One factual sentence supported by the exact quotation",
+      "title": "Sentence",
+      "type": "string"
+    },
+    "model_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Model explicitly named in a training relationship or result",
+      "title": "Model Name"
+    },
+    "dataset_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Training dataset explicitly named in the quotation",
+      "title": "Dataset Name"
+    },
+    "dataset_role": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Training dataset role, when explicitly stated",
+      "title": "Dataset Role"
+    },
+    "collection_method": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "How the dataset was collected, only when explicitly supported by the quotation",
+      "title": "Collection Method"
+    },
+    "benchmark_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Benchmark explicitly named in the result",
+      "title": "Benchmark Name"
+    },
+    "task_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Task explicitly named in the result",
+      "title": "Task Name"
+    },
+    "suite_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Evaluation suite explicitly identified in the paper",
+      "title": "Suite Name"
+    },
+    "embodiment_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Robot embodiment explicitly identified in the paper",
+      "title": "Embodiment Name"
+    },
+    "metric": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Reported evaluation metric",
+      "title": "Metric"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Numerical result explicitly reported in the paper",
+      "title": "Value"
+    },
+    "trials": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Number of evaluation trials, if reported",
+      "title": "Trials"
+    }
+  },
+  "required": [
+    "quote",
+    "page",
+    "entity",
+    "kind",
+    "sentence"
+  ],
+  "title": "Fact",
+  "type": "object"
+}

@@ -1,0 +1,27 @@
+{
+  "batch": "KDB-FINAL-34.1-R1",
+  "team": "team-roy",
+  "csv_recovery": "PASS",
+  "historical_reference_matches": 3,
+  "historical_reference_tables": {
+    "kdb.action_log": 2,
+    "kdb.media": 1
+  },
+  "final_paper_action_matches": {
+    "team-roy-17": 2,
+    "team-roy-167": 6
+  },
+  "change_ledger_entries": 232,
+  "added_row_versions": 230,
+  "removed_row_versions": 2,
+  "net_row_change": 228,
+  "repositories_with_history": 2,
+  "change_ledger_complete": true,
+  "change_reasons_verified": false,
+  "citation_exclusion_verified": false,
+  "exactly_one_ingest_verified": false,
+  "matching_commits_verified": false,
+  "original_exports_modified": false,
+  "model_inference_executed": false,
+  "overall_status": "FINDINGS_EVIDENCE_READY"
+}

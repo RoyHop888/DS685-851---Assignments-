@@ -1,0 +1,88 @@
+{
+  "historical": {
+    "execution": "COMPLETE",
+    "config": "/home/roy/physical-ai-final-review/work/KDB-FINAL-44-CLOSURE-20261206-043724/historical/closure-kdb.toml",
+    "restored_pages": 0,
+    "unchanged_pages": 115,
+    "unresolved_pages": 0,
+    "scientific_rows_preserved": true,
+    "action_history_preserved": true,
+    "row_counts": {
+      "main.papers": 30,
+      "main.models": 20,
+      "main.datasets": 3,
+      "main.trained_on": 4,
+      "main.results": 0,
+      "main.analyses": 0,
+      "main.computations": 0,
+      "main.contested": 0,
+      "kdb.media": 63,
+      "kdb.action_log": 137
+    },
+    "validation": {
+      "findings": 37,
+      "severity": {
+        "error": 37
+      },
+      "rules": {
+        "project.source": 37
+      },
+      "zero_errors": false
+    },
+    "grounding": {
+      "findings": 46,
+      "severity": {
+        "warning": 37,
+        "error": 9
+      },
+      "rules": {
+        "ground.resource": 37,
+        "ground.highlight": 9
+      },
+      "zero_errors": false
+    }
+  },
+  "persisted": {
+    "execution": "COMPLETE",
+    "config": "/home/roy/physical-ai-final-review/work/KDB-FINAL-44-CLOSURE-20261206-043724/persisted/closure-kdb.toml",
+    "restored_pages": 2,
+    "unchanged_pages": 113,
+    "unresolved_pages": 0,
+    "scientific_rows_preserved": true,
+    "action_history_preserved": true,
+    "row_counts": {
+      "main.papers": 31,
+      "main.models": 21,
+      "main.datasets": 3,
+      "main.trained_on": 4,
+      "main.results": 0,
+      "main.analyses": 0,
+      "main.computations": 0,
+      "main.contested": 0,
+      "kdb.media": 64,
+      "kdb.action_log": 140
+    },
+    "validation": {
+      "findings": 37,
+      "severity": {
+        "error": 37
+      },
+      "rules": {
+        "project.source": 37
+      },
+      "zero_errors": false
+    },
+    "grounding": {
+      "findings": 46,
+      "severity": {
+        "warning": 37,
+        "error": 9
+      },
+      "rules": {
+        "ground.resource": 37,
+        "ground.highlight": 9
+      },
+      "zero_errors": false
+    }
+  }
+}

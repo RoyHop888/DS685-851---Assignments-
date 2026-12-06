@@ -1,0 +1,17 @@
+{
+  "team": "team-roy",
+  "technical_demo_acceptance": "PASS",
+  "grounding_checks": 714,
+  "grounding_errors": 0,
+  "grounding_warnings": 0,
+  "semantic_review": "USER_CONFIRMED",
+  "independent_semantic_certification": false,
+  "demonstration_closure": "PASS_USER_REVIEWED",
+  "paperqa_available_in_primary_environment": false,
+  "benchmark_protocol_prepared": true,
+  "benchmark_executed": false,
+  "repeated_model_inference": false,
+  "repeated_grounding": false,
+  "database_modified": false,
+  "official_submissions_modified": false
+}

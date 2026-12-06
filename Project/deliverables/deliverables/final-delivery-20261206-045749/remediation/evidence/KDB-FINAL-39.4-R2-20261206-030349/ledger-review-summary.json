@@ -1,0 +1,37 @@
+[
+  {
+    "table": "main.papers",
+    "status": "created",
+    "changed_fields": [
+      "arxiv_id",
+      "iri",
+      "media",
+      "team",
+      "title",
+      "type"
+    ],
+    "scientific_reason_review": "PENDING"
+  },
+  {
+    "table": "main.models",
+    "status": "created",
+    "changed_fields": [
+      "description",
+      "evidence",
+      "iri",
+      "team",
+      "title",
+      "type"
+    ],
+    "scientific_reason_review": "PENDING"
+  },
+  {
+    "table": "main.models",
+    "status": "modified",
+    "changed_fields": [
+      "description",
+      "evidence"
+    ],
+    "scientific_reason_review": "PENDING"
+  }
+]

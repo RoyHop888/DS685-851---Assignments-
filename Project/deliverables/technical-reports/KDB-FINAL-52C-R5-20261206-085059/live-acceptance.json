@@ -1,0 +1,20 @@
+{
+  "team": "team-roy",
+  "network_isolation": true,
+  "live_generation": true,
+  "answer_correct": true,
+  "api_usage_matches_gateway": true,
+  "oversized_request_rejected": true,
+  "rejected_request_consumed_no_tokens": true,
+  "strict_budget_enforcement_certified": false,
+  "scientific_benchmark_executed": false,
+  "official_submissions_modified": false,
+  "status": "PASS_LIVE_SYNTHETIC",
+  "generation_http_status": 200,
+  "generation_elapsed_seconds": 94.718,
+  "answer": "4",
+  "prompt_tokens": 27,
+  "completion_tokens": 2,
+  "total_tokens": 29,
+  "remaining_tokens": 4067
+}

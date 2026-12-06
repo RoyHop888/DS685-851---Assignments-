@@ -1,0 +1,24 @@
+Command exited with non-zero status 1
+	Command being timed: "timeout --signal=TERM --kill-after=30s 18600s /home/roy/physical-ai-final-review/reports/KDB-FINAL-39.3-R9-20261206-021000/run-local-kdb-extended.sh --config /home/roy/physical-ai-final-review/work/KDB-FINAL-39.3-R5-R6-20261206-005426/kdb.toml --kdb /home/roy/physical-ai-final-review/work/KDB-FINAL-39.3-R5-R6-20261206-005426/database ingest /home/roy/physical-ai-final-review/work/KDB-FINAL-39.3-R5-R6-20261206-005426/database/papers/2510.13626.pdf"
+	User time (seconds): 65.83
+	System time (seconds): 10.88
+	Percent of CPU this job got: 6%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 20:49.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 406064
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8
+	Minor (reclaiming a frame) page faults: 120473
+	Voluntary context switches: 2923
+	Involuntary context switches: 465
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

@@ -1,0 +1,5 @@
+restored to /home/roy/physical-ai-final-review/work/KDB-FINAL-33-R2-20261205-104152/team-roy-17
+catalog   /home/roy/physical-ai-final-review/work/KDB-FINAL-33-R2-20261205-104152/team-roy-17/catalog/catalog.ducklake
+data_path /home/roy/physical-ai-final-review/work/KDB-FINAL-33-R2-20261205-104152/team-roy-17/data/
+team      team-roy
+config    /home/roy/physical-ai-final-review/work/KDB-FINAL-33-R2-20261205-104152/team-roy-17/kdb.toml

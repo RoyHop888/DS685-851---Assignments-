@@ -1,0 +1,50 @@
+{
+  "main.papers": {
+    "created": 1,
+    "modified": 0,
+    "deleted": 0,
+    "unchanged": 30
+  },
+  "main.models": {
+    "created": 1,
+    "modified": 1,
+    "deleted": 0,
+    "unchanged": 19
+  },
+  "main.datasets": {
+    "created": 0,
+    "modified": 0,
+    "deleted": 0,
+    "unchanged": 3
+  },
+  "main.trained_on": {
+    "created": 0,
+    "modified": 0,
+    "deleted": 0,
+    "unchanged": 4
+  },
+  "main.results": {
+    "created": 0,
+    "modified": 0,
+    "deleted": 0,
+    "unchanged": 0
+  },
+  "main.analyses": {
+    "created": 0,
+    "modified": 0,
+    "deleted": 0,
+    "unchanged": 0
+  },
+  "main.computations": {
+    "created": 0,
+    "modified": 0,
+    "deleted": 0,
+    "unchanged": 0
+  },
+  "main.contested": {
+    "created": 0,
+    "modified": 0,
+    "deleted": 0,
+    "unchanged": 0
+  }
+}

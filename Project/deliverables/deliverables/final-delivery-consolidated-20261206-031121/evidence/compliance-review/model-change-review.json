@@ -1,0 +1,117 @@
+{
+  "removed_versions": [
+    {
+      "aliases": null,
+      "description": "Unlike these works, OpenVLA adopts a more end-to-end\napproach, directly fine-tuning VLMs to generate robot actions by treating them as tokens in the\nlanguagemodelvocabulary.",
+      "evidence": "[{\"bbox\":[108.0,307.75,504.0,341.62],\"page\":3,\"quote\":\"Unlike these works, OpenVLA adopts a more end-to-end\\napproach, directly fine-tuning VLMs to generate robot actions by treating them as tokens in the\\nlanguagemodelvocabulary.\",\"sha256\":\"353c37df34458f12f969b14dfd8b77175b727b9cddea7bb891759beddeefe1be\"}]",
+      "iri": "https://data.aegean.ai/vla/team-roy/models/openvla",
+      "model_class": null,
+      "team": "team-roy",
+      "title": "OpenVLA",
+      "type": "https://kdb.aegean.ai/vla/classes/model"
+    },
+    {
+      "aliases": null,
+      "description": "We propose NORA, a 3B-parameter VLA model built upon the Qwen-2.5-VL-3B backbone,\n         incorporating an efficient action decoding strategy that compresses highly correlated action tokens\n        while ensuring robust performance across a variety of robotic tasks.",
+      "evidence": "[{\"bbox\":[127.2,176.42,521.45,208.3],\"page\":2,\"quote\":\"We propose NORA, a 3B-parameter VLA model built upon the Qwen-2.5-VL-3B backbone,\\n         incorporating an efficient action decoding strategy that compresses highly correlated action tokens\\n        while ensuring robust performance across a variety of robotic tasks.\",\"sha256\":\"0e0b5466b1cdea7ef69866522192b8c0757cd3f8eda5d604b01a7b960aadd0a8\"}]",
+      "iri": "https://data.aegean.ai/vla/team-roy/models/nora",
+      "model_class": null,
+      "team": "team-roy",
+      "title": "NORA",
+      "type": "https://kdb.aegean.ai/vla/classes/model"
+    }
+  ],
+  "added_versions": [
+    {
+      "aliases": null,
+      "description": "Unlike these works, OpenVLA adopts a more end-to-end\napproach, directly fine-tuning VLMs to generate robot actions by treating them as tokens in the\nlanguagemodelvocabulary.\n\nTo this end, we introduce OpenVLA, a 7B-parameter open-source VLA that establishes a new\nstate of the art for generalist robot manipulation policies.1 OpenVLA consists of a pretrained\nvisually-conditionedlanguagemodelbackbonethatcapturesvisualfeaturesatmultiplegranularities,\nfine-tuned on a large, diverse dataset of 970k robot manipulation trajectories from the Open-X\nEmbodiment[1]dataset\u2014adatasetthatspansawiderangeofrobotembodiments,tasks,andscenes.",
+      "evidence": "[{\"bbox\":[108.0,307.75,504.0,341.62],\"page\":3,\"quote\":\"Unlike these works, OpenVLA adopts a more end-to-end\\napproach, directly fine-tuning VLMs to generate robot actions by treating them as tokens in the\\nlanguagemodelvocabulary.\",\"sha256\":\"353c37df34458f12f969b14dfd8b77175b727b9cddea7bb891759beddeefe1be\"},{\"bbox\":[107.69,207.07,505.74,264.86],\"page\":2,\"quote\":\"To this end, we introduce OpenVLA, a 7B-parameter open-source VLA that establishes a new\\nstate of the art for generalist robot manipulation policies.1 OpenVLA consists of a pretrained\\nvisually-conditionedlanguagemodelbackbonethatcapturesvisualfeaturesatmultiplegranularities,\\nfine-tuned on a large, diverse dataset of 970k robot manipulation trajectories from the Open-X\\nEmbodiment[1]dataset\u2014adatasetthatspansawiderangeofrobotembodiments,tasks,andscenes.\",\"sha256\":\"353c37df34458f12f969b14dfd8b77175b727b9cddea7bb891759beddeefe1be\"}]",
+      "iri": "https://data.aegean.ai/vla/team-roy/models/openvla",
+      "model_class": null,
+      "team": "team-roy",
+      "title": "OpenVLA",
+      "type": "https://kdb.aegean.ai/vla/classes/model"
+    },
+    {
+      "aliases": null,
+      "description": "We propose NORA, a 3B-parameter VLA model built upon the Qwen-2.5-VL-3B backbone,\n         incorporating an efficient action decoding strategy that compresses highly correlated action tokens\n        while ensuring robust performance across a variety of robotic tasks.\n\nOurcontributioncanbesummarizedasfollows:\n\u2022 We propose NORA, a 3B-parameter VLA model built upon the Qwen-2.5-VL-3B backbone,\nincorporatinganefficientactiondecodingstrategythatcompresseshighlycorrelatedactiontokens\nwhileensuringrobustperformanceacrossavarietyofrobotictasks.",
+      "evidence": "[{\"bbox\":[127.2,176.42,521.45,208.3],\"page\":2,\"quote\":\"We propose NORA, a 3B-parameter VLA model built upon the Qwen-2.5-VL-3B backbone,\\n         incorporating an efficient action decoding strategy that compresses highly correlated action tokens\\n        while ensuring robust performance across a variety of robotic tasks.\",\"sha256\":\"0e0b5466b1cdea7ef69866522192b8c0757cd3f8eda5d604b01a7b960aadd0a8\"},{\"bbox\":[91.8,176.42,521.45,227.5],\"page\":2,\"quote\":\"Ourcontributioncanbesummarizedasfollows:\\n\u2022 We propose NORA, a 3B-parameter VLA model built upon the Qwen-2.5-VL-3B backbone,\\nincorporatinganefficientactiondecodingstrategythatcompresseshighlycorrelatedactiontokens\\nwhileensuringrobustperformanceacrossavarietyofrobotictasks.\",\"sha256\":\"0e0b5466b1cdea7ef69866522192b8c0757cd3f8eda5d604b01a7b960aadd0a8\"}]",
+      "iri": "https://data.aegean.ai/vla/team-roy/models/nora",
+      "model_class": null,
+      "team": "team-roy",
+      "title": "NORA",
+      "type": "https://kdb.aegean.ai/vla/classes/model"
+    },
+    {
+      "aliases": null,
+      "description": null,
+      "evidence": "[{\"bbox\":[95.86,596.07,158.73,605.83],\"page\":3,\"quote\":\"OpenVLA-OFT\",\"sha256\":\"661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7\"}]",
+      "iri": "https://data.aegean.ai/vla/team-roy/models/openvla-oft",
+      "model_class": null,
+      "team": "team-roy",
+      "title": "OpenVLA-OFT",
+      "type": "https://kdb.aegean.ai/vla/classes/model"
+    },
+    {
+      "aliases": null,
+      "description": null,
+      "evidence": "[{\"bbox\":[95.86,569.7,170.66,579.46],\"page\":3,\"quote\":\"OpenVLA-OFT_w\",\"sha256\":\"661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7\"}]",
+      "iri": "https://data.aegean.ai/vla/team-roy/models/openvla-oft-w",
+      "model_class": null,
+      "team": "team-roy",
+      "title": "OpenVLA-OFT_w",
+      "type": "https://kdb.aegean.ai/vla/classes/model"
+    },
+    {
+      "aliases": null,
+      "description": null,
+      "evidence": "[{\"bbox\":[95.86,543.33,171.21,553.09],\"page\":3,\"quote\":\"OpenVLA-OFT_m\",\"sha256\":\"661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7\"}]",
+      "iri": "https://data.aegean.ai/vla/team-roy/models/openvla-oft-m",
+      "model_class": null,
+      "team": "team-roy",
+      "title": "OpenVLA-OFT_m",
+      "type": "https://kdb.aegean.ai/vla/classes/model"
+    },
+    {
+      "aliases": null,
+      "description": null,
+      "evidence": "[{\"bbox\":[95.98,488.9,124.16,500.35],\"page\":3,\"quote\":\"\u03c00-fast\",\"sha256\":\"661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7\"}]",
+      "iri": "https://data.aegean.ai/vla/team-roy/models/pi0-fast",
+      "model_class": null,
+      "team": "team-roy",
+      "title": "\u03c00-fast",
+      "type": "https://kdb.aegean.ai/vla/classes/model"
+    },
+    {
+      "aliases": null,
+      "description": null,
+      "evidence": "[{\"bbox\":[95.86,437.85,140.06,447.61],\"page\":3,\"quote\":\"WorldVLA\",\"sha256\":\"661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7\"}]",
+      "iri": "https://data.aegean.ai/vla/team-roy/models/worldvla",
+      "model_class": null,
+      "team": "team-roy",
+      "title": "WorldVLA",
+      "type": "https://kdb.aegean.ai/vla/classes/model"
+    },
+    {
+      "aliases": null,
+      "description": null,
+      "evidence": "[{\"bbox\":[95.86,411.48,130.55,421.24],\"page\":3,\"quote\":\"UniVLA\",\"sha256\":\"661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7\"}]",
+      "iri": "https://data.aegean.ai/vla/team-roy/models/univla",
+      "model_class": null,
+      "team": "team-roy",
+      "title": "UniVLA",
+      "type": "https://kdb.aegean.ai/vla/classes/model"
+    },
+    {
+      "aliases": null,
+      "description": null,
+      "evidence": "[{\"bbox\":[95.86,385.11,139.41,394.87],\"page\":3,\"quote\":\"RIPT-VLA\",\"sha256\":\"661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7\"}]",
+      "iri": "https://data.aegean.ai/vla/team-roy/models/ript-vla",
+      "model_class": null,
+      "team": "team-roy",
+      "title": "RIPT-VLA",
+      "type": "https://kdb.aegean.ai/vla/classes/model"
+    }
+  ],
+  "interpretation": "REQUIRES_IDENTITY_MATCHING"
+}

@@ -1,0 +1,14 @@
+{
+  "team": "team-roy",
+  "status": "PASS",
+  "expected_originals": 31,
+  "registered_originals": 31,
+  "verified_originals": 31,
+  "database_writes_requested": false,
+  "official_submissions_modified": false,
+  "model_inference": false,
+  "official_export_inventory_match": true,
+  "annotated_copies_excluded": true,
+  "corpus_bytes": 353354297,
+  "corpus_path": "/home/roy/physical-ai-final-review/work/KDB-FINAL-52C-R3-RECOVER-20261206-084529/original-papers"
+}

@@ -1,0 +1,33 @@
+{
+  "team": "team-roy",
+  "delivery_type": "technical_recovery_addendum",
+  "implementation_files": 70,
+  "verification_files": 31,
+  "missing_reports": [],
+  "persisted_validation": "PASS",
+  "persisted_grounding": "PASS",
+  "grounding_errors_before": 92,
+  "grounding_errors_remaining": 9,
+  "annotation_registrations_verified": 5,
+  "historical_exclusion": "NOT_CERTIFIED",
+  "qa_runtime_correction": "PASS",
+  "qa_results": {
+    "team": "team-roy",
+    "execution_exit": 0,
+    "unanswerable_refusal": "PASS",
+    "answer": {
+      "answerable": false,
+      "claims": [],
+      "note": ""
+    },
+    "multipaper_execution": "PASS",
+    "multipaper_answer_quality": "FAIL",
+    "saved_answer_verified": false,
+    "paperqa2_comparison_verified": false,
+    "qa_work_status": "PARTIAL"
+  },
+  "scientific_contradiction_verification": "PARTIAL",
+  "official_submissions_modified": false,
+  "official_final_database_replaced": false,
+  "full_rubric_compliance": false
+}

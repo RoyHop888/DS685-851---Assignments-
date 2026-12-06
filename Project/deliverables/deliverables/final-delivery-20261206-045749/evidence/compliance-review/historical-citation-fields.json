@@ -1,0 +1,42 @@
+{
+  "main.analyses": {
+    "rows": 0,
+    "citation_fields": []
+  },
+  "main.computations": {
+    "rows": 0,
+    "citation_fields": []
+  },
+  "main.contested": {
+    "rows": 0,
+    "citation_fields": []
+  },
+  "main.datasets": {
+    "rows": 3,
+    "citation_fields": [
+      "evidence"
+    ]
+  },
+  "main.models": {
+    "rows": 20,
+    "citation_fields": [
+      "evidence"
+    ]
+  },
+  "main.papers": {
+    "rows": 30,
+    "citation_fields": [
+      "media"
+    ]
+  },
+  "main.results": {
+    "rows": 0,
+    "citation_fields": []
+  },
+  "main.trained_on": {
+    "rows": 4,
+    "citation_fields": [
+      "evidence"
+    ]
+  }
+}

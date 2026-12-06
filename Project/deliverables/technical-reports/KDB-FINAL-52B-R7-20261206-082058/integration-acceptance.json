@@ -1,0 +1,94 @@
+{
+  "team": "team-roy",
+  "generation_model": "qwen2.5:3b-kdb-8192",
+  "embedding_model": "nomic-embed-text",
+  "generation_endpoint": "http://127.0.0.1:11435/v1",
+  "python_loopback_guard": true,
+  "os_level_network_isolation": false,
+  "import": "PASS",
+  "configuration": "PASS",
+  "generation": "PASS",
+  "embedding": "PASS",
+  "document_indexing": "PASS",
+  "answer_generation": "PASS",
+  "citation_smoke_test": "PASS",
+  "token_accounting": "PASS_OBSERVED_CALLS",
+  "scientific_documents_processed": false,
+  "database_modified": false,
+  "official_submissions_modified": false,
+  "blocked_connections": [],
+  "model_requests": [
+    {
+      "type": "embedding",
+      "model": "openai/nomic-embed-text",
+      "status": "PASS",
+      "prompt_tokens": 12,
+      "total_tokens": 12,
+      "elapsed_seconds": 7.01
+    },
+    {
+      "type": "embedding",
+      "model": "openai/nomic-embed-text",
+      "status": "PASS",
+      "prompt_tokens": 43,
+      "total_tokens": 43,
+      "elapsed_seconds": 0.2
+    },
+    {
+      "type": "embedding",
+      "model": "openai/nomic-embed-text",
+      "status": "PASS",
+      "prompt_tokens": 43,
+      "total_tokens": 43,
+      "elapsed_seconds": 0.08
+    },
+    {
+      "type": "embedding",
+      "model": "openai/nomic-embed-text",
+      "status": "PASS",
+      "prompt_tokens": 20,
+      "total_tokens": 20,
+      "elapsed_seconds": 0.07
+    },
+    {
+      "type": "generation",
+      "model": "openai/qwen2.5:3b-kdb-8192",
+      "status": "PASS",
+      "prompt_tokens": 562,
+      "completion_tokens": 142,
+      "total_tokens": 704,
+      "elapsed_seconds": 147.77
+    }
+  ],
+  "metadata_enrichment_disabled": true,
+  "evidence_skip_summary": true,
+  "native_evidence_retrieval": true,
+  "baseline_configuration": "offline-native-retrieval-no-summary",
+  "synthetic_generation_answer": "4",
+  "generation_reused": true,
+  "generation_evidence": "/home/roy/physical-ai-final-review/reports/KDB-FINAL-52B-R2-20261206-074910/final-acceptance.json",
+  "indexed_documents": 2,
+  "indexed_text_chunks": 2,
+  "evidence_context_count": 2,
+  "used_context_count": 2,
+  "references_present": true,
+  "serialized_context_length": 654,
+  "session_token_counts": {
+    "": [
+      0,
+      0
+    ],
+    "qwen2.5:3b-kdb-8192": [
+      562,
+      142
+    ]
+  },
+  "synthetic_answer": "The success rates for the fictional sorting systems Orion and Vega were reported in two separate studies, as documented in Fictional Study A and Fictional Study B.\n\nFor the fictional Orion sorting system, evaluated in Fictional Study A, the success rate was 82 percent. This information is directly supported by (StudyA chunk 1).\n\nIn contrast, the fictional Vega sorting system, as evaluated in Fictional Study B, achieved a success rate of 64 percent. This finding is corroborated by (StudyB chunk 1).\n\nThese studies provide clear evidence of the performance differences between the Orion and Vega sorting systems, with Orion demonstrating a higher success rate.",
+  "observed_generation_calls": 1,
+  "observed_embedding_calls": 4,
+  "observed_prompt_tokens": 562,
+  "observed_completion_tokens": 142,
+  "observed_generation_tokens": 704,
+  "integration_acceptance": "PASS",
+  "benchmark_executed": false
+}

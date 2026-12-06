@@ -1,0 +1,128 @@
+{
+  "team": "team-roy",
+  "batch": "KDB-FINAL-44-CLOSURE",
+  "implementation": "/home/roy/physical-ai-final-review/work/KDB-FINAL-44.3-R4-20261206-042817/implementation",
+  "workspace": "/home/roy/physical-ai-final-review/work/KDB-FINAL-44-CLOSURE-20261206-043724",
+  "previous_full_regression_passed": 472,
+  "additional_real_database_test": "PASS",
+  "incremental_database_mechanics": "VERIFIED",
+  "numerical_extraction": "PARTIAL",
+  "numerical_experimentation": "STOPPED",
+  "database_closure_exit_code": 0,
+  "database_results": {
+    "historical": {
+      "execution": "COMPLETE",
+      "config": "/home/roy/physical-ai-final-review/work/KDB-FINAL-44-CLOSURE-20261206-043724/historical/closure-kdb.toml",
+      "restored_pages": 0,
+      "unchanged_pages": 115,
+      "unresolved_pages": 0,
+      "scientific_rows_preserved": true,
+      "action_history_preserved": true,
+      "row_counts": {
+        "main.papers": 30,
+        "main.models": 20,
+        "main.datasets": 3,
+        "main.trained_on": 4,
+        "main.results": 0,
+        "main.analyses": 0,
+        "main.computations": 0,
+        "main.contested": 0,
+        "kdb.media": 63,
+        "kdb.action_log": 137
+      },
+      "validation": {
+        "findings": 37,
+        "severity": {
+          "error": 37
+        },
+        "rules": {
+          "project.source": 37
+        },
+        "zero_errors": false
+      },
+      "grounding": {
+        "findings": 46,
+        "severity": {
+          "warning": 37,
+          "error": 9
+        },
+        "rules": {
+          "ground.resource": 37,
+          "ground.highlight": 9
+        },
+        "zero_errors": false
+      }
+    },
+    "persisted": {
+      "execution": "COMPLETE",
+      "config": "/home/roy/physical-ai-final-review/work/KDB-FINAL-44-CLOSURE-20261206-043724/persisted/closure-kdb.toml",
+      "restored_pages": 2,
+      "unchanged_pages": 113,
+      "unresolved_pages": 0,
+      "scientific_rows_preserved": true,
+      "action_history_preserved": true,
+      "row_counts": {
+        "main.papers": 31,
+        "main.models": 21,
+        "main.datasets": 3,
+        "main.trained_on": 4,
+        "main.results": 0,
+        "main.analyses": 0,
+        "main.computations": 0,
+        "main.contested": 0,
+        "kdb.media": 64,
+        "kdb.action_log": 140
+      },
+      "validation": {
+        "findings": 37,
+        "severity": {
+          "error": 37
+        },
+        "rules": {
+          "project.source": 37
+        },
+        "zero_errors": false
+      },
+      "grounding": {
+        "findings": 46,
+        "severity": {
+          "warning": 37,
+          "error": 9
+        },
+        "rules": {
+          "ground.resource": 37,
+          "ground.highlight": 9
+        },
+        "zero_errors": false
+      }
+    }
+  },
+  "zero_error_validation_and_grounding": false,
+  "qa_execution": "ATTEMPTED",
+  "qa_results": {
+    "multipaper": {
+      "exit_code": 124,
+      "answer_correctness_verified": false
+    },
+    "unanswerable": {
+      "exit_code": 0,
+      "answer_correctness_verified": false
+    },
+    "history": {
+      "exit_code": 0,
+      "answer_correctness_verified": false
+    }
+  },
+  "qa_semantic_correctness": "NOT_VERIFIED",
+  "qa_save_roundtrip": "NOT_EXECUTED",
+  "paperqa2_fixed_token_comparison": "NOT_VERIFIED",
+  "automatic_scientific_contradiction_detection": "NOT_VERIFIED",
+  "real_document_incremental_verification": "NOT_VERIFIED",
+  "scientific_entailment": "NOT_CERTIFIED",
+  "new_official_export_created": false,
+  "github_updated": false,
+  "technical_closure": "RECORDED",
+  "full_assignment_compliance": "NOT_CERTIFIED",
+  "next_batch": "KDB-FINAL-45-46",
+  "configuration_correction_attempted": true
+}

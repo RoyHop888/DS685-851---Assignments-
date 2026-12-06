@@ -1,0 +1,21 @@
+{
+  "team": "team-roy",
+  "corpus_integrity": "PASS",
+  "verified_original_pdfs": 31,
+  "budget_gateway_created": true,
+  "budget_unit_tests": "PASS",
+  "budget_unit_test_count": 12,
+  "provisional_budget": 4096,
+  "instructor_budget_confirmed": false,
+  "prompt_estimation_exact": false,
+  "strict_budget_enforcement_certified": false,
+  "live_gateway_test_completed": false,
+  "network_isolated_execution_completed": false,
+  "evaluation_questions_verified": false,
+  "benchmark_executed": false,
+  "scientific_text_extracted": false,
+  "model_inference": false,
+  "database_modified": false,
+  "official_submissions_modified": false,
+  "status": "INFRASTRUCTURE_READY"
+}

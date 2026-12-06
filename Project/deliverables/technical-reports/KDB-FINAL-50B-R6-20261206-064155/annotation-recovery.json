@@ -1,0 +1,23 @@
+[
+  {
+    "name": "2502.19645.pdf",
+    "sha256": "2dbd49fb4d9299578de3b8ed95c29f76e666a608d0bb989b6fe60f32ef8c405f",
+    "registration": "REGISTERED",
+    "action_id": "20261206T114158.294996Z-4c0b9f20",
+    "restoration": "PASS"
+  },
+  {
+    "name": "2405.05941.pdf",
+    "sha256": "0560a5b8681f6ba764a9971f926625d45579ff85c3cbdd0d9e48fc18545f819d",
+    "registration": "REGISTERED",
+    "action_id": "20261206T114201.715882Z-3e2380d0",
+    "restoration": "PASS"
+  },
+  {
+    "name": "2510.13626.pdf",
+    "sha256": "07263b8b31a2c6e3b8d827f870817ff6a09205e3ef686ce61be189cff80ed7d6",
+    "registration": "REGISTERED",
+    "action_id": "20261206T114202.957434Z-1e0be30a",
+    "restoration": "PASS"
+  }
+]

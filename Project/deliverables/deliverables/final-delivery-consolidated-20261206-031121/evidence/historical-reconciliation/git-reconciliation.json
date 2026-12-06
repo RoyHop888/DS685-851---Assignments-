@@ -1,0 +1,29 @@
+[
+  {
+    "repository": "/home/roy/physical-ai-kdb-git/repository",
+    "commands": {
+      "head": 0,
+      "history": 0,
+      "files": 0,
+      "page-history": 0
+    }
+  },
+  {
+    "repository": "/home/roy/physical-ai-kdb",
+    "commands": {
+      "head": 0,
+      "history": 0,
+      "files": 0,
+      "page-history": 0
+    }
+  },
+  {
+    "repository": "/mnt/z-refresh/Assignments/Project - Physical AI kDB/my-kdb-agent",
+    "commands": {
+      "head": 128,
+      "history": 128,
+      "files": 128,
+      "page-history": 128
+    }
+  }
+]

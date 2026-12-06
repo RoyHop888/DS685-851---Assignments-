@@ -1,0 +1,29 @@
+{
+  "team": "team-roy",
+  "model": "qwen2.5:3b-kdb-8192",
+  "local_inference_only": true,
+  "same_model_for_both_systems": true,
+  "same_question_set": true,
+  "same_generation_budget": true,
+  "same_original_pdf_corpus": true,
+  "paperqa_uses_raw_pdfs": true,
+  "kdb_uses_final_knowledge_database": true,
+  "include_multi_paper_questions": true,
+  "include_unanswerable_questions": true,
+  "separate_development_and_evaluation_questions": true,
+  "measure": [
+    "answer_correctness",
+    "citation_correctness",
+    "refusal_correctness",
+    "prompt_tokens",
+    "completion_tokens",
+    "total_tokens",
+    "latency"
+  ],
+  "count_all_model_requests_and_retries": true,
+  "report_indexing_cost_separately": true,
+  "local_embedding_configuration_required": true,
+  "token_budget": "PENDING_RUBRIC_CONFIRMATION",
+  "benchmark_executed": false,
+  "hidden_question_performance": "UNVERIFIED"
+}

@@ -1,0 +1,72 @@
+{
+  "tool": "okf-ground",
+  "ok": false,
+  "errors": 9,
+  "warnings": 0,
+  "checked": 73,
+  "findings": [
+    {
+      "rule": "ground.highlight",
+      "level": "error",
+      "path": "ontology/robotics/benchmarks/libero-plus.md",
+      "message": "no annotated copy at annotated/2510.13626.pdf",
+      "source_id": "seed-libero-plus-1"
+    },
+    {
+      "rule": "ground.highlight",
+      "level": "error",
+      "path": "ontology/robotics/perturbations/background-texture.md",
+      "message": "no annotated copy at annotated/2510.13626.pdf",
+      "source_id": "seed-background-texture-1"
+    },
+    {
+      "rule": "ground.highlight",
+      "level": "error",
+      "path": "ontology/robotics/perturbations/camera-viewpoint.md",
+      "message": "no annotated copy at annotated/2510.13626.pdf",
+      "source_id": "seed-camera-viewpoint-1"
+    },
+    {
+      "rule": "ground.highlight",
+      "level": "error",
+      "path": "ontology/robotics/perturbations/language-instruction.md",
+      "message": "no annotated copy at annotated/2510.13626.pdf",
+      "source_id": "seed-language-instruction-1"
+    },
+    {
+      "rule": "ground.highlight",
+      "level": "error",
+      "path": "ontology/robotics/perturbations/light-conditions.md",
+      "message": "no annotated copy at annotated/2510.13626.pdf",
+      "source_id": "seed-light-conditions-1"
+    },
+    {
+      "rule": "ground.highlight",
+      "level": "error",
+      "path": "ontology/robotics/perturbations/object-layout.md",
+      "message": "no annotated copy at annotated/2510.13626.pdf",
+      "source_id": "seed-object-layout-1"
+    },
+    {
+      "rule": "ground.highlight",
+      "level": "error",
+      "path": "ontology/robotics/perturbations/perturbation.md",
+      "message": "no annotated copy at annotated/2510.13626.pdf",
+      "source_id": "seed-perturbation-1"
+    },
+    {
+      "rule": "ground.highlight",
+      "level": "error",
+      "path": "ontology/robotics/perturbations/robot-initial-state.md",
+      "message": "no annotated copy at annotated/2510.13626.pdf",
+      "source_id": "seed-robot-initial-state-1"
+    },
+    {
+      "rule": "ground.highlight",
+      "level": "error",
+      "path": "ontology/robotics/perturbations/sensor-noise.md",
+      "message": "no annotated copy at annotated/2510.13626.pdf",
+      "source_id": "seed-sensor-noise-1"
+    }
+  ]
+}
