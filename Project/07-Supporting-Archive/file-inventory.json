@@ -1,0 +1,2112 @@
+[
+  {
+    "original": "README.md",
+    "destination": "07-Supporting-Archive/materials/README.md",
+    "sha256": "8d226aeea29d5a4bfc4925576eda306ed2f2f30c3106bb21a58adc46379ae945"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/FINAL-TECHNICAL-STATUS.md",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/FINAL-TECHNICAL-STATUS.md",
+    "sha256": "a4f1ca7202c3f6220be518bf939675d2c4281e98f6ad7f6d075fdaec2a68fb74"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/README-FINAL-CONSOLIDATED.md",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/README-FINAL-CONSOLIDATED.md",
+    "sha256": "484bc0718e96f4825621a84ebc3a96d522d6ea337e862894ed38caebd39a2f40"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/delivery-manifest.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/delivery-manifest.json",
+    "sha256": "1c5d9abcd4efc96f760c7fd11d0fbeb4f7ddffaa9acb0f88b359c467b895fc04"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/commit-candidates.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/commit-candidates.json",
+    "sha256": "0bd91476af25191fc9a3c64fa287e7a224ecdbbe0e69d38ae1802d09a7370069"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/complete-row-change-ledger.csv",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/complete-row-change-ledger.csv",
+    "sha256": "30bb9d36dd6abdd6834a42ac5ccc75e9e98463584e9f14953d70a85e2dd0cd38"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/final-paper-action-review.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/final-paper-action-review.json",
+    "sha256": "7422f9cbf66344aa7640e28394dc35bb938501342cd9b4968783a26151612805"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/final-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/final-summary.json",
+    "sha256": "cd780002a5ddf5c441483ae30a89b76cf924dff0c1239c6a3955d5d972cf35a7"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/historical-reference-review.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/historical-reference-review.json",
+    "sha256": "a6ffa145f684290cf8a1304ee9bd9bd3212824bf799f54b6c65b113068388872"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/reference-counts-by-table.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/complete-change-ledger/reference-counts-by-table.json",
+    "sha256": "4261d5ec2e0253c6203b1633c994a0eed5169faf1d7c65858b9b6390b2086e8f"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/compliance-review/additional-final-paper-actions.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/compliance-review/additional-final-paper-actions.json",
+    "sha256": "305f4b32c29d9be51aaae4fe870e6066824e2fae3274fb564616b03324aa9daf"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/compliance-review/candidate-1-page-changes.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/compliance-review/candidate-1-page-changes.txt",
+    "sha256": "0ee0b564f13fe5e4aadaa656a3df4d9a7265d1717fede7fedfebdb8cd24e187c"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/compliance-review/candidate-2-page-changes.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/compliance-review/candidate-2-page-changes.txt",
+    "sha256": "0ee0b564f13fe5e4aadaa656a3df4d9a7265d1717fede7fedfebdb8cd24e187c"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/compliance-review/commit-page-inventory.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/compliance-review/commit-page-inventory.json",
+    "sha256": "f0bd3f771f82557ebc760c67c299390e7d6d8d71290a9f8eb115d8c2a5ef8b5c"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/compliance-review/final-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/compliance-review/final-summary.json",
+    "sha256": "1af1a0908494118bd47cd7e03203ee71cd532261cae542db31441dd745aad3ab"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/compliance-review/findings-draft.md",
+    "destination": "04-Findings-Report/materials/deliverables/final-delivery-20261206-045749/evidence/compliance-review/findings-draft.md",
+    "sha256": "271ce34b948ccb0db2b6c6038ed96deee410220020d377a2228247f5b56c4033"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/compliance-review/historical-citation-fields.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/compliance-review/historical-citation-fields.json",
+    "sha256": "55b18ab16d02ea0493eada2baed3038f774891fa49b6b303540745d1007c9c67"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/compliance-review/model-change-review.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/compliance-review/model-change-review.json",
+    "sha256": "64fa6fa738d25ee9d48d67de3fb730af1eb8b369051c9362c26f80f64076f973"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/compliance-review/removed-final-paper-actions.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/compliance-review/removed-final-paper-actions.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/final-paper-screening.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/final-paper-screening.json",
+    "sha256": "9a8af54ddb635fb74d7b98b8d23d7d999c8d8baf3baadba05e274c0dc74f86fb"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/final-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/final-summary.json",
+    "sha256": "6e67c8481fdf19d04abd4c067788dc4ba42640ede6d77a145700a10de3d3f4aa"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/git-reconciliation.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/git-reconciliation.json",
+    "sha256": "55bfa7b0ec3306a273e0eae84fe7644493afda500d34fc64b6364eb0a95f14c9"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/ingestion-action-history.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/ingestion-action-history.json",
+    "sha256": "0342408b0b05d9810f3fc12e8a6d6d37530e2d51fb74fd975fb84abf76b41feb"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-1-files.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-1-files.txt",
+    "sha256": "68b480891b3cd9e120d1a652a2992205c4e4b98a8a36f767fa6642508fcd8e5b"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-1-head.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-1-head.txt",
+    "sha256": "eb29608c571bc6231afa21dbc32a00f336a3db3d8c83ba3d2d8554de7e5ea29c"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-1-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-1-history.txt",
+    "sha256": "14bdef976e3e129555adf1386bc0960db14ac95efe2b59cedf8a37dcaf65b16b"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-1-page-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-1-page-history.txt",
+    "sha256": "e440374643e699c5a261aab653d2b1ffce8d660c396b029496d699f4eea778b9"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-2-files.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-2-files.txt",
+    "sha256": "e6f7b8e2ab5de17b881e125f8d3b0e7211d6398ec9980e0d40d08fc84ba09c9f"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-2-head.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-2-head.txt",
+    "sha256": "f1346d70bc16c2d04b8ffcd6205986e08d5945a56130fdb8409f72ea7a9fadca"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-2-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-2-history.txt",
+    "sha256": "16f046c81ceee5bdeddeaf5846a1604dfe012e155366dcc96bb59eee9a5b97f7"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-2-page-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-2-page-history.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-3-files.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-3-files.txt",
+    "sha256": "0895a9a15215622cbdf73d0641cc3e1988522f889f9097182ccab1e312b66d6a"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-3-head.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-3-head.txt",
+    "sha256": "0895a9a15215622cbdf73d0641cc3e1988522f889f9097182ccab1e312b66d6a"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-3-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-3-history.txt",
+    "sha256": "0895a9a15215622cbdf73d0641cc3e1988522f889f9097182ccab1e312b66d6a"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-3-page-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/repo-3-page-history.txt",
+    "sha256": "0895a9a15215622cbdf73d0641cc3e1988522f889f9097182ccab1e312b66d6a"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/selected-exports.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/selected-exports.json",
+    "sha256": "7f39481c4b32dd6338e989875bcf70d59f0e47b31242b06b21607b6f7e329471"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/snapshot-difference-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/snapshot-difference-summary.json",
+    "sha256": "7f67607584a9b36cdf5b234cb9ab1443a8368f6b313c0e1cad2e177030f986ac"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/snapshot-row-differences.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/snapshot-row-differences.json",
+    "sha256": "e51de16eaa6df106d4343ed8959a5f1d668c58b3fd296ac10af4c8bd71d5dfbd"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/team-roy-167-restore.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/team-roy-167-restore.txt",
+    "sha256": "54a6a1292e49422afa604eeccaea6048516b5a386e09b6e0971b0bfeb7cd25fa"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/team-roy-167-rows.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/team-roy-167-rows.json",
+    "sha256": "cbb95d2ef486158862fd5fdf089dbafe1a8079881864b97c2ac1fd2baa1aae24"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/team-roy-17-restore.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/team-roy-17-restore.txt",
+    "sha256": "967b6f0ebaeba5fe6c301fe21a2336ceb114db03268f778d41f5a7f0ec8ed155"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/team-roy-17-rows.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/evidence/historical-reconciliation/team-roy-17-rows.json",
+    "sha256": "202b2adfa34aab0df0f6d2e5a7c00fbd8040a0c236cd651dd1b1c397bc2353a7"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/final-technical-review/database-closure-status.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/final-technical-review/database-closure-status.json",
+    "sha256": "18db7819535a5e00ee0626fbd082e41595fa06ed4e3f32a97f1499b8766f5a71"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/final-technical-review/final-technical-status.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/final-technical-review/final-technical-status.json",
+    "sha256": "bf7a172fe6d7ee33d8078f706f889ad5ed4a70d2310e93d9a0893666f84db1e5"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/lake-export-inventory.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/lake-export-inventory.json",
+    "sha256": "b65abc2c5e36e524fc09135808de41551067c3972b30972bc9326048269f0ac9"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/AI-ASSISTANCE-DISCLOSURE.md",
+    "destination": "06-Documentation-and-Disclosure/materials/deliverables/final-delivery-20261206-045749/latest-implementation/AI-ASSISTANCE-DISCLOSURE.md",
+    "sha256": "7b0ae246e65ed15da22ccf99940b5b8237ca07b18e40072097e77c5c8dc43328"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/__init__.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/__init__.py",
+    "sha256": "8e1d3fc24656aa7603c7b5f42d19272fd3b9875fe7239be6860bf4c527a484b2"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/ask.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/ask.py",
+    "sha256": "7dfb3501835d6f73eec50c01591e152134c9d11df62c32abbe2dc5fc8bb7aae1"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/canonical_persistence.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/canonical_persistence.py",
+    "sha256": "9484c394f88e1fad2939f33279ff92a332cada221f389d67563bcb3518e6d2a2"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/cli.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/cli.py",
+    "sha256": "ab737aeaf9bd83361183c291e9fd3f1a601b23d4e75b0e4e896bf462b6edb65a"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/constrained_ask.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/constrained_ask.py",
+    "sha256": "3116f6a4ec5bffb8a0d34ab02226494e40c545307727857e9634f6d277b966ed"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/contested_records.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/contested_records.py",
+    "sha256": "d9e57d6ce2e1a9fb1c28b379f69bb75a40453fb896ea27db53024e9f37f61237"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/contextual_validation.py",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/contextual_validation.py",
+    "sha256": "c2dc4a91d35a50173906fb85bc09b26dd41f627f88f8bdd0b1356d25429c253d"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/domain_validation.py",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/domain_validation.py",
+    "sha256": "d6d264a5aec02118416ea4235ae90f4cc001799ec512b3d15a8ea3e5f8cbc585"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/evidence_ids.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/evidence_ids.py",
+    "sha256": "82323e22185e6202cf2720c27219b2616fa00bc0d21e64745af9d9594b3c7939"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/evidence_selector.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/evidence_selector.py",
+    "sha256": "ce8b4a8bea0b07969d2dbdb732906b7c432c3ab52c909a39726c7d167778d01a"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/fact_builder.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/fact_builder.py",
+    "sha256": "776d8046133c4872d95061a4616936de1984c33f68a02e990642974b27351914"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/history.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/history.py",
+    "sha256": "d8f541f59e37d1480fb8bcb57fa67ba75737e0e1c555999c77955ce2887e098d"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/hybrid_ingest.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/hybrid_ingest.py",
+    "sha256": "783475df0119b7fa3b5f0e23486618d3f1ea1b4323cc1d8cefc4f29e48ba7b7a"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/incremental_conflicts.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/incremental_conflicts.py",
+    "sha256": "724e0d783cda420aded8ec76b1e10ebdaf1fda0c6260c41ed27c70d13f0f3256"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/incremental_screening.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/incremental_screening.py",
+    "sha256": "9211c2d9aa3f89289bd275ba33bd3d213bd57741b3a22e80e8ebff01b7bb19c0"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/ingest.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/ingest.py",
+    "sha256": "0af31ea0942df64bef2d5e5bf1c35b6c253be51a975c45fbb658e4a9cd1b3e44"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/lake.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/lake.py",
+    "sha256": "3899af93a61de4dab1cbe4ea8c1b2b18c4440c76bc423e6aa814fd7ae8c0f202"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/measurement_storage.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/measurement_storage.py",
+    "sha256": "b40c018df375113450ce31882bcfabfa51ebe8889426398650a515badd72a7fd"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/numeric_validation.py",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/numeric_validation.py",
+    "sha256": "68c172adfea373cccbb75e6e4471a8003b1775c0242d0e39b43ce3a2017563f2"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/numerical_discovery.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/numerical_discovery.py",
+    "sha256": "b269cd1cf3a01f45579882b35fadbb46881cc1e0cd784da96e0de74729f7f913"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/numerical_extraction.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/numerical_extraction.py",
+    "sha256": "053fec3f5b9b581284dcedecf30addbc415dc17962fd32485c6c8cf89856ba8b"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/record_merge.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/record_merge.py",
+    "sha256": "857a9087b58560f4665071c053c28a911363bac0b053b556b29bf45723253b3f"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/recoverable_extraction.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/recoverable_extraction.py",
+    "sha256": "b75c98b91481021fde64c7ed34b48714dde2e058c61f1276f03a9066fc0cf4ce"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/scientific_ingestion_gate.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/scientific_ingestion_gate.py",
+    "sha256": "03d95b01a295406d3258b48d1d8a241d193336e8d4c960160239f1749d3b461b"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/scientific_rules.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/scientific_rules.py",
+    "sha256": "63c839c3c894342d3e139b7ac9179b6d1cdd0a63657a51a795cc2b2e7a4a47fb"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/scientific_validation.py",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/scientific_validation.py",
+    "sha256": "2aeeabac38c99d6737ace3265abfa21713d7cf6a7003de80e99ea9d5fce4ee0d"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/structured_numerical.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/structured_numerical.py",
+    "sha256": "7ef06f470ef9bc7dfd3c8f06e85a1344a05aef1f2bfba9c0982006bd50ed20df"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/structured_numerical_agent.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/structured_numerical_agent.py",
+    "sha256": "87a8e410203281b6ca8bd3b27f69f1c87800b41f95bae7c5ea56a8e832cada91"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/student_scientific_rule.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/student_scientific_rule.py",
+    "sha256": "6d29cd43b1a49cede4a00d971a1f03f86ef06060739896f35533676dd63e2cae"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/table_caption_context.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/table_caption_context.py",
+    "sha256": "a37ba3671e7d4bdd9f0f456259c5060920f49630f66023893f2f959848978348"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/table_context.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/table_context.py",
+    "sha256": "c9043564fed8434c04a8ecf0cad9199c6f62f0e0d1db98ec5d2962c924d247ee"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/table_evidence.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/table_evidence.py",
+    "sha256": "04f9dee6a24e98ff443c2fb93002d87b619dd6a38d0c6feb595c4a9fc9e59068"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/validated_measurement.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/validated_measurement.py",
+    "sha256": "4caef9415b8780da81206ccf6838e948b10a2f0762e07482bb396b1b25d6dddc"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/validation_pipeline.py",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/latest-implementation/kdbagent/validation_pipeline.py",
+    "sha256": "7679ea60a1a44ade293aaf74850be8a9ab1d00da8b4561970a9f51bc615b0a74"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/pyproject.toml",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/pyproject.toml",
+    "sha256": "353f793896a3c3116232429b0ba9ac3f0433e188661b384a5fdf9ee6bcd07ff5"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_canonical_database_roundtrip.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_canonical_database_roundtrip.py",
+    "sha256": "cfa03000f995ab1181a9b5cdbd9a9d9c157de6c56b6809d6ca78a305033141ae"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_canonical_persistence.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_canonical_persistence.py",
+    "sha256": "3f58d601461220836accd8c60367cc02f5283f80269819767b36c4c81e7bd6e1"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_consolidated_scientific.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_consolidated_scientific.py",
+    "sha256": "824d7a9ad8c05960407ba4d5749c95737b4d69840b691a5124bfb7a6bc0307a2"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_contested_records.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_contested_records.py",
+    "sha256": "fb247fc87f20a8bf1779d2cca4851400381069638c2384790d94ac6124361d8f"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_contextual_validation.py",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_contextual_validation.py",
+    "sha256": "8e6b34e0942e8c86b276514d8eddfc115ae80e0b5ef62ea4ef2360c826e0abdb"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_domain_corrections.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_domain_corrections.py",
+    "sha256": "28be6220e9b2503d36d9ec7ebb7727446d6b455bb2aae152f0aa06973be7704e"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_domain_integration.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_domain_integration.py",
+    "sha256": "fd74346e3d328419e9e90d654edb6db17b8fc3de05468285ca7b75483d87497a"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_domain_validation.py",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_domain_validation.py",
+    "sha256": "376b453dfd3d17fe42bccf8a15b12faaa464f889df00f0a2f4ba10af30632229"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_incremental_conflicts.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_incremental_conflicts.py",
+    "sha256": "d3a7534022a9c185fefc6684fed96b2567a12d1715e3de46a0ae0a746d26991b"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_measurement_storage.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_measurement_storage.py",
+    "sha256": "870ae9d6394d975ad27d2a75129b7052532c9b3eb929e125a278d0a2a7e4fd1a"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_numerical_discovery.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_numerical_discovery.py",
+    "sha256": "9e7d66e3fb2314f977536f05fb18ee759bd47eec3640c3ae907bd71bcb3f2c6e"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_numerical_extraction.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_numerical_extraction.py",
+    "sha256": "fb43e24314918e9237b41610db76f96d9319aa97ab37aa53953cdac4a3a80c38"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_our_cli.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_our_cli.py",
+    "sha256": "b736cf8006685708cc2086c9a1a0ee185888c34acbfaa479bc21709d31847bd8"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_our_ingest.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_our_ingest.py",
+    "sha256": "ecac85d7b08b467084972b9c8ebd7b4ec4ab39ab16eba014d5f6f60a765122d9"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_recoverable_agent_lifecycle.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_recoverable_agent_lifecycle.py",
+    "sha256": "e4b80caed75032da2f78c464650b8c993bfd6705fbcc9452051466cfd896a267"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_recoverable_extraction.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_recoverable_extraction.py",
+    "sha256": "a47766c919b3f44ca1dd530c131d345bc269c46132c3d7268c83d2597b85d1ad"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_association.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_association.py",
+    "sha256": "6cd998f452b566ee744138f705493d85e174ab2fbfab3aeea75cb491627ead10"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_equivalence.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_equivalence.py",
+    "sha256": "e4e7d37205d4b7e6d33db9909aef8cbb8079c698db58737e8e92193afb53305f"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_gate_behavior.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_gate_behavior.py",
+    "sha256": "85836fe26a598a3f82ee340e430f56b8f0e20d1359bf7bff1c23452cd616e525"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_production_contract.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_production_contract.py",
+    "sha256": "3bfe35150200d0462445722981ce42d79d297bf74e770a6bbd4f7dc8771c99e2"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_rule_context.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_rule_context.py",
+    "sha256": "17fb8061875b69c8cb44f9ec6ff6356a1256fad1c90a939e77893336826d7791"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_validation.py",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_scientific_validation.py",
+    "sha256": "fb66f0adc8d28ccdd86c144ab40eef25c18260a82d7f58c3571919f0fcbf298d"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_starter.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_starter.py",
+    "sha256": "23891fae98d6f7c9c59c9cdba0e694972757695148f312d2175890a07637b261"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_structured_numerical.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_structured_numerical.py",
+    "sha256": "c47bf0adc3e7ade87cd4962760a5f864b47ae86bfee84f426b3f7f5382f811dc"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_structured_numerical_agent.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_structured_numerical_agent.py",
+    "sha256": "e86cf59c38014d86ecc42defe5332e7f52811fa976bbf0aa0dd696af170662d3"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_student_callback_contract.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_student_callback_contract.py",
+    "sha256": "32b8c6676857e7e400019ffcf70bf11b6644477b86e7f4d783100de03c824dfe"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_table_caption_context.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_table_caption_context.py",
+    "sha256": "e72b216a211930badd9682074236a9b03f3790dd4e7cc0fbaa42d69cf261c0ba"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_table_context.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_table_context.py",
+    "sha256": "1ff6a80a08d65e8553339bfcf9797a8bcc1edc11af61e3ae47dea67eec0bd480"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_table_evidence.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_table_evidence.py",
+    "sha256": "c26b656d3d39d3691b321d761e623a7c594ab41b15fa453ee023b2bbe088849f"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_validated_measurement.py",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_validated_measurement.py",
+    "sha256": "62218f9f65b33a5861375144961d4bbf0ea4dffc617e3ad448665fd80b475afc"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_validation_pipeline.py",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/latest-implementation/tests/test_validation_pipeline.py",
+    "sha256": "07d38ed0a771bbabf929727b2d1133e3fc705ea4fd5c42d657651a71e5768101"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/latest-implementation/uv.lock",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/latest-implementation/uv.lock",
+    "sha256": "4a24c7972040644577bd6b87bd2a421aaf84178e29bd472271aec32525d16aff"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/documentation/AI-ASSISTANCE-DISCLOSURE.md",
+    "destination": "06-Documentation-and-Disclosure/materials/deliverables/final-delivery-20261206-045749/remediation/documentation/AI-ASSISTANCE-DISCLOSURE.md",
+    "sha256": "dfc0b52c6dc05e1631db847d2b3126757163d9ec98ed2c4c6ea544208bec9814"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/documentation/FINAL-COMPLETION-ADDENDUM.md",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/documentation/FINAL-COMPLETION-ADDENDUM.md",
+    "sha256": "c90e84dd0f6b36d3cb5fa9cb3f197074ef60db4a998acf26e81bdc19ce6c6fb1"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/database-reconciliation.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/database-reconciliation.json",
+    "sha256": "8c4295b9976557267ade43b363f99fb1e20d483154c55631d865e258e29a7607"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/persistence-exit-code.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/persistence-exit-code.txt",
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/persistence-result.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/persistence-result.json",
+    "sha256": "5395fbba469f041237bae0fe7d841b99951380e3672a4c54eb76c5d4ceab886f"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/rows-after.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/rows-after.json",
+    "sha256": "6b66b99f29bd2051014f398ac1db30077d9e225b7e821ae766ae7e79c9d20688"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/rows-before.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/rows-before.json",
+    "sha256": "aa0229cbef1690cedd4d148651aba604c36394d65b0874aadae9a61fbcc91fe2"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/runtime.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/runtime.txt",
+    "sha256": "af4daa391be96a97414dcb1f65d86c1a31fb99ca60bdfc0f2e41a39d067ec33f"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/scientific-changes.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/scientific-changes.txt",
+    "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/checkpoint-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/checkpoint-summary.json",
+    "sha256": "6c9a8164388aad7ca1d4c8dd4cd7c66b5525d4394ac91451054579d8448ec6cc"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/ingestion-exit-code.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/ingestion-exit-code.txt",
+    "sha256": "ca2ebdf97d7469496b1f4b78958f9dc8447efdcb623953fee7b6996b762f6fff"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/runtime.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/runtime.txt",
+    "sha256": "38d02af55d8620a84dbc98e259af475e6236156a7cad277a7181581a44f0679f"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/checkpoint-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/checkpoint-summary.json",
+    "sha256": "b40f82e52990dd21941305d2f9d260c9f87f9be02499a50311906e354c2feb41"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/ingestion-exit-code.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/ingestion-exit-code.txt",
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/runtime.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/runtime.txt",
+    "sha256": "1974a81a7c3a2d0cd6389871438356c2882eb038e89aec1fe588af3cd29c7d31"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/ground-exit-code.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/ground-exit-code.txt",
+    "sha256": "a2b216e125747cda05074c3a5b44efba984563bbfbef1e2630b91b5f25361ced"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/rows-after.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/rows-after.json",
+    "sha256": "6b66b99f29bd2051014f398ac1db30077d9e225b7e821ae766ae7e79c9d20688"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/rows-before.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/rows-before.json",
+    "sha256": "6b66b99f29bd2051014f398ac1db30077d9e225b7e821ae766ae7e79c9d20688"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/scientific-reconciliation-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/scientific-reconciliation-summary.json",
+    "sha256": "951c444374ecadd5fd8197edb2dcaf3fb882fb7e450c008f56b7abf642455c20"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/validate-exit-code.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/validate-exit-code.txt",
+    "sha256": "a2b216e125747cda05074c3a5b44efba984563bbfbef1e2630b91b5f25361ced"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/acceptance-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/acceptance-summary.json",
+    "sha256": "a0a65542c9f95ff819a95ac54b95e2a1e528568866c8e936cd78def81b02bc98"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/extraction-coverage-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/extraction-coverage-summary.json",
+    "sha256": "cbb7b93c05bedbeed956e906007db0d0668549d60108efe8c36ffaf399bae9dd"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/ledger-review-summary.json",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/ledger-review-summary.json",
+    "sha256": "2028d66f8ff5587e9ac9c169b901bf4c404c6e1c72d3ee8ee0672a9e90a38efc"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/relationship-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/relationship-summary.json",
+    "sha256": "0a3259c8d5d273916e7424a0bad3966a915bbcd9afa0381b73e2f3c457726cec"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/rows-after.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/rows-after.json",
+    "sha256": "6b66b99f29bd2051014f398ac1db30077d9e225b7e821ae766ae7e79c9d20688"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/rows-before.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/rows-before.json",
+    "sha256": "6b66b99f29bd2051014f398ac1db30077d9e225b7e821ae766ae7e79c9d20688"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/validation-grounding-summary.json",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/validation-grounding-summary.json",
+    "sha256": "61d95534932f0be641fbaca575969d6bdc10dac7c3bfd02023855108035e135d"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/differential-findings-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/differential-findings-summary.json",
+    "sha256": "c933034983f620c4b18c538245bca3c4c383aa886a616b55952972c6ddedc2b5"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/fact-schema.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/fact-schema.json",
+    "sha256": "87234fd13a9eb974de686e659e6a397e71cf6fde9383d07ed700b66e00e6653a"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/finding-schemas.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/finding-schemas.json",
+    "sha256": "55eb4d77004502714379d5ac75fe32e39cf8eb4223b8eef4c0304a3240e9607a"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/implementation-contract.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/implementation-contract.json",
+    "sha256": "431fe58a499d92b82fa018ca7071d9488bdef16cd00ec3b8b0c7479c95bee3b6"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remediation/final-status.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remediation/final-status.json",
+    "sha256": "7ec6707aced1cc3fbb96f1da0a68fad9da6c8de589e4e1f8669f9f9b06355fcc"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/remote-delivery-verification.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/remote-delivery-verification.json",
+    "sha256": "26d1596086b7c5301ab8ca592b5b0c4c70bcffbb1fe74e4108631a12299ba076"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/repository-record.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-20261206-045749/repository-record.json",
+    "sha256": "cf21df77378e10af02e0bfb8290f6ea9457363cc43aa14a2c1346945779fc269"
+  },
+  {
+    "original": "deliverables/final-delivery-20261206-045749/team-roy-findings-report.pdf",
+    "destination": "04-Findings-Report/materials/deliverables/final-delivery-20261206-045749/team-roy-findings-report.pdf",
+    "sha256": "4a56974e49913f5a686087d6cdbbebae31b37f1dac85e5f29f828bbd158264b1"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/README-FINAL-CONSOLIDATED.md",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/README-FINAL-CONSOLIDATED.md",
+    "sha256": "484bc0718e96f4825621a84ebc3a96d522d6ea337e862894ed38caebd39a2f40"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/delivery-manifest.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/delivery-manifest.json",
+    "sha256": "1c5d9abcd4efc96f760c7fd11d0fbeb4f7ddffaa9acb0f88b359c467b895fc04"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/commit-candidates.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/commit-candidates.json",
+    "sha256": "0bd91476af25191fc9a3c64fa287e7a224ecdbbe0e69d38ae1802d09a7370069"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/complete-row-change-ledger.csv",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/complete-row-change-ledger.csv",
+    "sha256": "30bb9d36dd6abdd6834a42ac5ccc75e9e98463584e9f14953d70a85e2dd0cd38"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/final-paper-action-review.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/final-paper-action-review.json",
+    "sha256": "7422f9cbf66344aa7640e28394dc35bb938501342cd9b4968783a26151612805"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/final-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/final-summary.json",
+    "sha256": "cd780002a5ddf5c441483ae30a89b76cf924dff0c1239c6a3955d5d972cf35a7"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/historical-reference-review.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/historical-reference-review.json",
+    "sha256": "a6ffa145f684290cf8a1304ee9bd9bd3212824bf799f54b6c65b113068388872"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/reference-counts-by-table.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/complete-change-ledger/reference-counts-by-table.json",
+    "sha256": "4261d5ec2e0253c6203b1633c994a0eed5169faf1d7c65858b9b6390b2086e8f"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/additional-final-paper-actions.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/additional-final-paper-actions.json",
+    "sha256": "305f4b32c29d9be51aaae4fe870e6066824e2fae3274fb564616b03324aa9daf"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/candidate-1-page-changes.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/candidate-1-page-changes.txt",
+    "sha256": "0ee0b564f13fe5e4aadaa656a3df4d9a7265d1717fede7fedfebdb8cd24e187c"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/candidate-2-page-changes.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/candidate-2-page-changes.txt",
+    "sha256": "0ee0b564f13fe5e4aadaa656a3df4d9a7265d1717fede7fedfebdb8cd24e187c"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/commit-page-inventory.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/commit-page-inventory.json",
+    "sha256": "f0bd3f771f82557ebc760c67c299390e7d6d8d71290a9f8eb115d8c2a5ef8b5c"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/final-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/final-summary.json",
+    "sha256": "1af1a0908494118bd47cd7e03203ee71cd532261cae542db31441dd745aad3ab"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/findings-draft.md",
+    "destination": "04-Findings-Report/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/findings-draft.md",
+    "sha256": "271ce34b948ccb0db2b6c6038ed96deee410220020d377a2228247f5b56c4033"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/historical-citation-fields.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/historical-citation-fields.json",
+    "sha256": "55b18ab16d02ea0493eada2baed3038f774891fa49b6b303540745d1007c9c67"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/model-change-review.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/model-change-review.json",
+    "sha256": "64fa6fa738d25ee9d48d67de3fb730af1eb8b369051c9362c26f80f64076f973"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/removed-final-paper-actions.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/compliance-review/removed-final-paper-actions.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/final-paper-screening.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/final-paper-screening.json",
+    "sha256": "9a8af54ddb635fb74d7b98b8d23d7d999c8d8baf3baadba05e274c0dc74f86fb"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/final-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/final-summary.json",
+    "sha256": "6e67c8481fdf19d04abd4c067788dc4ba42640ede6d77a145700a10de3d3f4aa"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/git-reconciliation.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/git-reconciliation.json",
+    "sha256": "55bfa7b0ec3306a273e0eae84fe7644493afda500d34fc64b6364eb0a95f14c9"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/ingestion-action-history.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/ingestion-action-history.json",
+    "sha256": "0342408b0b05d9810f3fc12e8a6d6d37530e2d51fb74fd975fb84abf76b41feb"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-1-files.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-1-files.txt",
+    "sha256": "68b480891b3cd9e120d1a652a2992205c4e4b98a8a36f767fa6642508fcd8e5b"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-1-head.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-1-head.txt",
+    "sha256": "eb29608c571bc6231afa21dbc32a00f336a3db3d8c83ba3d2d8554de7e5ea29c"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-1-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-1-history.txt",
+    "sha256": "14bdef976e3e129555adf1386bc0960db14ac95efe2b59cedf8a37dcaf65b16b"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-1-page-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-1-page-history.txt",
+    "sha256": "e440374643e699c5a261aab653d2b1ffce8d660c396b029496d699f4eea778b9"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-2-files.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-2-files.txt",
+    "sha256": "e6f7b8e2ab5de17b881e125f8d3b0e7211d6398ec9980e0d40d08fc84ba09c9f"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-2-head.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-2-head.txt",
+    "sha256": "f1346d70bc16c2d04b8ffcd6205986e08d5945a56130fdb8409f72ea7a9fadca"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-2-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-2-history.txt",
+    "sha256": "16f046c81ceee5bdeddeaf5846a1604dfe012e155366dcc96bb59eee9a5b97f7"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-2-page-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-2-page-history.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-3-files.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-3-files.txt",
+    "sha256": "0895a9a15215622cbdf73d0641cc3e1988522f889f9097182ccab1e312b66d6a"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-3-head.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-3-head.txt",
+    "sha256": "0895a9a15215622cbdf73d0641cc3e1988522f889f9097182ccab1e312b66d6a"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-3-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-3-history.txt",
+    "sha256": "0895a9a15215622cbdf73d0641cc3e1988522f889f9097182ccab1e312b66d6a"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-3-page-history.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/repo-3-page-history.txt",
+    "sha256": "0895a9a15215622cbdf73d0641cc3e1988522f889f9097182ccab1e312b66d6a"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/selected-exports.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/selected-exports.json",
+    "sha256": "7f39481c4b32dd6338e989875bcf70d59f0e47b31242b06b21607b6f7e329471"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/snapshot-difference-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/snapshot-difference-summary.json",
+    "sha256": "7f67607584a9b36cdf5b234cb9ab1443a8368f6b313c0e1cad2e177030f986ac"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/snapshot-row-differences.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/snapshot-row-differences.json",
+    "sha256": "e51de16eaa6df106d4343ed8959a5f1d668c58b3fd296ac10af4c8bd71d5dfbd"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/team-roy-167-restore.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/team-roy-167-restore.txt",
+    "sha256": "54a6a1292e49422afa604eeccaea6048516b5a386e09b6e0971b0bfeb7cd25fa"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/team-roy-167-rows.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/team-roy-167-rows.json",
+    "sha256": "cbb95d2ef486158862fd5fdf089dbafe1a8079881864b97c2ac1fd2baa1aae24"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/team-roy-17-restore.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/team-roy-17-restore.txt",
+    "sha256": "967b6f0ebaeba5fe6c301fe21a2336ceb114db03268f778d41f5a7f0ec8ed155"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/team-roy-17-rows.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/evidence/historical-reconciliation/team-roy-17-rows.json",
+    "sha256": "202b2adfa34aab0df0f6d2e5a7c00fbd8040a0c236cd651dd1b1c397bc2353a7"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/lake-export-inventory.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/lake-export-inventory.json",
+    "sha256": "b65abc2c5e36e524fc09135808de41551067c3972b30972bc9326048269f0ac9"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/documentation/AI-ASSISTANCE-DISCLOSURE.md",
+    "destination": "06-Documentation-and-Disclosure/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/documentation/AI-ASSISTANCE-DISCLOSURE.md",
+    "sha256": "dfc0b52c6dc05e1631db847d2b3126757163d9ec98ed2c4c6ea544208bec9814"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/documentation/FINAL-COMPLETION-ADDENDUM.md",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/documentation/FINAL-COMPLETION-ADDENDUM.md",
+    "sha256": "c90e84dd0f6b36d3cb5fa9cb3f197074ef60db4a998acf26e81bdc19ce6c6fb1"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/database-reconciliation.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/database-reconciliation.json",
+    "sha256": "8c4295b9976557267ade43b363f99fb1e20d483154c55631d865e258e29a7607"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/persistence-exit-code.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/persistence-exit-code.txt",
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/persistence-result.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/persistence-result.json",
+    "sha256": "5395fbba469f041237bae0fe7d841b99951380e3672a4c54eb76c5d4ceab886f"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/rows-after.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/rows-after.json",
+    "sha256": "6b66b99f29bd2051014f398ac1db30077d9e225b7e821ae766ae7e79c9d20688"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/rows-before.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/rows-before.json",
+    "sha256": "aa0229cbef1690cedd4d148651aba604c36394d65b0874aadae9a61fbcc91fe2"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/runtime.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/runtime.txt",
+    "sha256": "af4daa391be96a97414dcb1f65d86c1a31fb99ca60bdfc0f2e41a39d067ec33f"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/scientific-changes.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R12.4-20261206-025659/scientific-changes.txt",
+    "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/checkpoint-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/checkpoint-summary.json",
+    "sha256": "6c9a8164388aad7ca1d4c8dd4cd7c66b5525d4394ac91451054579d8448ec6cc"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/ingestion-exit-code.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/ingestion-exit-code.txt",
+    "sha256": "ca2ebdf97d7469496b1f4b78958f9dc8447efdcb623953fee7b6996b762f6fff"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/runtime.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R5-R6-20261206-005426/runtime.txt",
+    "sha256": "38d02af55d8620a84dbc98e259af475e6236156a7cad277a7181581a44f0679f"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/checkpoint-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/checkpoint-summary.json",
+    "sha256": "b40f82e52990dd21941305d2f9d260c9f87f9be02499a50311906e354c2feb41"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/ingestion-exit-code.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/ingestion-exit-code.txt",
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/runtime.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.3-R9-20261206-021000/runtime.txt",
+    "sha256": "1974a81a7c3a2d0cd6389871438356c2882eb038e89aec1fe588af3cd29c7d31"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/ground-exit-code.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/ground-exit-code.txt",
+    "sha256": "a2b216e125747cda05074c3a5b44efba984563bbfbef1e2630b91b5f25361ced"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/rows-after.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/rows-after.json",
+    "sha256": "6b66b99f29bd2051014f398ac1db30077d9e225b7e821ae766ae7e79c9d20688"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/rows-before.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/rows-before.json",
+    "sha256": "6b66b99f29bd2051014f398ac1db30077d9e225b7e821ae766ae7e79c9d20688"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/scientific-reconciliation-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/scientific-reconciliation-summary.json",
+    "sha256": "951c444374ecadd5fd8197edb2dcaf3fb882fb7e450c008f56b7abf642455c20"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/validate-exit-code.txt",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R1-20261206-030052/validate-exit-code.txt",
+    "sha256": "a2b216e125747cda05074c3a5b44efba984563bbfbef1e2630b91b5f25361ced"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/acceptance-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/acceptance-summary.json",
+    "sha256": "a0a65542c9f95ff819a95ac54b95e2a1e528568866c8e936cd78def81b02bc98"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/extraction-coverage-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/extraction-coverage-summary.json",
+    "sha256": "cbb7b93c05bedbeed956e906007db0d0668549d60108efe8c36ffaf399bae9dd"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/ledger-review-summary.json",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/ledger-review-summary.json",
+    "sha256": "2028d66f8ff5587e9ac9c169b901bf4c404c6e1c72d3ee8ee0672a9e90a38efc"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/relationship-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/relationship-summary.json",
+    "sha256": "0a3259c8d5d273916e7424a0bad3966a915bbcd9afa0381b73e2f3c457726cec"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/rows-after.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/rows-after.json",
+    "sha256": "6b66b99f29bd2051014f398ac1db30077d9e225b7e821ae766ae7e79c9d20688"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/rows-before.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/rows-before.json",
+    "sha256": "6b66b99f29bd2051014f398ac1db30077d9e225b7e821ae766ae7e79c9d20688"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/validation-grounding-summary.json",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R2-20261206-030349/validation-grounding-summary.json",
+    "sha256": "61d95534932f0be641fbaca575969d6bdc10dac7c3bfd02023855108035e135d"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/differential-findings-summary.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/differential-findings-summary.json",
+    "sha256": "c933034983f620c4b18c538245bca3c4c383aa886a616b55952972c6ddedc2b5"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/fact-schema.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/fact-schema.json",
+    "sha256": "87234fd13a9eb974de686e659e6a397e71cf6fde9383d07ed700b66e00e6653a"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/finding-schemas.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/finding-schemas.json",
+    "sha256": "55eb4d77004502714379d5ac75fe32e39cf8eb4223b8eef4c0304a3240e9607a"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/implementation-contract.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/evidence/KDB-FINAL-39.4-R3-20261206-030655/implementation-contract.json",
+    "sha256": "431fe58a499d92b82fa018ca7071d9488bdef16cd00ec3b8b0c7479c95bee3b6"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remediation/final-status.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remediation/final-status.json",
+    "sha256": "7ec6707aced1cc3fbb96f1da0a68fad9da6c8de589e4e1f8669f9f9b06355fcc"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/remote-delivery-verification.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/remote-delivery-verification.json",
+    "sha256": "26d1596086b7c5301ab8ca592b5b0c4c70bcffbb1fe74e4108631a12299ba076"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/repository-record.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/final-delivery-consolidated-20261206-031121/repository-record.json",
+    "sha256": "cf21df77378e10af02e0bfb8290f6ea9457363cc43aa14a2c1346945779fc269"
+  },
+  {
+    "original": "deliverables/final-delivery-consolidated-20261206-031121/team-roy-findings-report.pdf",
+    "destination": "04-Findings-Report/materials/deliverables/final-delivery-consolidated-20261206-031121/team-roy-findings-report.pdf",
+    "sha256": "4a56974e49913f5a686087d6cdbbebae31b37f1dac85e5f29f828bbd158264b1"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/TECHNICAL-RECOVERY.md",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/TECHNICAL-RECOVERY.md",
+    "sha256": "650503bdacfbf3a087bda4f30e0dff64ccdc7ca8aac08af3c9d78d5e300adf2b"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/TECHNICAL-STATUS.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/TECHNICAL-STATUS.json",
+    "sha256": "1ae0bf635c07b33dabd91abbb4d2f8858b86c5bbc13c63287c40d5c8320b6680"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/AI-ASSISTANCE-DISCLOSURE.md",
+    "destination": "06-Documentation-and-Disclosure/materials/deliverables/technical-recovery-20261206-060407/implementation/AI-ASSISTANCE-DISCLOSURE.md",
+    "sha256": "7b0ae246e65ed15da22ccf99940b5b8237ca07b18e40072097e77c5c8dc43328"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/__init__.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/__init__.py",
+    "sha256": "8e1d3fc24656aa7603c7b5f42d19272fd3b9875fe7239be6860bf4c527a484b2"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/ask.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/ask.py",
+    "sha256": "7dfb3501835d6f73eec50c01591e152134c9d11df62c32abbe2dc5fc8bb7aae1"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/canonical_persistence.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/canonical_persistence.py",
+    "sha256": "9484c394f88e1fad2939f33279ff92a332cada221f389d67563bcb3518e6d2a2"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/cli.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/cli.py",
+    "sha256": "5db94e87a19143f5ce5fbb634d5dd11135a41550096d2854c33149837c6b3e30"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/constrained_ask.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/constrained_ask.py",
+    "sha256": "7911165ed057dc1e2f66e961363194b5a9da1ae9e1345f66ff1cc272e8cd59fb"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/contested_records.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/contested_records.py",
+    "sha256": "d9e57d6ce2e1a9fb1c28b379f69bb75a40453fb896ea27db53024e9f37f61237"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/contextual_validation.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/contextual_validation.py",
+    "sha256": "c2dc4a91d35a50173906fb85bc09b26dd41f627f88f8bdd0b1356d25429c253d"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/domain_validation.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/domain_validation.py",
+    "sha256": "d6d264a5aec02118416ea4235ae90f4cc001799ec512b3d15a8ea3e5f8cbc585"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/evidence_ids.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/evidence_ids.py",
+    "sha256": "82323e22185e6202cf2720c27219b2616fa00bc0d21e64745af9d9594b3c7939"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/evidence_selector.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/evidence_selector.py",
+    "sha256": "ce8b4a8bea0b07969d2dbdb732906b7c432c3ab52c909a39726c7d167778d01a"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/fact_builder.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/fact_builder.py",
+    "sha256": "776d8046133c4872d95061a4616936de1984c33f68a02e990642974b27351914"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/history.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/history.py",
+    "sha256": "d8f541f59e37d1480fb8bcb57fa67ba75737e0e1c555999c77955ce2887e098d"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/hybrid_ingest.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/hybrid_ingest.py",
+    "sha256": "783475df0119b7fa3b5f0e23486618d3f1ea1b4323cc1d8cefc4f29e48ba7b7a"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/incremental_conflicts.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/incremental_conflicts.py",
+    "sha256": "724e0d783cda420aded8ec76b1e10ebdaf1fda0c6260c41ed27c70d13f0f3256"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/incremental_screening.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/incremental_screening.py",
+    "sha256": "9211c2d9aa3f89289bd275ba33bd3d213bd57741b3a22e80e8ebff01b7bb19c0"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/ingest.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/ingest.py",
+    "sha256": "0af31ea0942df64bef2d5e5bf1c35b6c253be51a975c45fbb658e4a9cd1b3e44"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/lake.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/lake.py",
+    "sha256": "3899af93a61de4dab1cbe4ea8c1b2b18c4440c76bc423e6aa814fd7ae8c0f202"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/measurement_storage.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/measurement_storage.py",
+    "sha256": "b40c018df375113450ce31882bcfabfa51ebe8889426398650a515badd72a7fd"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/numeric_validation.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/numeric_validation.py",
+    "sha256": "68c172adfea373cccbb75e6e4471a8003b1775c0242d0e39b43ce3a2017563f2"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/numerical_discovery.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/numerical_discovery.py",
+    "sha256": "b269cd1cf3a01f45579882b35fadbb46881cc1e0cd784da96e0de74729f7f913"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/numerical_extraction.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/numerical_extraction.py",
+    "sha256": "053fec3f5b9b581284dcedecf30addbc415dc17962fd32485c6c8cf89856ba8b"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/record_merge.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/record_merge.py",
+    "sha256": "857a9087b58560f4665071c053c28a911363bac0b053b556b29bf45723253b3f"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/recoverable_extraction.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/recoverable_extraction.py",
+    "sha256": "b75c98b91481021fde64c7ed34b48714dde2e058c61f1276f03a9066fc0cf4ce"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/scientific_ingestion_gate.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/scientific_ingestion_gate.py",
+    "sha256": "03d95b01a295406d3258b48d1d8a241d193336e8d4c960160239f1749d3b461b"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/scientific_rules.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/scientific_rules.py",
+    "sha256": "63c839c3c894342d3e139b7ac9179b6d1cdd0a63657a51a795cc2b2e7a4a47fb"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/scientific_validation.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/scientific_validation.py",
+    "sha256": "2aeeabac38c99d6737ace3265abfa21713d7cf6a7003de80e99ea9d5fce4ee0d"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/structured_numerical.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/structured_numerical.py",
+    "sha256": "7ef06f470ef9bc7dfd3c8f06e85a1344a05aef1f2bfba9c0982006bd50ed20df"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/structured_numerical_agent.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/structured_numerical_agent.py",
+    "sha256": "87a8e410203281b6ca8bd3b27f69f1c87800b41f95bae7c5ea56a8e832cada91"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/student_scientific_rule.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/student_scientific_rule.py",
+    "sha256": "6d29cd43b1a49cede4a00d971a1f03f86ef06060739896f35533676dd63e2cae"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/table_caption_context.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/table_caption_context.py",
+    "sha256": "a37ba3671e7d4bdd9f0f456259c5060920f49630f66023893f2f959848978348"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/table_context.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/table_context.py",
+    "sha256": "c9043564fed8434c04a8ecf0cad9199c6f62f0e0d1db98ec5d2962c924d247ee"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/table_evidence.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/table_evidence.py",
+    "sha256": "04f9dee6a24e98ff443c2fb93002d87b619dd6a38d0c6feb595c4a9fc9e59068"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/validated_measurement.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/validated_measurement.py",
+    "sha256": "4caef9415b8780da81206ccf6838e948b10a2f0762e07482bb396b1b25d6dddc"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/kdbagent/validation_pipeline.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/kdbagent/validation_pipeline.py",
+    "sha256": "7679ea60a1a44ade293aaf74850be8a9ab1d00da8b4561970a9f51bc615b0a74"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/pyproject.toml",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/pyproject.toml",
+    "sha256": "353f793896a3c3116232429b0ba9ac3f0433e188661b384a5fdf9ee6bcd07ff5"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_canonical_database_roundtrip.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_canonical_database_roundtrip.py",
+    "sha256": "cfa03000f995ab1181a9b5cdbd9a9d9c157de6c56b6809d6ca78a305033141ae"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_canonical_persistence.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_canonical_persistence.py",
+    "sha256": "3f58d601461220836accd8c60367cc02f5283f80269819767b36c4c81e7bd6e1"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_consolidated_scientific.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_consolidated_scientific.py",
+    "sha256": "824d7a9ad8c05960407ba4d5749c95737b4d69840b691a5124bfb7a6bc0307a2"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_contested_records.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_contested_records.py",
+    "sha256": "fb247fc87f20a8bf1779d2cca4851400381069638c2384790d94ac6124361d8f"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_contextual_validation.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_contextual_validation.py",
+    "sha256": "8e6b34e0942e8c86b276514d8eddfc115ae80e0b5ef62ea4ef2360c826e0abdb"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_domain_corrections.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_domain_corrections.py",
+    "sha256": "28be6220e9b2503d36d9ec7ebb7727446d6b455bb2aae152f0aa06973be7704e"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_domain_integration.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_domain_integration.py",
+    "sha256": "fd74346e3d328419e9e90d654edb6db17b8fc3de05468285ca7b75483d87497a"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_domain_validation.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_domain_validation.py",
+    "sha256": "376b453dfd3d17fe42bccf8a15b12faaa464f889df00f0a2f4ba10af30632229"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_incremental_conflicts.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_incremental_conflicts.py",
+    "sha256": "d3a7534022a9c185fefc6684fed96b2567a12d1715e3de46a0ae0a746d26991b"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_measurement_storage.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_measurement_storage.py",
+    "sha256": "870ae9d6394d975ad27d2a75129b7052532c9b3eb929e125a278d0a2a7e4fd1a"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_numerical_discovery.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_numerical_discovery.py",
+    "sha256": "9e7d66e3fb2314f977536f05fb18ee759bd47eec3640c3ae907bd71bcb3f2c6e"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_numerical_extraction.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_numerical_extraction.py",
+    "sha256": "fb43e24314918e9237b41610db76f96d9319aa97ab37aa53953cdac4a3a80c38"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_our_cli.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_our_cli.py",
+    "sha256": "b736cf8006685708cc2086c9a1a0ee185888c34acbfaa479bc21709d31847bd8"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_our_ingest.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_our_ingest.py",
+    "sha256": "ecac85d7b08b467084972b9c8ebd7b4ec4ab39ab16eba014d5f6f60a765122d9"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_recoverable_agent_lifecycle.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_recoverable_agent_lifecycle.py",
+    "sha256": "e4b80caed75032da2f78c464650b8c993bfd6705fbcc9452051466cfd896a267"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_recoverable_extraction.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_recoverable_extraction.py",
+    "sha256": "a47766c919b3f44ca1dd530c131d345bc269c46132c3d7268c83d2597b85d1ad"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_association.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_association.py",
+    "sha256": "6cd998f452b566ee744138f705493d85e174ab2fbfab3aeea75cb491627ead10"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_equivalence.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_equivalence.py",
+    "sha256": "e4e7d37205d4b7e6d33db9909aef8cbb8079c698db58737e8e92193afb53305f"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_gate_behavior.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_gate_behavior.py",
+    "sha256": "85836fe26a598a3f82ee340e430f56b8f0e20d1359bf7bff1c23452cd616e525"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_production_contract.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_production_contract.py",
+    "sha256": "3bfe35150200d0462445722981ce42d79d297bf74e770a6bbd4f7dc8771c99e2"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_rule_context.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_rule_context.py",
+    "sha256": "17fb8061875b69c8cb44f9ec6ff6356a1256fad1c90a939e77893336826d7791"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_validation.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_scientific_validation.py",
+    "sha256": "fb66f0adc8d28ccdd86c144ab40eef25c18260a82d7f58c3571919f0fcbf298d"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_starter.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_starter.py",
+    "sha256": "23891fae98d6f7c9c59c9cdba0e694972757695148f312d2175890a07637b261"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_structured_numerical.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_structured_numerical.py",
+    "sha256": "c47bf0adc3e7ade87cd4962760a5f864b47ae86bfee84f426b3f7f5382f811dc"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_structured_numerical_agent.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_structured_numerical_agent.py",
+    "sha256": "e86cf59c38014d86ecc42defe5332e7f52811fa976bbf0aa0dd696af170662d3"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_student_callback_contract.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_student_callback_contract.py",
+    "sha256": "32b8c6676857e7e400019ffcf70bf11b6644477b86e7f4d783100de03c824dfe"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_table_caption_context.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_table_caption_context.py",
+    "sha256": "e72b216a211930badd9682074236a9b03f3790dd4e7cc0fbaa42d69cf261c0ba"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_table_context.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_table_context.py",
+    "sha256": "1ff6a80a08d65e8553339bfcf9797a8bcc1edc11af61e3ae47dea67eec0bd480"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_table_evidence.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_table_evidence.py",
+    "sha256": "c26b656d3d39d3691b321d761e623a7c594ab41b15fa453ee023b2bbe088849f"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_validated_measurement.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_validated_measurement.py",
+    "sha256": "62218f9f65b33a5861375144961d4bbf0ea4dffc617e3ad448665fd80b475afc"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/tests/test_validation_pipeline.py",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/tests/test_validation_pipeline.py",
+    "sha256": "07d38ed0a771bbabf929727b2d1133e3fc705ea4fd5c42d657651a71e5768101"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/implementation/uv.lock",
+    "destination": "03-Agent-Implementation/materials/deliverables/technical-recovery-20261206-060407/implementation/uv.lock",
+    "sha256": "4a24c7972040644577bd6b87bd2a421aaf84178e29bd472271aec32525d16aff"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48A-R12-20261206-053902/annotation-repair.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48A-R12-20261206-053902/annotation-repair.json",
+    "sha256": "16c9211bedf95095f0b5c85bcb8183f3ffea1551b14c4058f11db88159ed2feb"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48A-R12-20261206-053902/grounding-results.json",
+    "destination": "05-Evaluation-and-Validation/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48A-R12-20261206-053902/grounding-results.json",
+    "sha256": "461f0ba4610a25767c40b7eb1d87b75e3e05a72e2fefc1fb8cdfc8ba7c572a19"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48A-R12-20261206-053902/historical-ground.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48A-R12-20261206-053902/historical-ground.json",
+    "sha256": "eb9716c1bd5a4da4f7985c891cfedce2b584c1de2ad44dec959b9ecbf6a4c8e1"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48A-R12-20261206-053902/persisted-ground.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48A-R12-20261206-053902/persisted-ground.json",
+    "sha256": "bf96a4a1453061b97f21afb7644ca433401e47e21543e7c3a6ded86fce8a71d6"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-20261206-054104/historical-exclusion.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-20261206-054104/historical-exclusion.json",
+    "sha256": "d9b7b73c8579d4be7db62223d2fd0d73f2d477e95ccb969c0ef4b147cc4706a0"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-20261206-054104/registration-contract.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-20261206-054104/registration-contract.json",
+    "sha256": "1684d9c90b6ae200f9693d4037095c75d5a03ff0cfc7757100cd947ab37a1856"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-20261206-054104/verified-media.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-20261206-054104/verified-media.json",
+    "sha256": "25015742883f45b2c6b33776a5bb14e812b7927f6d5eaa682147b59ae03a40e5"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R1-20261206-054203/registration-results.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R1-20261206-054203/registration-results.json",
+    "sha256": "611a29e1002ac0e314ecf3f0f721a6cd871bfe5ac023aad4569323046c668b2d"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R2-20261206-054307/final-verification.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R2-20261206-054307/final-verification.json",
+    "sha256": "d921e194e57b9847d9b3210d19dbbb1728488bf2013c5790926bb793b681e1b8"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R2-20261206-054307/historical-okf-ground.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R2-20261206-054307/historical-okf-ground.json",
+    "sha256": "eb9716c1bd5a4da4f7985c891cfedce2b584c1de2ad44dec959b9ecbf6a4c8e1"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R2-20261206-054307/historical-okf-validate.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R2-20261206-054307/historical-okf-validate.json",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R2-20261206-054307/persisted-okf-ground.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R2-20261206-054307/persisted-okf-ground.json",
+    "sha256": "bf96a4a1453061b97f21afb7644ca433401e47e21543e7c3a6ded86fce8a71d6"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R2-20261206-054307/persisted-okf-validate.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48B-R2-20261206-054307/persisted-okf-validate.json",
+    "sha256": "3c3370dd95129fcdeb37a2510d4f1876b19e04cc4795a33228dd30b75c76d75d"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48C-R4-20261206-055504/qa-optimization.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48C-R4-20261206-055504/qa-optimization.json",
+    "sha256": "7dc7578dee53623c33805772d31c4560b672f1992911ad74ee9d8f0bbc3848da"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48C-R6-20261206-055942/direct-inference.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48C-R6-20261206-055942/direct-inference.json",
+    "sha256": "46f25888b4c3e8573edb8835aa8e8dc978e077a71a10686a4f6002ff589d20f6"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48C-R7-20261206-060058/native.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48C-R7-20261206-060058/native.json",
+    "sha256": "2ccf60929a9df0de8503a3692c660bf60d05ffcfc780d71c31c9f05a991c9809"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48C-R8-20261206-060149/patch.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48C-R8-20261206-060149/patch.json",
+    "sha256": "c2714fc5dd8a48c49bc522c7660ac7806c3f74827a631d722ac8c8ea61674ad9"
+  },
+  {
+    "original": "deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48C-R9-20261206-060251/qa-final-status.json",
+    "destination": "07-Supporting-Archive/materials/deliverables/technical-recovery-20261206-060407/verification-reports/KDB-FINAL-48C-R9-20261206-060251/qa-final-status.json",
+    "sha256": "c190dfac7e9efa57633485da5c48e9f1791f125ed5a07d95f5ee6993103d3de2"
+  },
+  {
+    "original": "documentation/benchmark-summary.json",
+    "destination": "05-Evaluation-and-Validation/materials/documentation/benchmark-summary.json",
+    "sha256": "2717abc4db8e7f440a743b96c2f7a4e1c0fe24c5f4f14712cbcb87184ecca8cb"
+  },
+  {
+    "original": "documentation/official-export-locations.txt",
+    "destination": "07-Supporting-Archive/materials/documentation/official-export-locations.txt",
+    "sha256": "b3a987e9742178299922a45835e307fe986eedfbc3bed4353847fba981f7fbc5"
+  },
+  {
+    "original": "implementation/AI-ASSISTANCE-DISCLOSURE.md",
+    "destination": "06-Documentation-and-Disclosure/materials/implementation/AI-ASSISTANCE-DISCLOSURE.md",
+    "sha256": "7b0ae246e65ed15da22ccf99940b5b8237ca07b18e40072097e77c5c8dc43328"
+  },
+  {
+    "original": "implementation/kdbagent/__init__.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/__init__.py",
+    "sha256": "8e1d3fc24656aa7603c7b5f42d19272fd3b9875fe7239be6860bf4c527a484b2"
+  },
+  {
+    "original": "implementation/kdbagent/ask.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/ask.py",
+    "sha256": "7dfb3501835d6f73eec50c01591e152134c9d11df62c32abbe2dc5fc8bb7aae1"
+  },
+  {
+    "original": "implementation/kdbagent/canonical_persistence.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/canonical_persistence.py",
+    "sha256": "9484c394f88e1fad2939f33279ff92a332cada221f389d67563bcb3518e6d2a2"
+  },
+  {
+    "original": "implementation/kdbagent/cli.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/cli.py",
+    "sha256": "a6bfcbe92623be08266f4b0f2bb5aea1382012a0226711250bf0f4eb186b9fac"
+  },
+  {
+    "original": "implementation/kdbagent/constrained_ask.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/constrained_ask.py",
+    "sha256": "88d1175e10c67e01a277883d497ea42d2a80c9230a13941a7055ed91066f6819"
+  },
+  {
+    "original": "implementation/kdbagent/contested_records.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/contested_records.py",
+    "sha256": "d9e57d6ce2e1a9fb1c28b379f69bb75a40453fb896ea27db53024e9f37f61237"
+  },
+  {
+    "original": "implementation/kdbagent/contextual_validation.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/contextual_validation.py",
+    "sha256": "c2dc4a91d35a50173906fb85bc09b26dd41f627f88f8bdd0b1356d25429c253d"
+  },
+  {
+    "original": "implementation/kdbagent/domain_validation.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/domain_validation.py",
+    "sha256": "d6d264a5aec02118416ea4235ae90f4cc001799ec512b3d15a8ea3e5f8cbc585"
+  },
+  {
+    "original": "implementation/kdbagent/evidence_ids.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/evidence_ids.py",
+    "sha256": "82323e22185e6202cf2720c27219b2616fa00bc0d21e64745af9d9594b3c7939"
+  },
+  {
+    "original": "implementation/kdbagent/evidence_selector.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/evidence_selector.py",
+    "sha256": "ce8b4a8bea0b07969d2dbdb732906b7c432c3ab52c909a39726c7d167778d01a"
+  },
+  {
+    "original": "implementation/kdbagent/fact_builder.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/fact_builder.py",
+    "sha256": "776d8046133c4872d95061a4616936de1984c33f68a02e990642974b27351914"
+  },
+  {
+    "original": "implementation/kdbagent/history.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/history.py",
+    "sha256": "d8f541f59e37d1480fb8bcb57fa67ba75737e0e1c555999c77955ce2887e098d"
+  },
+  {
+    "original": "implementation/kdbagent/hybrid_ingest.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/hybrid_ingest.py",
+    "sha256": "783475df0119b7fa3b5f0e23486618d3f1ea1b4323cc1d8cefc4f29e48ba7b7a"
+  },
+  {
+    "original": "implementation/kdbagent/incremental_conflicts.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/incremental_conflicts.py",
+    "sha256": "724e0d783cda420aded8ec76b1e10ebdaf1fda0c6260c41ed27c70d13f0f3256"
+  },
+  {
+    "original": "implementation/kdbagent/incremental_screening.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/incremental_screening.py",
+    "sha256": "9211c2d9aa3f89289bd275ba33bd3d213bd57741b3a22e80e8ebff01b7bb19c0"
+  },
+  {
+    "original": "implementation/kdbagent/ingest.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/ingest.py",
+    "sha256": "0af31ea0942df64bef2d5e5bf1c35b6c253be51a975c45fbb658e4a9cd1b3e44"
+  },
+  {
+    "original": "implementation/kdbagent/lake.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/lake.py",
+    "sha256": "3899af93a61de4dab1cbe4ea8c1b2b18c4440c76bc423e6aa814fd7ae8c0f202"
+  },
+  {
+    "original": "implementation/kdbagent/measurement_storage.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/measurement_storage.py",
+    "sha256": "b40c018df375113450ce31882bcfabfa51ebe8889426398650a515badd72a7fd"
+  },
+  {
+    "original": "implementation/kdbagent/numeric_validation.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/numeric_validation.py",
+    "sha256": "68c172adfea373cccbb75e6e4471a8003b1775c0242d0e39b43ce3a2017563f2"
+  },
+  {
+    "original": "implementation/kdbagent/numerical_citation_guard.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/numerical_citation_guard.py",
+    "sha256": "1f243a4c879bfeff3da76c9bb1de6b0039b5e0ecd46e0dde8b38778653c33089"
+  },
+  {
+    "original": "implementation/kdbagent/numerical_discovery.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/numerical_discovery.py",
+    "sha256": "b269cd1cf3a01f45579882b35fadbb46881cc1e0cd784da96e0de74729f7f913"
+  },
+  {
+    "original": "implementation/kdbagent/numerical_extraction.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/numerical_extraction.py",
+    "sha256": "053fec3f5b9b581284dcedecf30addbc415dc17962fd32485c6c8cf89856ba8b"
+  },
+  {
+    "original": "implementation/kdbagent/record_merge.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/record_merge.py",
+    "sha256": "857a9087b58560f4665071c053c28a911363bac0b053b556b29bf45723253b3f"
+  },
+  {
+    "original": "implementation/kdbagent/recoverable_extraction.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/recoverable_extraction.py",
+    "sha256": "b75c98b91481021fde64c7ed34b48714dde2e058c61f1276f03a9066fc0cf4ce"
+  },
+  {
+    "original": "implementation/kdbagent/scientific_ingestion_gate.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/scientific_ingestion_gate.py",
+    "sha256": "03d95b01a295406d3258b48d1d8a241d193336e8d4c960160239f1749d3b461b"
+  },
+  {
+    "original": "implementation/kdbagent/scientific_rules.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/scientific_rules.py",
+    "sha256": "63c839c3c894342d3e139b7ac9179b6d1cdd0a63657a51a795cc2b2e7a4a47fb"
+  },
+  {
+    "original": "implementation/kdbagent/scientific_validation.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/scientific_validation.py",
+    "sha256": "2aeeabac38c99d6737ace3265abfa21713d7cf6a7003de80e99ea9d5fce4ee0d"
+  },
+  {
+    "original": "implementation/kdbagent/structured_numerical.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/structured_numerical.py",
+    "sha256": "7ef06f470ef9bc7dfd3c8f06e85a1344a05aef1f2bfba9c0982006bd50ed20df"
+  },
+  {
+    "original": "implementation/kdbagent/structured_numerical_agent.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/structured_numerical_agent.py",
+    "sha256": "87a8e410203281b6ca8bd3b27f69f1c87800b41f95bae7c5ea56a8e832cada91"
+  },
+  {
+    "original": "implementation/kdbagent/student_scientific_rule.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/student_scientific_rule.py",
+    "sha256": "6d29cd43b1a49cede4a00d971a1f03f86ef06060739896f35533676dd63e2cae"
+  },
+  {
+    "original": "implementation/kdbagent/table_caption_context.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/table_caption_context.py",
+    "sha256": "a37ba3671e7d4bdd9f0f456259c5060920f49630f66023893f2f959848978348"
+  },
+  {
+    "original": "implementation/kdbagent/table_context.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/table_context.py",
+    "sha256": "c9043564fed8434c04a8ecf0cad9199c6f62f0e0d1db98ec5d2962c924d247ee"
+  },
+  {
+    "original": "implementation/kdbagent/table_evidence.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/table_evidence.py",
+    "sha256": "04f9dee6a24e98ff443c2fb93002d87b619dd6a38d0c6feb595c4a9fc9e59068"
+  },
+  {
+    "original": "implementation/kdbagent/validated_measurement.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/validated_measurement.py",
+    "sha256": "4caef9415b8780da81206ccf6838e948b10a2f0762e07482bb396b1b25d6dddc"
+  },
+  {
+    "original": "implementation/kdbagent/validation_pipeline.py",
+    "destination": "03-Agent-Implementation/materials/implementation/kdbagent/validation_pipeline.py",
+    "sha256": "7679ea60a1a44ade293aaf74850be8a9ab1d00da8b4561970a9f51bc615b0a74"
+  },
+  {
+    "original": "implementation/pyproject.toml",
+    "destination": "03-Agent-Implementation/materials/implementation/pyproject.toml",
+    "sha256": "353f793896a3c3116232429b0ba9ac3f0433e188661b384a5fdf9ee6bcd07ff5"
+  },
+  {
+    "original": "implementation/tests/test_canonical_database_roundtrip.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_canonical_database_roundtrip.py",
+    "sha256": "cfa03000f995ab1181a9b5cdbd9a9d9c157de6c56b6809d6ca78a305033141ae"
+  },
+  {
+    "original": "implementation/tests/test_canonical_persistence.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_canonical_persistence.py",
+    "sha256": "3f58d601461220836accd8c60367cc02f5283f80269819767b36c4c81e7bd6e1"
+  },
+  {
+    "original": "implementation/tests/test_consolidated_scientific.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_consolidated_scientific.py",
+    "sha256": "824d7a9ad8c05960407ba4d5749c95737b4d69840b691a5124bfb7a6bc0307a2"
+  },
+  {
+    "original": "implementation/tests/test_contested_records.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_contested_records.py",
+    "sha256": "fb247fc87f20a8bf1779d2cca4851400381069638c2384790d94ac6124361d8f"
+  },
+  {
+    "original": "implementation/tests/test_contextual_validation.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_contextual_validation.py",
+    "sha256": "8e6b34e0942e8c86b276514d8eddfc115ae80e0b5ef62ea4ef2360c826e0abdb"
+  },
+  {
+    "original": "implementation/tests/test_domain_corrections.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_domain_corrections.py",
+    "sha256": "28be6220e9b2503d36d9ec7ebb7727446d6b455bb2aae152f0aa06973be7704e"
+  },
+  {
+    "original": "implementation/tests/test_domain_integration.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_domain_integration.py",
+    "sha256": "fd74346e3d328419e9e90d654edb6db17b8fc3de05468285ca7b75483d87497a"
+  },
+  {
+    "original": "implementation/tests/test_domain_validation.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_domain_validation.py",
+    "sha256": "376b453dfd3d17fe42bccf8a15b12faaa464f889df00f0a2f4ba10af30632229"
+  },
+  {
+    "original": "implementation/tests/test_incremental_conflicts.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_incremental_conflicts.py",
+    "sha256": "d3a7534022a9c185fefc6684fed96b2567a12d1715e3de46a0ae0a746d26991b"
+  },
+  {
+    "original": "implementation/tests/test_measurement_storage.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_measurement_storage.py",
+    "sha256": "870ae9d6394d975ad27d2a75129b7052532c9b3eb929e125a278d0a2a7e4fd1a"
+  },
+  {
+    "original": "implementation/tests/test_numerical_citation_guard.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_numerical_citation_guard.py",
+    "sha256": "88f037663cf7c184bdfd0fac47938cb987d39bc4bb8cedd7accef6554df1f5ab"
+  },
+  {
+    "original": "implementation/tests/test_numerical_discovery.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_numerical_discovery.py",
+    "sha256": "9e7d66e3fb2314f977536f05fb18ee759bd47eec3640c3ae907bd71bcb3f2c6e"
+  },
+  {
+    "original": "implementation/tests/test_numerical_extraction.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_numerical_extraction.py",
+    "sha256": "fb43e24314918e9237b41610db76f96d9319aa97ab37aa53953cdac4a3a80c38"
+  },
+  {
+    "original": "implementation/tests/test_our_cli.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_our_cli.py",
+    "sha256": "b736cf8006685708cc2086c9a1a0ee185888c34acbfaa479bc21709d31847bd8"
+  },
+  {
+    "original": "implementation/tests/test_our_ingest.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_our_ingest.py",
+    "sha256": "ecac85d7b08b467084972b9c8ebd7b4ec4ab39ab16eba014d5f6f60a765122d9"
+  },
+  {
+    "original": "implementation/tests/test_recoverable_agent_lifecycle.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_recoverable_agent_lifecycle.py",
+    "sha256": "e4b80caed75032da2f78c464650b8c993bfd6705fbcc9452051466cfd896a267"
+  },
+  {
+    "original": "implementation/tests/test_recoverable_extraction.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_recoverable_extraction.py",
+    "sha256": "a47766c919b3f44ca1dd530c131d345bc269c46132c3d7268c83d2597b85d1ad"
+  },
+  {
+    "original": "implementation/tests/test_scientific_association.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_scientific_association.py",
+    "sha256": "6cd998f452b566ee744138f705493d85e174ab2fbfab3aeea75cb491627ead10"
+  },
+  {
+    "original": "implementation/tests/test_scientific_equivalence.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_scientific_equivalence.py",
+    "sha256": "e4e7d37205d4b7e6d33db9909aef8cbb8079c698db58737e8e92193afb53305f"
+  },
+  {
+    "original": "implementation/tests/test_scientific_gate_behavior.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_scientific_gate_behavior.py",
+    "sha256": "85836fe26a598a3f82ee340e430f56b8f0e20d1359bf7bff1c23452cd616e525"
+  },
+  {
+    "original": "implementation/tests/test_scientific_production_contract.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_scientific_production_contract.py",
+    "sha256": "3bfe35150200d0462445722981ce42d79d297bf74e770a6bbd4f7dc8771c99e2"
+  },
+  {
+    "original": "implementation/tests/test_scientific_rule_context.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_scientific_rule_context.py",
+    "sha256": "17fb8061875b69c8cb44f9ec6ff6356a1256fad1c90a939e77893336826d7791"
+  },
+  {
+    "original": "implementation/tests/test_scientific_validation.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_scientific_validation.py",
+    "sha256": "fb66f0adc8d28ccdd86c144ab40eef25c18260a82d7f58c3571919f0fcbf298d"
+  },
+  {
+    "original": "implementation/tests/test_starter.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_starter.py",
+    "sha256": "23891fae98d6f7c9c59c9cdba0e694972757695148f312d2175890a07637b261"
+  },
+  {
+    "original": "implementation/tests/test_structured_numerical.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_structured_numerical.py",
+    "sha256": "c47bf0adc3e7ade87cd4962760a5f864b47ae86bfee84f426b3f7f5382f811dc"
+  },
+  {
+    "original": "implementation/tests/test_structured_numerical_agent.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_structured_numerical_agent.py",
+    "sha256": "e86cf59c38014d86ecc42defe5332e7f52811fa976bbf0aa0dd696af170662d3"
+  },
+  {
+    "original": "implementation/tests/test_student_callback_contract.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_student_callback_contract.py",
+    "sha256": "32b8c6676857e7e400019ffcf70bf11b6644477b86e7f4d783100de03c824dfe"
+  },
+  {
+    "original": "implementation/tests/test_table_caption_context.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_table_caption_context.py",
+    "sha256": "e72b216a211930badd9682074236a9b03f3790dd4e7cc0fbaa42d69cf261c0ba"
+  },
+  {
+    "original": "implementation/tests/test_table_context.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_table_context.py",
+    "sha256": "1ff6a80a08d65e8553339bfcf9797a8bcc1edc11af61e3ae47dea67eec0bd480"
+  },
+  {
+    "original": "implementation/tests/test_table_evidence.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_table_evidence.py",
+    "sha256": "c26b656d3d39d3691b321d761e623a7c594ab41b15fa453ee023b2bbe088849f"
+  },
+  {
+    "original": "implementation/tests/test_validated_measurement.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_validated_measurement.py",
+    "sha256": "62218f9f65b33a5861375144961d4bbf0ea4dffc617e3ad448665fd80b475afc"
+  },
+  {
+    "original": "implementation/tests/test_validation_pipeline.py",
+    "destination": "03-Agent-Implementation/materials/implementation/tests/test_validation_pipeline.py",
+    "sha256": "07d38ed0a771bbabf929727b2d1133e3fc705ea4fd5c42d657651a71e5768101"
+  },
+  {
+    "original": "implementation/uv.lock",
+    "destination": "03-Agent-Implementation/materials/implementation/uv.lock",
+    "sha256": "4a24c7972040644577bd6b87bd2a421aaf84178e29bd472271aec32525d16aff"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-50B-R6-20261206-064155/annotation-recovery.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-50B-R6-20261206-064155/annotation-recovery.json",
+    "sha256": "eb1252b5e8f625cacd57aeb95888ee63aee02f0ffec2ff0227b36f62923ef289"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-50B-R6-20261206-064155/final-acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-50B-R6-20261206-064155/final-acceptance.json",
+    "sha256": "99f05ef8a69323671d57d3368e26e7564c2d138c34021c4b82e6ef367ad47d5d"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-50B-R6-20261206-064155/okf-ground.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-50B-R6-20261206-064155/okf-ground.json",
+    "sha256": "1cad21d5fa0da7b9d4f7f21a0f52d460bf65ee76a3a56ee879375dac0b6ea02d"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-50B-R6-20261206-064155/okf-validate.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-50B-R6-20261206-064155/okf-validate.json",
+    "sha256": "3c3370dd95129fcdeb37a2510d4f1876b19e04cc4795a33228dd30b75c76d75d"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51B-20261206-064631/acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51B-20261206-064631/acceptance.json",
+    "sha256": "b356aa7ac4e83bde33412ec588772d00b099309ce4880c74686cf9c8a840f672"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51B-20261206-064631/targeted-tests.txt",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51B-20261206-064631/targeted-tests.txt",
+    "sha256": "296ed4e07f6bba59c9eb174a212338df017c0334e73633d6db2f51052569bb5e"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/benchmark-files.txt",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/benchmark-files.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/benchmark-protocol.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/benchmark-protocol.json",
+    "sha256": "474d1df2069594cad19a9f6076c8f5bdca4b549e4ee62d06398c2e46e78d2876"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/final-acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/final-acceptance.json",
+    "sha256": "c35a1854c3030450b846234eefc73af10d85f05904ad6a4c75dbe86bec2d6923"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/paperqa-environment.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/paperqa-environment.json",
+    "sha256": "787c3552953cb3b727f900e1043e0e37c6c7b783ba2f58f5b933cc7a6f4d8781"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/paperqa-environments.txt",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/paperqa-environments.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/technical-acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51C-CLOSURE-20261206-072329/technical-acceptance.json",
+    "sha256": "3601c6ee32a4528396142fe93809f44fe056adf79d4dd8247cb523609846b410"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51C-R7-20261206-071916/current.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51C-R7-20261206-071916/current.json",
+    "sha256": "2539aa5d015cc095ad8a4c20207c98d3cba509bf89431646f7eddabdce394aaf"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51C-R7-20261206-071916/final-acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51C-R7-20261206-071916/final-acceptance.json",
+    "sha256": "3601c6ee32a4528396142fe93809f44fe056adf79d4dd8247cb523609846b410"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51C-R7-20261206-071916/okf-ground.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51C-R7-20261206-071916/okf-ground.json",
+    "sha256": "1cad21d5fa0da7b9d4f7f21a0f52d460bf65ee76a3a56ee879375dac0b6ea02d"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51C-R7-20261206-071916/post-ground.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51C-R7-20261206-071916/post-ground.json",
+    "sha256": "2539aa5d015cc095ad8a4c20207c98d3cba509bf89431646f7eddabdce394aaf"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-51C-R7-20261206-071916/snapshot.py",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-51C-R7-20261206-071916/snapshot.py",
+    "sha256": "03540232844ce3cc8f3bb395b62f44a6c878bb83c53c1d98b526a669a85b919e"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52B-R7-20261206-082058/R6-acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52B-R7-20261206-082058/R6-acceptance.json",
+    "sha256": "2c3f5d5296399ad3e32c3f48af2012cc6e8895db499114382176e7729efd0458"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52B-R7-20261206-082058/available-models.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52B-R7-20261206-082058/available-models.json",
+    "sha256": "33140a28ab9d040f4e04b056323813c602f92ed0bd7c0e5b90243ac4c37b0153"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52B-R7-20261206-082058/embedding-preload.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52B-R7-20261206-082058/embedding-preload.json",
+    "sha256": "24455b1619ca9610480f0e89471fb14d2e25a9aa819ed05af1a0e8294b57f161"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52B-R7-20261206-082058/final-acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52B-R7-20261206-082058/final-acceptance.json",
+    "sha256": "52355bf4c5b62792dc65418ba65ff120d6f1d1e41332b77886649e14babf93d4"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52B-R7-20261206-082058/integration-acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52B-R7-20261206-082058/integration-acceptance.json",
+    "sha256": "27420be729d162fcac49e6bb899a3a479545bec46cd12ff748cd3813b4bbe530"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52B-R7-20261206-082058/synthetic-answer.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52B-R7-20261206-082058/synthetic-answer.json",
+    "sha256": "52407334814c3e6a03ec9ae11e8b09869a212500989240e0b5fb3f79374db664"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R3-RECOVER-20261206-084529/corpus-manifest.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R3-RECOVER-20261206-084529/corpus-manifest.json",
+    "sha256": "275858a3c3a4f255331e8040b1a3e58798f3e5bc3136434ec008d4eac88bf96d"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R3-RECOVER-20261206-084529/corpus-path.txt",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R3-RECOVER-20261206-084529/corpus-path.txt",
+    "sha256": "b4ff4b1ac3ba7efc2a030967da8d618dc5ec3cb00b7f61ae91dea3b5b24316f9"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R3-RECOVER-20261206-084529/final-acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R3-RECOVER-20261206-084529/final-acceptance.json",
+    "sha256": "42a586907401050a41fd84f8c1ab052711221a4d72c2726d5dee944b1e6f68bc"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R3-RECOVER-20261206-084529/registered-originals.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R3-RECOVER-20261206-084529/registered-originals.json",
+    "sha256": "ec77e4400b58d59d58dfb151695e13321849f60fca70f28f4d4a467d572ebe74"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R4-20261206-084815/budget-tests.txt",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R4-20261206-084815/budget-tests.txt",
+    "sha256": "1bde3469ebbc65c2cc83843c9c68b5ae07bf2cf17193a34eb00dae5da0a76132"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R4-20261206-084815/corpus-manifest.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R4-20261206-084815/corpus-manifest.json",
+    "sha256": "275858a3c3a4f255331e8040b1a3e58798f3e5bc3136434ec008d4eac88bf96d"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R4-20261206-084815/corpus-path.txt",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R4-20261206-084815/corpus-path.txt",
+    "sha256": "b4ff4b1ac3ba7efc2a030967da8d618dc5ec3cb00b7f61ae91dea3b5b24316f9"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R4-20261206-084815/final-acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R4-20261206-084815/final-acceptance.json",
+    "sha256": "17635b2cd7135bfb7a94fe3798a0c09cc2968fe9b0279729dc542608d20f08ce"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R5-20261206-085059/final-acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R5-20261206-085059/final-acceptance.json",
+    "sha256": "06755d5d34ddb597ce6b16cbbfe31e108fea04db6a87830688603da878f8c2a1"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R5-20261206-085059/gateway-ledger.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R5-20261206-085059/gateway-ledger.json",
+    "sha256": "421e361443c4fd078e3bf868c1c331a6d987b6e28975ff3994345254d11df6b1"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R5-20261206-085059/initial-ledger.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R5-20261206-085059/initial-ledger.json",
+    "sha256": "a098279c8257e45d4c719b98504cfccb6cd2f82f1f34ad64960c631e321b2b74"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R5-20261206-085059/live-acceptance.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R5-20261206-085059/live-acceptance.json",
+    "sha256": "b425eaa084276ff7713faead3be2614ed6eb6e4b5ef29f7fe5718f3b9d37d62a"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R5-20261206-085059/live-response.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R5-20261206-085059/live-response.json",
+    "sha256": "5c9227205099f30a6142f9be31dcc8ec86cffe06989241a474da28af1b7132dc"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R5-20261206-085059/local-models.json",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R5-20261206-085059/local-models.json",
+    "sha256": "33140a28ab9d040f4e04b056323813c602f92ed0bd7c0e5b90243ac4c37b0153"
+  },
+  {
+    "original": "technical-reports/KDB-FINAL-52C-R5-20261206-085059/server-generation-requests.txt",
+    "destination": "05-Evaluation-and-Validation/materials/technical-reports/KDB-FINAL-52C-R5-20261206-085059/server-generation-requests.txt",
+    "sha256": "cb9e7a5c67983d1d833c80e1357020a94afbe2e25d67b0ddf0899f4257d7d10b"
+  }
+]
