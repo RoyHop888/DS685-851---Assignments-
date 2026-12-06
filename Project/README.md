@@ -38,3 +38,15 @@ correspondence remains unverified. The corrective
 reconstruction and full PaperQA2 benchmark are incomplete.
 
 Supporting materials are retained for transparency.
+
+<!-- GOOGLE-DRIVE-REFERENCES-START -->
+## Google Drive Lake Exports
+
+[Open the shared team-roy Google Drive folder](https://drive.google.com/drive/folders/1VyBIoRVkQtoFGbYSGEUolrh_N7NvA34T?usp=drive_link)
+
+- Submission 1: `team-roy-17`
+- Submission 2: `team-roy-167`
+
+Both original native lake export folders have been
+uploaded, as confirmed by the submitter.
+<!-- GOOGLE-DRIVE-REFERENCES-END -->

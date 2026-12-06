@@ -38,3 +38,15 @@ ontology, but scientific ingestion was not completed.
 
 The original export is preserved. The incomplete
 reconstruction is not represented as a replacement submission.
+
+<!-- GOOGLE-DRIVE-REFERENCES-START -->
+## Google Drive Location
+
+[Shared Google Drive folder](https://drive.google.com/drive/folders/1VyBIoRVkQtoFGbYSGEUolrh_N7NvA34T?usp=drive_link)
+
+Select the folder `team-roy-17`.
+
+This is the preserved historical lake export.
+The previously disclosed historical exclusion
+and provenance limitations remain unchanged.
+<!-- GOOGLE-DRIVE-REFERENCES-END -->

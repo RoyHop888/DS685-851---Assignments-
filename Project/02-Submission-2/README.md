@@ -35,3 +35,15 @@ The complete single-ingestion provenance and exhaustive
 changed-row/page explanations are not certified.
 
 The original final export remains unchanged.
+
+<!-- GOOGLE-DRIVE-REFERENCES-START -->
+## Google Drive Location
+
+[Shared Google Drive folder](https://drive.google.com/drive/folders/1VyBIoRVkQtoFGbYSGEUolrh_N7NvA34T?usp=drive_link)
+
+Select the folder `team-roy-167`.
+
+This is the preserved final lake export.
+The previously disclosed provenance limitations
+remain unchanged.
+<!-- GOOGLE-DRIVE-REFERENCES-END -->
